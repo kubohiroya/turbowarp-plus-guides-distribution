@@ -1,0 +1,1033 @@
+kamishibai: "4.0"
+controls:
+  keymaps:
+    production:
+      Space: navigation.nextAction
+bubbleStyles:
+  lesson:
+    maxWidth: 320
+    textLocale: ja
+    distance: 0
+    tailLength: 8
+assets:
+  PuraIdle:
+    kind: costume
+    target: Pura
+    file: assets/pura.png
+  MokoIdle:
+    kind: costume
+    target: Moko
+    file: assets/moko.png
+  Unit1:
+    kind: costume
+    file: assets/Unit1.svg
+    target: Unit1
+  Unit2:
+    kind: costume
+    file: assets/Unit2.svg
+    target: Unit2
+  Unit3:
+    kind: costume
+    file: assets/Unit3.svg
+    target: Unit3
+  Unit4:
+    kind: costume
+    file: assets/Unit4.svg
+    target: Unit4
+  Unit5:
+    kind: costume
+    file: assets/Unit5.svg
+    target: Unit5
+  Unit6:
+    kind: costume
+    file: assets/Unit6.svg
+    target: Unit6
+  AnswerA:
+    kind: costume
+    file: assets/AnswerA.svg
+    target: AnswerA
+  AnswerB:
+    kind: costume
+    file: assets/AnswerB.svg
+    target: AnswerB
+  NextUnit:
+    kind: costume
+    file: assets/NextUnit.svg
+    target: NextUnit
+  Menu:
+    kind: costume
+    file: assets/Menu.svg
+    target: Menu
+  distributionMenu:
+    kind: backdrop
+    file: assets/distributionMenu.svg
+  distributionButton1:
+    kind: costume
+    file: assets/distributionButton1.svg
+    target: Unit1
+  distributionButton2:
+    kind: costume
+    file: assets/distributionButton2.svg
+    target: Unit2
+  distributionButton3:
+    kind: costume
+    file: assets/distributionButton3.svg
+    target: Unit3
+  distributionButton4:
+    kind: costume
+    file: assets/distributionButton4.svg
+    target: Unit4
+  distributionButton5:
+    kind: costume
+    file: assets/distributionButton5.svg
+    target: Unit5
+  distributionButton6:
+    kind: costume
+    file: assets/distributionButton6.svg
+    target: Unit6
+  Board_distribution_audience:
+    kind: backdrop
+    file: assets/Board_distribution_audience.svg
+  Quiz_distribution_audience:
+    kind: backdrop
+    file: assets/Quiz_distribution_audience.svg
+  Recap_distribution_audience:
+    kind: backdrop
+    file: assets/Recap_distribution_audience.svg
+  Board_distribution_format:
+    kind: backdrop
+    file: assets/Board_distribution_format.svg
+  Quiz_distribution_format:
+    kind: backdrop
+    file: assets/Quiz_distribution_format.svg
+  Recap_distribution_format:
+    kind: backdrop
+    file: assets/Recap_distribution_format.svg
+  Board_distribution_version:
+    kind: backdrop
+    file: assets/Board_distribution_version.svg
+  Quiz_distribution_version:
+    kind: backdrop
+    file: assets/Quiz_distribution_version.svg
+  Recap_distribution_version:
+    kind: backdrop
+    file: assets/Recap_distribution_version.svg
+  Board_distribution_instructions:
+    kind: backdrop
+    file: assets/Board_distribution_instructions.svg
+  Quiz_distribution_instructions:
+    kind: backdrop
+    file: assets/Quiz_distribution_instructions.svg
+  Recap_distribution_instructions:
+    kind: backdrop
+    file: assets/Recap_distribution_instructions.svg
+  Board_distribution_fresh-open:
+    kind: backdrop
+    file: assets/Board_distribution_fresh-open.svg
+  Quiz_distribution_fresh-open:
+    kind: backdrop
+    file: assets/Quiz_distribution_fresh-open.svg
+  Recap_distribution_fresh-open:
+    kind: backdrop
+    file: assets/Recap_distribution_fresh-open.svg
+  Board_distribution_showcase:
+    kind: backdrop
+    file: assets/Board_distribution_showcase.svg
+  Quiz_distribution_showcase:
+    kind: backdrop
+    file: assets/Quiz_distribution_showcase.svg
+  Recap_distribution_showcase:
+    kind: backdrop
+    file: assets/Recap_distribution_showcase.svg
+actors:
+  Pura: PuraIdle
+  Moko: MokoIdle
+  Unit1: Unit1
+  Unit2: Unit2
+  Unit3: Unit3
+  Unit4: Unit4
+  Unit5: Unit5
+  Unit6: Unit6
+  AnswerA: AnswerA
+  AnswerB: AnswerB
+  NextUnit: NextUnit
+  Menu: Menu
+cover:
+  backdrop: distributionMenu
+scenes:
+  menu:
+    - stage: distributionMenu
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.hide: {}
+    - Moko.hide: {}
+    - Unit1.show:
+        skin: distributionButton1
+        x: -112
+        y: 55
+        scale: 100
+    - Unit2.show:
+        skin: distributionButton2
+        x: 112
+        y: 55
+        scale: 100
+    - Unit3.show:
+        skin: distributionButton3
+        x: -112
+        y: -12
+        scale: 100
+    - Unit4.show:
+        skin: distributionButton4
+        x: 112
+        y: -12
+        scale: 100
+    - Unit5.show:
+        skin: distributionButton5
+        x: -112
+        y: -79
+        scale: 100
+    - Unit6.show:
+        skin: distributionButton6
+        x: 112
+        y: -79
+        scale: 100
+    - broadcastMessageAndWait: choice:distribution_menu
+    - goto: menu
+  audience_intro:
+    - stage: Board_distribution_audience
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Moko.say:
+        text: 受け取った人は、みんな同じエディターを持っている？
+        seconds: 5.4
+        styles:
+          - lesson
+    - Pura.say:
+        text: まず誰が何をするかを決めるよ。遊んで感想を送る人と、ブロックを開いて続きを作る人には、渡すものが違う。
+        seconds: 9.6
+        styles:
+          - lesson
+    - Pura.say:
+        text: この講座は Guide と紙芝居を使うので、対応する Plus Editor と作品ファイルを案内する。
+        seconds: 9.8
+        styles:
+          - lesson
+    - goto: audience_quiz
+  audience_quiz:
+    - stage: Quiz_distribution_audience
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - AnswerA.show:
+        skin: AnswerA
+        x: -112
+        y: -57
+        scale: 100
+    - AnswerB.show:
+        skin: AnswerB
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:distribution_audience_quiz
+    - goto: audience_quiz
+  audience_retry:
+    - stage: Quiz_distribution_audience
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: プラの説明を思い出して、もう一度選んでみよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - goto: audience_quiz
+  audience_yes:
+    - stage: Recap_distribution_audience
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: 渡す前に、受け取った人が最初にする行動を決めよう。
+        seconds: 5.4
+        styles:
+          - lesson
+    - Menu.show:
+        skin: Menu
+        x: 112
+        y: -57
+        scale: 100
+    - NextUnit.show:
+        skin: NextUnit
+        x: -112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:distribution_audience_yes
+    - goto: menu
+  format_intro:
+    - stage: Board_distribution_format
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Moko.say:
+        text: 拡張機能がある作品も、SB3 ならどこでも開く？
+        seconds: 5.3
+        styles:
+          - lesson
+    - Pura.say:
+        text: SB3 はブロックや素材をまとめられる。使った拡張やエディター機能が動くかどうかは、開く環境で確認しよう。
+        seconds: 9.9
+        styles:
+          - lesson
+    - Pura.say:
+        text: プラとモコの案内は、案内を受けられる Plus Editor で開く。必要なエディターを書いたほうが先へ進める。
+        seconds: 10.4
+        styles:
+          - lesson
+    - goto: format_quiz
+  format_quiz:
+    - stage: Quiz_distribution_format
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - AnswerA.show:
+        skin: AnswerA
+        x: -112
+        y: -57
+        scale: 100
+    - AnswerB.show:
+        skin: AnswerB
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:distribution_format_quiz
+    - goto: format_quiz
+  format_retry:
+    - stage: Quiz_distribution_format
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: プラの説明を思い出して、もう一度選んでみよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - goto: format_quiz
+  format_yes:
+    - stage: Recap_distribution_format
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: ファイル形式と、その中の機能が動く条件を分けて確かめよう。
+        seconds: 6.1
+        styles:
+          - lesson
+    - Menu.show:
+        skin: Menu
+        x: 112
+        y: -57
+        scale: 100
+    - NextUnit.show:
+        skin: NextUnit
+        x: -112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:distribution_format_yes
+    - goto: menu
+  version_intro:
+    - stage: Board_distribution_version
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Moko.say:
+        text: 上書きが怖いから全部「最新版」にしよう。
+        seconds: 4.6
+        styles:
+          - lesson
+    - Pura.say:
+        text: 受け取る人が特定できる版名にしよう。例えば demo-v1.sb3 と demo-v2.sb3。どこを変えたかも一行残す。
+        seconds: 11.2
+        styles:
+          - lesson
+    - Pura.say:
+        text: 発表直前に操作説明だけ直したら、更新したファイルを開き直し、発表で使う版に合わせるよ。
+        seconds: 8.3
+        styles:
+          - lesson
+    - goto: version_quiz
+  version_quiz:
+    - stage: Quiz_distribution_version
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - AnswerA.show:
+        skin: AnswerA
+        x: -112
+        y: -57
+        scale: 100
+    - AnswerB.show:
+        skin: AnswerB
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:distribution_version_quiz
+    - goto: version_quiz
+  version_retry:
+    - stage: Quiz_distribution_version
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: プラの説明を思い出して、もう一度選んでみよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - goto: version_quiz
+  version_yes:
+    - stage: Recap_distribution_version
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: どのファイルで感想や不具合が出たか、後から照合できる。
+        seconds: 5.8
+        styles:
+          - lesson
+    - Menu.show:
+        skin: Menu
+        x: 112
+        y: -57
+        scale: 100
+    - NextUnit.show:
+        skin: NextUnit
+        x: -112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:distribution_version_yes
+    - goto: menu
+  instructions_intro:
+    - stage: Board_distribution_instructions
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Moko.say:
+        text: 長い説明を全部読んでから、星を見てほしい！
+        seconds: 4.8
+        styles:
+          - lesson
+    - Pura.say:
+        text: まず一つ操作できるように、開き方・起動・最初の操作を書く。詳しい操作は、その次に書けるよ。
+        seconds: 8.7
+        styles:
+          - lesson
+    - Pura.say:
+        text: 練習なら「Plus Editor で開く、旗を押す、ステージをクリックして G」の三段階にできる。
+        seconds: 9.3
+        styles:
+          - lesson
+    - goto: instructions_quiz
+  instructions_quiz:
+    - stage: Quiz_distribution_instructions
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - AnswerA.show:
+        skin: AnswerA
+        x: -112
+        y: -57
+        scale: 100
+    - AnswerB.show:
+        skin: AnswerB
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:distribution_instructions_quiz
+    - goto: instructions_quiz
+  instructions_retry:
+    - stage: Quiz_distribution_instructions
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: プラの説明を思い出して、もう一度選んでみよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - goto: instructions_quiz
+  instructions_yes:
+    - stage: Recap_distribution_instructions
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: 相手が始められる説明を短くし、補足は必要なところに置こう。
+        seconds: 6.1
+        styles:
+          - lesson
+    - Menu.show:
+        skin: Menu
+        x: 112
+        y: -57
+        scale: 100
+    - NextUnit.show:
+        skin: NextUnit
+        x: -112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:distribution_instructions_yes
+    - goto: menu
+  fresh-open_intro:
+    - stage: Board_distribution_fresh-open
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Moko.say:
+        text: 手元で星が出たから、発表の準備は完了？
+        seconds: 4.5
+        styles:
+          - lesson
+    - Pura.say:
+        text: 保存したファイルを一度閉じ、案内どおり新しいウィンドウや別の人の環境で開こう。作者の手元の状態を前提にしないテストだよ。
+        seconds: 11.1
+        styles:
+          - lesson
+    - Pura.say:
+        text: どのキーで最初に成功したか、必要な拡張を有効にしたか、使ったファイル名を一緒に記録する。
+        seconds: 8.5
+        styles:
+          - lesson
+    - broadcastMessageAndWait: lesson:distribution_fresh-open
+    - goto: fresh-open_quiz
+  fresh-open_quiz:
+    - stage: Quiz_distribution_fresh-open
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - AnswerA.show:
+        skin: AnswerA
+        x: -112
+        y: -57
+        scale: 100
+    - AnswerB.show:
+        skin: AnswerB
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:distribution_fresh-open_quiz
+    - goto: fresh-open_quiz
+  fresh-open_retry:
+    - stage: Quiz_distribution_fresh-open
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: プラの説明を思い出して、もう一度選んでみよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - goto: fresh-open_quiz
+  fresh-open_yes:
+    - stage: Recap_distribution_fresh-open
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: 人に渡すファイルと説明を同じ条件で確かめよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - Menu.show:
+        skin: Menu
+        x: 112
+        y: -57
+        scale: 100
+    - NextUnit.show:
+        skin: NextUnit
+        x: -112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:distribution_fresh-open_yes
+    - goto: menu
+  showcase_intro:
+    - stage: Board_distribution_showcase
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Moko.say:
+        text: 発表のあとは、何を聞くと役に立つ？
+        seconds: 4.5
+        styles:
+          - lesson
+    - Pura.say:
+        text: 「どこから始めた？」「どこで止まった？」と、行動を尋ねよう。作品の説明と案内のどちらを改善するか決めやすい。
+        seconds: 10.1
+        styles:
+          - lesson
+    - Pura.say:
+        text: 環境で起動できない場合に備えて、短い画面画像と操作説明を持っておく。試せる人には手元で触ってもらう。
+        seconds: 9.5
+        styles:
+          - lesson
+    - goto: showcase_quiz
+  showcase_quiz:
+    - stage: Quiz_distribution_showcase
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - AnswerA.show:
+        skin: AnswerA
+        x: -112
+        y: -57
+        scale: 100
+    - AnswerB.show:
+        skin: AnswerB
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:distribution_showcase_quiz
+    - goto: showcase_quiz
+  showcase_retry:
+    - stage: Quiz_distribution_showcase
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: プラの説明を思い出して、もう一度選んでみよう。
+        seconds: 5.1
+        styles:
+          - lesson
+    - goto: showcase_quiz
+  showcase_yes:
+    - stage: Recap_distribution_showcase
+    - Unit1.hide: {}
+    - Unit2.hide: {}
+    - Unit3.hide: {}
+    - Unit4.hide: {}
+    - Unit5.hide: {}
+    - Unit6.hide: {}
+    - AnswerA.hide: {}
+    - AnswerB.hide: {}
+    - NextUnit.hide: {}
+    - Menu.hide: {}
+    - Pura.show:
+        skin: PuraIdle
+        x: -135
+        y: -110
+        scale: 9.5
+    - Moko.show:
+        skin: MokoIdle
+        x: 135
+        y: -110
+        scale: 9.5
+    - Pura.say:
+        text: 実際の行動が分かる感想から、次の配布版の変更を一つ決めよう。
+        seconds: 6.2
+        styles:
+          - lesson
+    - Menu.show:
+        skin: Menu
+        x: 112
+        y: -57
+        scale: 100
+    - broadcastMessageAndWait: choice:distribution_showcase_yes
+    - goto: menu

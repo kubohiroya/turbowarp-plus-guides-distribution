@@ -1,0 +1,29 @@
+# プラとモコの作品の配布と発表講座
+
+手元の編集用ファイルと、受け取る人が実際に開く方法を決めます。教室での発表や友だちへの配布を想定し、ファイル名・操作説明・必要な環境をそろえてから、別のブラウザー状態で開き直します。
+
+- [機能ガイドと各単元の練習](docs/index.html)
+- [紙芝居作品の SB3](docs/work/distribution-4.0.sb3)
+- [再生テスト](verification/playback.json)
+
+## 再生
+
+[TurboWarp Plus Editor](https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja) で SB3 を開き、拡張の内容を確認して有効にします。ステージが閉じている場合は、実行画面の表示メニューから「引出しで表示」を選びます。 緑の旗を押すと単元メニューが開きます。Space でセリフを送り、A・B のボタンをクリックして確認問題に答えます。
+Guide が出たら案内された検索欄をクリックします。案内を省略するには、ステージの余白をクリックして X を押します。
+
+ステージをクリックして G で星を出します。保存したファイルを開き直し、最初の操作が引き継げるか確かめます。
+
+## 再生成
+
+Node.js 24 以上を使用します。紙芝居 App v4.0.22 の SB3 を GitHub Release から取得し、サイズとハッシュを検証します。SB3 を保存し直すときは、先に元のファイルを保管してください。
+
+```sh
+npm ci --ignore-scripts
+npm run prepare:app
+npm run build
+npm run preview
+```
+
+章の原稿は [story/lesson.ts](story/lesson.ts) にあります。紙芝居の YAML と SVG はビルドで生成します。本文や練習を変更したときは [ガイド](docs/index.html) にも反映します。
+
+ライセンスと素材の出所は [NOTICE.md](NOTICE.md) を参照してください。
