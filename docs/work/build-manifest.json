@@ -23,8 +23,8 @@
   },
   "artifact": {
     "filename": "distribution-4.0.sb3",
-    "bytes": 5217829,
-    "sha256": "17c74841cf28499520f84680c775801ca2913cb4812f175d97fa16aad09575e0"
+    "bytes": 2481199,
+    "sha256": "7b1c2da98ac0c336ac93a9e25dec076d84bb3d14bcbc9884c91cb6fe786aacce"
   },
   "units": [
     {
@@ -41,7 +41,7 @@
     },
     {
       "unit": "instructions",
-      "dialogueSeconds": 29
+      "dialogueSeconds": 37
     },
     {
       "unit": "fresh-open",
