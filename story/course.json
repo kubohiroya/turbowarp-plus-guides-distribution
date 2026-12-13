@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "distribution",
+  "title": "プラとモコの配布・発表講座",
+  "summary": "受け手の環境・配布する版・最初の操作を決め、保存した作品を開き直して確かめます。",
+  "legacyName": "distribution",
+  "extraSources": [],
+  "lessons": [
+    {
+      "id": "distribution-audience",
+      "unit": "audience",
+      "file": "audience.json",
+      "source": "lessons/distribution-audience.k4.yml",
+      "presentation": "lessons/distribution-audience.presentation.json"
+    },
+    {
+      "id": "distribution-format",
+      "unit": "format",
+      "file": "format.json",
+      "source": "lessons/distribution-format.k4.yml",
+      "presentation": "lessons/distribution-format.presentation.json"
+    },
+    {
+      "id": "distribution-version",
+      "unit": "version",
+      "file": "version.json",
+      "source": "lessons/distribution-version.k4.yml",
+      "presentation": "lessons/distribution-version.presentation.json"
+    },
+    {
+      "id": "distribution-instructions",
+      "unit": "instructions",
+      "file": "instructions.json",
+      "source": "lessons/distribution-instructions.k4.yml",
+      "presentation": "lessons/distribution-instructions.presentation.json"
+    },
+    {
+      "id": "distribution-fresh-open",
+      "unit": "fresh-open",
+      "file": "fresh-open.json",
+      "source": "lessons/distribution-fresh-open.k4.yml",
+      "presentation": "lessons/distribution-fresh-open.presentation.json"
+    },
+    {
+      "id": "distribution-showcase",
+      "unit": "showcase",
+      "file": "showcase.json",
+      "source": "lessons/distribution-showcase.k4.yml",
+      "presentation": "lessons/distribution-showcase.presentation.json"
+    }
+  ]
+}

@@ -1,49 +1,73 @@
 {
   "version": 1,
   "course": "distribution",
-  "title": "配布・発表",
+  "title": "プラとモコの配布・発表講座",
   "lessons": [
     {
       "id": "distribution-audience",
       "unit": "audience",
+      "file": "audience.json",
+      "source": "lessons/distribution-audience.k4.yml",
+      "presentation": "lessons/distribution-audience.presentation.json",
       "title": "配布・発表：誰にどう届ける",
       "summary": "受け手の機器・入力方法・利用できるEditorに合わせて届け方を決められます。",
-      "file": "audience.json"
+      "project": "../work/distribution-audience-4.0.sb3",
+      "script": "../work/distribution-audience.k4.yml"
     },
     {
       "id": "distribution-format",
       "unit": "format",
+      "file": "format.json",
+      "source": "lessons/distribution-format.k4.yml",
+      "presentation": "lessons/distribution-format.presentation.json",
       "title": "配布・発表：配布形式を選ぶ",
       "summary": "編集用ファイルと実行用の形式を区別し、受け手に必要なものを選べます。",
-      "file": "format.json"
+      "project": "../work/distribution-format-4.0.sb3",
+      "script": "../work/distribution-format.k4.yml"
     },
     {
       "id": "distribution-version",
       "unit": "version",
+      "file": "version.json",
+      "source": "lessons/distribution-version.k4.yml",
+      "presentation": "lessons/distribution-version.presentation.json",
       "title": "配布・発表：配布版を保存する",
       "summary": "発表に使う版を固定し、ファイル名・保存内容・確認結果を対応させられます。",
-      "file": "version.json"
+      "project": "../work/distribution-version-4.0.sb3",
+      "script": "../work/distribution-version.k4.yml"
     },
     {
       "id": "distribution-instructions",
       "unit": "instructions",
+      "file": "instructions.json",
+      "source": "lessons/distribution-instructions.k4.yml",
+      "presentation": "lessons/distribution-instructions.presentation.json",
       "title": "配布・発表：最初の操作を書く",
       "summary": "初めて開く人が、入力する場所と最初の成功までたどれる説明を書けます。",
-      "file": "instructions.json"
+      "project": "../work/distribution-instructions-4.0.sb3",
+      "script": "../work/distribution-instructions.k4.yml"
     },
     {
       "id": "distribution-fresh-open",
       "unit": "fresh-open",
+      "file": "fresh-open.json",
+      "source": "lessons/distribution-fresh-open.k4.yml",
+      "presentation": "lessons/distribution-fresh-open.presentation.json",
       "title": "配布・発表：新しい状態で開く",
       "summary": "作者の開いたままの状態に頼らず、保存した配布物だけで動作を確かめられます。",
-      "file": "fresh-open.json"
+      "project": "../work/distribution-fresh-open-4.0.sb3",
+      "script": "../work/distribution-fresh-open.k4.yml"
     },
     {
       "id": "distribution-showcase",
       "unit": "showcase",
+      "file": "showcase.json",
+      "source": "lessons/distribution-showcase.k4.yml",
+      "presentation": "lessons/distribution-showcase.presentation.json",
       "title": "配布・発表：発表して改善する",
       "summary": "発表の目的・操作・確認済みの版を揃え、質問から次の改善を整理できます。",
-      "file": "showcase.json"
+      "project": "../work/distribution-showcase-4.0.sb3",
+      "script": "../work/distribution-showcase.k4.yml"
     }
   ]
 }
