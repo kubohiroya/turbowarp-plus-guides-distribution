@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "course": "distribution",
+  "title": "配布・発表",
+  "lessons": [
+    {
+      "id": "distribution-audience",
+      "unit": "audience",
+      "title": "配布・発表：誰にどう届ける",
+      "summary": "受け手の機器・入力方法・利用できるEditorに合わせて届け方を決められます。",
+      "file": "audience.json"
+    },
+    {
+      "id": "distribution-format",
+      "unit": "format",
+      "title": "配布・発表：配布形式を選ぶ",
+      "summary": "編集用ファイルと実行用の形式を区別し、受け手に必要なものを選べます。",
+      "file": "format.json"
+    },
+    {
+      "id": "distribution-version",
+      "unit": "version",
+      "title": "配布・発表：配布版を保存する",
+      "summary": "発表に使う版を固定し、ファイル名・保存内容・確認結果を対応させられます。",
+      "file": "version.json"
+    },
+    {
+      "id": "distribution-instructions",
+      "unit": "instructions",
+      "title": "配布・発表：最初の操作を書く",
+      "summary": "初めて開く人が、入力する場所と最初の成功までたどれる説明を書けます。",
+      "file": "instructions.json"
+    },
+    {
+      "id": "distribution-fresh-open",
+      "unit": "fresh-open",
+      "title": "配布・発表：新しい状態で開く",
+      "summary": "作者の開いたままの状態に頼らず、保存した配布物だけで動作を確かめられます。",
+      "file": "fresh-open.json"
+    },
+    {
+      "id": "distribution-showcase",
+      "unit": "showcase",
+      "title": "配布・発表：発表して改善する",
+      "summary": "発表の目的・操作・確認済みの版を揃え、質問から次の改善を整理できます。",
+      "file": "showcase.json"
+    }
+  ]
+}
