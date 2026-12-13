@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-13",
+  "course": "distribution",
+  "baseCommit": "76da3e8af65425c7db65b0381b8fcd58729f5f01",
+  "branch": "codex/guide/all-tutorial-dsl",
+  "issue": "kubohiroya/turbowarp-plus-guides-intro#5",
+  "lessons": 6,
+  "sections": 24,
+  "speeches": 109,
+  "references": 36,
+  "wordingChanges": 14,
+  "contentParity": "All original speech IDs, actors, order, stamps, links and placement retained; only documented wording adapted to native playback.",
+  "practiceSprites": "Original practice target JSON and every asset matched the pre-migration git contents.",
+  "staticChecks": {
+    "talk": "passed",
+    "dslTests": 6,
+    "gitDiffCheck": "passed"
+  },
+  "headless": {
+    "editorCommit": "88477f07cbf7d0799e987595a18998cbaf904126",
+    "guiCommit": "ee8b44bfc8a40aa9afd62e459c6801216d7d01eb",
+    "artifacts": [
+      {
+        "course": "distribution",
+        "artifact": "distribution-audience-4.0.sb3",
+        "source": "story/lessons/distribution-audience.k4.yml",
+        "sha256": "ff7250472f6d6742580217cb1fe553dcf44b90ae35d89f23d9ab1a6b57f2cc74",
+        "fullFlow": true,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "distribution",
+        "artifact": "distribution-version-4.0.sb3",
+        "source": "story/lessons/distribution-version.k4.yml",
+        "sha256": "aa5ad4e64975212ee543e2da34210daf88dc94a5dde1b933cfeec61988894c0e",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "distribution",
+        "artifact": "distribution-fresh-open-4.0.sb3",
+        "source": "story/lessons/distribution-fresh-open.k4.yml",
+        "sha256": "68ea70571ae06ceed515633b3857653b57d83128bd354f45f033325bb321dc5b",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "distribution",
+        "artifact": "distribution-4.0.sb3",
+        "source": "story/distribution.k4.yml",
+        "sha256": "c55aba3e91bcd6bb2a61d8dc3b114bf65465613ddbf689cebe72232ee3bfdd21",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "distribution",
+        "artifact": "distribution-format-4.0.sb3",
+        "source": "story/lessons/distribution-format.k4.yml",
+        "sha256": "b9757ef51494f33c111bc3367c96ec2c1c1faae6539a96ba71b520a838a1e333",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "distribution",
+        "artifact": "distribution-instructions-4.0.sb3",
+        "source": "story/lessons/distribution-instructions.k4.yml",
+        "sha256": "28ef52a66a4fdd3b9ccb6e0024c9725e6cd53d8efb87be42dbb8553252dc2ec3",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "distribution",
+        "artifact": "distribution-showcase-4.0.sb3",
+        "source": "story/lessons/distribution-showcase.k4.yml",
+        "sha256": "951d374b9ab7302a907fffd0c2304ecd53eba71115c817336633cd3d68d1c84d",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      }
+    ],
+    "errors": [],
+    "scope": "Every unit and combined course: editable source, direct start, default triangle, stable pair. Full dialogue playback for the first unit of each course and keyword search.",
+    "documentEditor": {
+      "version": "0.4.1",
+      "shasum": "3e7a81de8421cdfb6018bd808b71dbe0dbf9602a",
+      "integrity": "sha512-jmBlO5OY6YfiqOySCmQk97k8nBN2qgHYGLfyfteSu+eW4tgiCTzCDeI6+73RKW3ZDTggWL2RP6AwxsvijfTngw==",
+      "runtimeFilesMatchLocalPreview": true,
+      "provenance": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@kubohiroya%2fturbowarp-document-editor@0.4.1",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      }
+    },
+    "previewSnapshot": "1797150744198-c0657051"
+  },
+  "runtime": {
+    "version": "4.0.91",
+    "baseSha256": "0e0237feaecf7c189caf09612adac63b962ba47a7e936807804de203d3374f8b",
+    "runtimeSha256": "58b3edd66c207cfa7d17bd2c295d8b4daedad485bacedcedba41cb9723b73e0a",
+    "requiredCapability": "direct-story-start-v1"
+  },
+  "publication": "Built from the published App package and official SB3; every archive matches the headless-tested bytes. PR and Pages publication are tracked in GitHub.",
+  "publishedArtifactParity": {
+    "appRelease": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/tag/v4.0.91",
+    "appCommit": "4be764e233247b71897928ad0dd59a82592902b2",
+    "allCourseArchivesMatchBrowserTestedBytes": true,
+    "sha256": {
+      "distribution-audience-4.0.sb3": "ff7250472f6d6742580217cb1fe553dcf44b90ae35d89f23d9ab1a6b57f2cc74",
+      "distribution-format-4.0.sb3": "b9757ef51494f33c111bc3367c96ec2c1c1faae6539a96ba71b520a838a1e333",
+      "distribution-version-4.0.sb3": "aa5ad4e64975212ee543e2da34210daf88dc94a5dde1b933cfeec61988894c0e",
+      "distribution-instructions-4.0.sb3": "28ef52a66a4fdd3b9ccb6e0024c9725e6cd53d8efb87be42dbb8553252dc2ec3",
+      "distribution-fresh-open-4.0.sb3": "68ea70571ae06ceed515633b3857653b57d83128bd354f45f033325bb321dc5b",
+      "distribution-showcase-4.0.sb3": "951d374b9ab7302a907fffd0c2304ecd53eba71115c817336633cd3d68d1c84d",
+      "distribution-4.0.sb3": "c55aba3e91bcd6bb2a61d8dc3b114bf65465613ddbf689cebe72232ee3bfdd21"
+    }
+  }
+}

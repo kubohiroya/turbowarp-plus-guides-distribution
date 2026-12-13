@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "course": "distribution",
+  "app": {
+    "version": "4.0.91",
+    "baseSha256": "0e0237feaecf7c189caf09612adac63b962ba47a7e936807804de203d3374f8b",
+    "runtimeSha256": "58b3edd66c207cfa7d17bd2c295d8b4daedad485bacedcedba41cb9723b73e0a",
+    "requiredCapability": "direct-story-start-v1"
+  },
+  "artifacts": [
+    {
+      "filename": "distribution-audience-4.0.sb3",
+      "bytes": 1845173,
+      "sha256": "ff7250472f6d6742580217cb1fe553dcf44b90ae35d89f23d9ab1a6b57f2cc74",
+      "source": "story/lessons/distribution-audience.k4.yml",
+      "sourceSha256": "815a23a5463897beecc64b76c5af69cf76171c95fdf190f5807d33cb18c43a01",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：誰にどう届ける",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "distribution-format-4.0.sb3",
+      "bytes": 1845098,
+      "sha256": "b9757ef51494f33c111bc3367c96ec2c1c1faae6539a96ba71b520a838a1e333",
+      "source": "story/lessons/distribution-format.k4.yml",
+      "sourceSha256": "2b21928d486f8ce27c36e968c0cc052ab434f308288b474002e42aa3a0c6d592",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：配布形式を選ぶ",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "distribution-version-4.0.sb3",
+      "bytes": 1845152,
+      "sha256": "aa5ad4e64975212ee543e2da34210daf88dc94a5dde1b933cfeec61988894c0e",
+      "source": "story/lessons/distribution-version.k4.yml",
+      "sourceSha256": "44a67f1c06ecf9e41c895650a36d6bef5a5d102ddc813f469077576fde86e16e",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：配布版を保存する",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "distribution-instructions-4.0.sb3",
+      "bytes": 1845440,
+      "sha256": "28ef52a66a4fdd3b9ccb6e0024c9725e6cd53d8efb87be42dbb8553252dc2ec3",
+      "source": "story/lessons/distribution-instructions.k4.yml",
+      "sourceSha256": "7ead73d666c9d05709339caa6ae1debc80137b6d9b664cda48022d404d78b9b4",
+      "sections": 4,
+      "speeches": 19,
+      "targets": [
+        "Stage",
+        "講座：最初の操作を書く",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "distribution-fresh-open-4.0.sb3",
+      "bytes": 1845863,
+      "sha256": "68ea70571ae06ceed515633b3857653b57d83128bd354f45f033325bb321dc5b",
+      "source": "story/lessons/distribution-fresh-open.k4.yml",
+      "sourceSha256": "6dbbf4007369e1aead933e523ced5c5c81a0b3d672c09d49cbddf78c1336b473",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：新しい状態で開く",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 1
+    },
+    {
+      "filename": "distribution-showcase-4.0.sb3",
+      "bytes": 1845357,
+      "sha256": "951d374b9ab7302a907fffd0c2304ecd53eba71115c817336633cd3d68d1c84d",
+      "source": "story/lessons/distribution-showcase.k4.yml",
+      "sourceSha256": "022e999df79ba85ab9956fd49615a49063b2d052e4d0bf94d4abe6f87f4614d9",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：発表して改善する",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "distribution-4.0.sb3",
+      "bytes": 1883519,
+      "sha256": "c55aba3e91bcd6bb2a61d8dc3b114bf65465613ddbf689cebe72232ee3bfdd21",
+      "source": "story/distribution.k4.yml",
+      "sourceSha256": "48024bc6142894a3e9aff71807f34358762352a77cf7bf9a012d4ad600485ef9",
+      "sections": 24,
+      "speeches": 109,
+      "targets": [
+        "Stage",
+        "講座：誰にどう届ける",
+        "講座：配布形式を選ぶ",
+        "講座：配布版を保存する",
+        "講座：最初の操作を書く",
+        "講座：新しい状態で開く",
+        "講座：発表して改善する",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 1
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+# この単元の正本。会話・場面・操作の順序をここで編集します。
+# ▼が点滅したらステージをクリック／Space。実操作の待機は操作そのもので完了します。
+
+kamishibai: "4.0"
+variables:
+  title: 配布・発表：発表して改善する
+  summary: 発表の目的・操作・確認済みの版を揃え、質問から次の改善を整理できます。
+  motivation_title: 動機
+  feature_title: 機能
+  practice_title: 使い方
+  more_title: 補足
+scenes:
+  motivation:
+    # 1 動機
+    - stage: motivationBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Moko.say:
+        stableId: want
+        text: 発表でコードを全部説明しようとして、何ができる作品か伝わらなかった。
+        waitFor: advance
+    - Pura.say:
+        stableId: clarify
+        text: まず目的と一回の動作を見せて、その後に工夫を説明したいのかな？
+        waitFor: advance
+    - Moko.say:
+        stableId: answer
+        text: そう。質問と次に直すことも分けて残したい。
+        waitFor: advance
+    - goto: feature
+  feature:
+    # 2 機能
+    - stage: featureBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: capability
+        text: 発表の目的・操作・確認済みの版を揃え、質問から次の改善を整理できます。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-0
+        text: 発表のあとは、何を聞くと役に立つ？
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-1
+        text: 「どこから始めた？」「どこで止まった？」と、行動を尋ねよう。作品の説明と案内のどちらを改善するか決めやすい。
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-2
+        text: 環境で起動できない場合に備えて、短い画面画像と操作説明を持っておく。試せる人には手元で触ってもらう。
+        waitFor: advance
+    - Moko.say:
+        stableId: how
+        text: 「発表して改善する」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        waitFor: advance
+    - goto: practice
+  practice:
+    # 3 使い方
+    - stage: practiceBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: prepare
+        text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の練習スプライトは標準ブロックで星を五つ並べる。会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認しよう。
+        waitFor: advance
+    - Pura.say:
+        stableId: practice-0
+        text: 「個数を変えると、同じ定義で星を並べられる作品です」のように、見せたいことを一文にしよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: practice-1
+        text: 確認済みの配布版を開き、最初の操作で星が五つ現れる様子を見せるね。
+        waitFor: advance
+    - Pura.say:
+        stableId: practice-2
+        text: 必要なら個数の入力と定義の関係を示し、作品の目的に関係する工夫を説明しよう。出典や協力者の表示も確認する。
+        waitFor: advance
+    - Moko.say:
+        stableId: practice-3
+        text: 質問・観察した困りごと・作者の改善案を分けて記録するね。次に変える一つを決め、版と説明を更新してから再び試す。
+        waitFor: advance
+    - goto: more
+  more:
+    # 4 補足
+    - stage: moreBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: question
+        text: |-
+          この場面で試すなら、どちら？
+          A：「良かった？」だけを聞く
+          B：止まった場面と使った版を聞く
+          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+        waitFor: advance
+    - Pura.say:
+        stableId: explanation
+        text: B。実際の行動が分かる感想から、次の配布版の変更を一つ決めよう。
+        waitFor: advance
+    - Pura.say:
+        stableId: caution-0
+        text: 発表中に未確認の修正を本番の配布版へ上書きしない。変更したら別の版として確認する。
+        waitFor: advance
+    - Moko.say:
+        stableId: caution-1
+        text: 公開範囲に合わせて素材の条件、個人情報、接続先を確認する。作業用の認証情報を作品や説明へ含めない。
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        stableId: takeaway
+        text: |-
+          操作した場所と結果を自分で確かめるね。
+          実際の行動が分かる感想から、次の配布版の変更を一つ決めよう。
+        waitFor: advance
+assets:
+  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+  motivationBoard: { kind: backdrop, name: motivation }
+  featureBoard: { kind: backdrop, name: feature }
+  practiceBoard: { kind: backdrop, name: practice }
+  moreBoard: { kind: backdrop, name: more }
+actors: { Pura: PuraExplain, Moko: MokoThink }
+cover: { backdrop: motivationBoard }
+controls:
+  keymaps:
+    production:
+      Space: null
+      ArrowLeft: null
+      ArrowRight: null
+      ArrowUp: null
+      ArrowDown: null
