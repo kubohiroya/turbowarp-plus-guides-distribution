@@ -1,0 +1,62 @@
+[
+  {
+    "id": "distribution-audience",
+    "fixture": "assets/audience.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "distribution-format",
+    "fixture": "assets/format.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "distribution-version",
+    "fixture": "assets/version.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "distribution-instructions",
+    "fixture": "assets/instructions.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "distribution-fresh-open",
+    "fixture": "assets/fresh-open.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "distribution-showcase",
+    "fixture": "assets/showcase.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  }
+]
