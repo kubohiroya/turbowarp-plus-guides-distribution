@@ -12,80 +12,102 @@ variables:
 scenes:
   motivation:
     # 1 動機
-    - stage: motivationBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
+        styles: [moko]
         stableId: want
         text: 自分のPCでは動くけれど、相手が同じアプリを使えるか分からない。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: clarify
         text: 誰に、どの機器で、何をできる状態で渡すかを先に決めたいのかな？
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: answer
         text: うん。編集してほしいのか、遊んでほしいのかも分けたい。
         waitFor: advance
     - goto: feature
   feature:
     # 2 機能
-    - stage: featureBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: capability
         text: 受け手の機器・入力方法・利用できるEditorに合わせて届け方を決められます。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-0
         text: 受け取った人は、みんな同じエディターを持っている？
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-1
         text: まず誰が何をするかを決めるよ。遊んで感想を送る人と、ブロックを開いて続きを作る人には、渡すものが違う。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-2
         text: 会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配布する練習作品そのものが必要とする拡張や環境は、作品の中身から別に確認しよう。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: how
         text: 「誰にどう届ける」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
   practice:
     # 3 使い方
-    - stage: practiceBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の練習スプライトは標準ブロックで星を五つ並べる。会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認しよう。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: practice-0
         text: 受け手、機器、キーボードの有無、編集するか遊ぶかを一行ずつ書こう。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: practice-1
         text: 講座用スプライトのGをコード画面で実行し、基準の動きを確認するね。遊ぶ人にはGキーが必要な例であることを説明する。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: practice-2
         text: 配布する作品が使う拡張と実行環境を一覧にしよう。会話ガイドを見せる場合と、練習作品だけ渡す場合を区別する。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: practice-3
         text: 受け手が最初に開くリンクやファイルを一つに絞り、必要な環境と操作を案内するね。
         waitFor: advance
     - goto: more
   more:
     # 4 補足
-    - stage: moreBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: question
         text: |-
           この場面で試すなら、どちら？
@@ -94,35 +116,44 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: explanation
         text: A。渡す前に、受け取った人が最初にする行動を決めよう。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: caution-0
         text: 標準ブロックの練習スプライトが動くことと、作品全体の互換性は別。含まれている拡張や素材も確認する。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: caution-1
         text: タッチ操作しか使えない相手には、Gキーだけの操作説明では不十分。実際に使える入力方法を用意して試す。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles: [moko]
         stableId: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           渡す前に、受け取った人が最初にする行動を決めよう。
         waitFor: advance
+bubbleStyles:
+  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+  pura: { fillColor: '#cfe2ff' }
+  moko: { fillColor: '#d3f1c8' }
+textStyles:
+  # 上部の見出し。単元名と場面名は variables から表示します。
+  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }
   MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-  motivationBoard: { kind: backdrop, name: motivation }
-  featureBoard: { kind: backdrop, name: feature }
-  practiceBoard: { kind: backdrop, name: practice }
-  moreBoard: { kind: backdrop, name: more }
-actors: { Pura: PuraExplain, Moko: MokoThink }
-cover: { backdrop: motivationBoard }
+  board: { kind: backdrop, name: board }
+  Heading: { kind: costume, target: Heading, name: Heading }
+actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+cover: { backdrop: board }
 controls:
   keymaps:
     production:
