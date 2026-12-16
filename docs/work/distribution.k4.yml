@@ -5,7 +5,7 @@ variables:
   summary: 受け手の環境・配布する版・最初の操作を決め、保存した作品を開き直して確かめます。
 scenes:
   distribution-audience__motivation:
-    - stage: distribution-audience__motivationBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -16,21 +16,37 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：誰にどう届ける
+          1 動機
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-audience__want
         text: 自分のPCでは動くけれど、相手が同じアプリを使えるか分からない。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-audience__clarify
         text: 誰に、どの機器で、何をできる状態で渡すかを先に決めたいのかな？
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-audience__answer
         text: うん。編集してほしいのか、遊んでほしいのかも分けたい。
         waitFor: advance
     - goto: distribution-audience__feature
   distribution-audience__feature:
-    - stage: distribution-audience__featureBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -41,29 +57,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：誰にどう届ける
+          2 機能
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-audience__capability
         text: 受け手の機器・入力方法・利用できるEditorに合わせて届け方を決められます。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-audience__feature-0
         text: 受け取った人は、みんな同じエディターを持っている？
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-audience__feature-1
         text: まず誰が何をするかを決めるよ。遊んで感想を送る人と、ブロックを開いて続きを作る人には、渡すものが違う。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-audience__feature-2
         text: 会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配布する練習作品そのものが必要とする拡張や環境は、作品の中身から別に確認しよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-audience__how
         text: 「誰にどう届ける」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: distribution-audience__practice
   distribution-audience__practice:
-    - stage: distribution-audience__practiceBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -74,29 +110,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：誰にどう届ける
+          3 使い方
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-audience__prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の練習スプライトは標準ブロックで星を五つ並べる。会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認しよう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-audience__practice-0
         text: 受け手、機器、キーボードの有無、編集するか遊ぶかを一行ずつ書こう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-audience__practice-1
         text: 講座用スプライトのGをコード画面で実行し、基準の動きを確認するね。遊ぶ人にはGキーが必要な例であることを説明する。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-audience__practice-2
         text: 配布する作品が使う拡張と実行環境を一覧にしよう。会話ガイドを見せる場合と、練習作品だけ渡す場合を区別する。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-audience__practice-3
         text: 受け手が最初に開くリンクやファイルを一つに絞り、必要な環境と操作を案内するね。
         waitFor: advance
     - goto: distribution-audience__more
   distribution-audience__more:
-    - stage: distribution-audience__moreBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -107,7 +163,19 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：誰にどう届ける
+          4 補足
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-audience__question
         text: |-
           この場面で試すなら、どちら？
@@ -116,19 +184,27 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-audience__explanation
         text: A。渡す前に、受け取った人が最初にする行動を決めよう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-audience__caution-0
         text: 標準ブロックの練習スプライトが動くことと、作品全体の互換性は別。含まれている拡張や素材も確認する。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-audience__caution-1
         text: タッチ操作しか使えない相手には、Gキーだけの操作説明では不十分。実際に使える入力方法を用意して試す。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-audience__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -136,7 +212,7 @@ scenes:
         waitFor: advance
     - goto: distribution-format__motivation
   distribution-format__motivation:
-    - stage: distribution-format__motivationBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -147,21 +223,37 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：配布形式を選ぶ
+          1 動機
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-format__want
         text: SB3とHTMLのどちらを渡せばよいか、ファイル名だけで選んでいた。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-format__clarify
         text: 編集を続ける用途と、すぐ遊ぶ用途で選びたいのかな？
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-format__answer
         text: そう。どちらでも同じ拡張が動くとは限らないことも確かめたい。
         waitFor: advance
     - goto: distribution-format__feature
   distribution-format__feature:
-    - stage: distribution-format__featureBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -172,29 +264,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：配布形式を選ぶ
+          2 機能
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-format__capability
         text: 編集用ファイルと実行用の形式を区別し、受け手に必要なものを選べます。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-format__feature-0
         text: 拡張機能がある作品も、SB3 ならどこでも開く？
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-format__feature-1
         text: SB3 はブロックや素材をまとめられる。使った拡張やエディター機能が動くかどうかは、開く環境で確認しよう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-format__feature-2
         text: プラとモコの案内は、案内を受けられる Plus Editor で開く。必要なエディターを書いたほうが先へ進める。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-format__how
         text: 「配布形式を選ぶ」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: distribution-format__practice
   distribution-format__practice:
-    - stage: distribution-format__practiceBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -205,29 +317,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：配布形式を選ぶ
+          3 使い方
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-format__prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の練習スプライトは標準ブロックで星を五つ並べる。会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認しよう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-format__practice-0
         text: 編集してもらうなら作品ファイル、遊んでもらうなら対応する実行形式という用途を整理しよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-format__practice-1
         text: ファイルメニューで作品を書き出す方法を確認するね。実行用形式を作る場合は、対応するパッケージ化の手順と拡張の制約も読む。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-format__practice-2
         text: 選んだ形式を別の練習用の場所へ出力し、元の編集用ファイルも残そう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-format__practice-3
         text: 出力したものを開き、Gの操作と星5個の表示を確認するね。開発中のEditorで動いたという結果だけでは済ませない。
         waitFor: advance
     - goto: distribution-format__more
   distribution-format__more:
-    - stage: distribution-format__moreBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -238,7 +370,19 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：配布形式を選ぶ
+          4 補足
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-format__question
         text: |-
           この場面で試すなら、どちら？
@@ -247,19 +391,27 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-format__explanation
         text: B。ファイル形式と、その中の機能が動く条件を分けて確かめよう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-format__caution-0
         text: 実行用に書き出しても、素材の利用条件や外部通信の制約がなくなるわけではない。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-format__caution-1
         text: Plus専用の機能を含む作品を、別の実行環境で動くと確認なしに案内しない。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-format__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -267,7 +419,7 @@ scenes:
         waitFor: advance
     - goto: distribution-version__motivation
   distribution-version__motivation:
-    - stage: distribution-version__motivationBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -278,21 +430,37 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：配布版を保存する
+          1 動機
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-version__want
         text: 発表用と編集途中のファイルが混ざって、どれを開くか迷った。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-version__clarify
         text: 配る版を一つ決めて、あとで同じ内容を再現したいのかな？
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-version__answer
         text: うん。ファイル名と実際の中身が一致しているかも確認したい。
         waitFor: advance
     - goto: distribution-version__feature
   distribution-version__feature:
-    - stage: distribution-version__featureBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -303,29 +471,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：配布版を保存する
+          2 機能
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-version__capability
         text: 発表に使う版を固定し、ファイル名・保存内容・確認結果を対応させられます。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-version__feature-0
         text: 上書きが怖いから全部「最新版」にしよう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-version__feature-1
         text: 受け取る人が特定できる版名にしよう。例えば demo-v1.sb3 と demo-v2.sb3。どこを変えたかも一行残す。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-version__feature-2
         text: 発表直前に操作説明だけ直したら、更新したファイルを開き直し、発表で使う版に合わせるよ。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-version__how
         text: 「配布版を保存する」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: distribution-version__practice
   distribution-version__practice:
-    - stage: distribution-version__practiceBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -336,29 +524,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：配布版を保存する
+          3 使い方
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-version__prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の練習スプライトは標準ブロックで星を五つ並べる。会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認しよう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-version__practice-0
         text: 講座用スプライトのGで星5個・間隔60を確認し、この状態を配布する版として決めよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-version__practice-1
         text: 作品を保存して、版が分かるファイル名を付けるね。元の編集用と配布用を取り違えない場所へ置く。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-version__practice-2
         text: 保存したファイルを新しく開き、Gの入力値と実行結果が同じか確認しよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-version__practice-3
         text: 確認記録へファイル名・版・使用環境・結果を書くね。発表直前に修正した場合は、出力し直したファイルで必要な確認をやり直す。
         waitFor: advance
     - goto: distribution-version__more
   distribution-version__more:
-    - stage: distribution-version__moreBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -369,7 +577,19 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：配布版を保存する
+          4 補足
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-version__question
         text: |-
           この場面で試すなら、どちら？
@@ -378,19 +598,27 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-version__explanation
         text: A。どのファイルで感想や不具合が出たか、後から照合できる。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-version__caution-0
         text: ファイル名を変えただけでは中身の版は変わらない。Gitを使う場合はコミットと出力物の対応も残す。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-version__caution-1
         text: 実行で変わった変数や位置が保存される場合がある。受け手に見せたい初期状態を確認する。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-version__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -398,7 +626,7 @@ scenes:
         waitFor: advance
     - goto: distribution-instructions__motivation
   distribution-instructions__motivation:
-    - stage: distribution-instructions__motivationBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -409,21 +637,37 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：最初の操作を書く
+          1 動機
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-instructions__want
         text: 「Gを押して」と書いたのに、相手はコードの検索欄へGを入力していた。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-instructions__clarify
         text: どこへ入力して、何が起きれば成功かまで説明したいのかな？
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-instructions__answer
         text: そう。最初の一回を自分で再現できる手順にしたい。
         waitFor: advance
     - goto: distribution-instructions__feature
   distribution-instructions__feature:
-    - stage: distribution-instructions__featureBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -434,33 +678,55 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：最初の操作を書く
+          2 機能
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-instructions__capability
         text: 初めて開く人が、入力する場所と最初の成功までたどれる説明を書けます。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-instructions__feature-0
         text: 長い説明を全部読んでから、星を見てほしい！
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-instructions__feature-1
         text: まず一つ操作できるように、開き方・起動・最初の操作を書く。詳しい操作は、その次に書けるよ。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-instructions__feature-2
         text: この教材の練習なら「作品を開く、実行画面を表示してクリックする、Gキーを押す」と書ける。星が五つ現れることまで説明しよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-instructions__feature-3
         text: 「緑の旗、G キー、星が出る」の順なら、受け取った人が図を見ながら最初の操作を試せるね。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-instructions__how
         text: 「最初の操作を書く」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: distribution-instructions__practice
   distribution-instructions__practice:
-    - stage: distribution-instructions__practiceBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -471,29 +737,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：最初の操作を書く
+          3 使い方
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-instructions__prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の練習スプライトは標準ブロックで星を五つ並べる。会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認しよう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-instructions__practice-0
         text: 説明を「指定のEditorで作品を開く→実行画面を表示してクリックする→Gキーを一回押す→星が五つ現れる」と書こう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-instructions__practice-1
         text: この教材の練習はGから始まるので、不要な緑の旗の手順を足さずに試すね。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-instructions__practice-2
         text: コードを調べる人には、講座用スプライトのGのかたまりをクリックする方法も説明しよう。ほかのG処理がある作品では、この方法で対象を限定できる。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-instructions__practice-3
         text: 説明どおり別の人に操作してもらい、引っかかった言葉や場所を直すね。戻る方法や終了方法も短く添える。
         waitFor: advance
     - goto: distribution-instructions__more
   distribution-instructions__more:
-    - stage: distribution-instructions__moreBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -504,7 +790,19 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：最初の操作を書く
+          4 補足
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-instructions__question
         text: |-
           この場面で試すなら、どちら？
@@ -513,19 +811,27 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-instructions__explanation
         text: B。相手が始められる説明を短くし、補足は必要なところに置こう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-instructions__caution-0
         text: 操作の主語と対象を省かない。「そこを押す」ではなく「実行画面をクリックする」のように書く。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-instructions__caution-1
         text: この例の星は約1.8秒で消える。結果が一瞬で分からない場合は、見せ方や説明を調整する。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-instructions__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -533,7 +839,7 @@ scenes:
         waitFor: advance
     - goto: distribution-fresh-open__motivation
   distribution-fresh-open__motivation:
-    - stage: distribution-fresh-open__motivationBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -544,21 +850,37 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：新しい状態で開く
+          1 動機
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-fresh-open__want
         text: 作業中は動いたのに、保存したファイルを相手が開くと違う状態だった。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-fresh-open__clarify
         text: 配布物だけを新しく開いて、説明の最初から試したいのかな？
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-fresh-open__answer
         text: うん。自分のキャッシュや未保存の編集に頼らない確認がしたい。
         waitFor: advance
     - goto: distribution-fresh-open__feature
   distribution-fresh-open__feature:
-    - stage: distribution-fresh-open__featureBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -569,29 +891,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：新しい状態で開く
+          2 機能
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-fresh-open__capability
         text: 作者の開いたままの状態に頼らず、保存した配布物だけで動作を確かめられます。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-fresh-open__feature-0
         text: 手元で星が出たから、発表の準備は完了？
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-fresh-open__feature-1
         text: 保存したファイルを一度閉じ、案内どおり新しいウィンドウや別の人の環境で開こう。作者の手元の状態を前提にしないテストだよ。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-fresh-open__feature-2
         text: どのキーで最初に成功したか、必要な拡張を有効にしたか、使ったファイル名を一緒に記録する。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-fresh-open__how
         text: 「新しい状態で開く」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: distribution-fresh-open__practice
   distribution-fresh-open__practice:
-    - stage: distribution-fresh-open__practiceBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -602,30 +944,50 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：新しい状態で開く
+          3 使い方
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-fresh-open__prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の練習スプライトは標準ブロックで星を五つ並べる。会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認しよう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-fresh-open__practice-0
         text: 配布するファイルを保存し、編集中の作品も別に残そう。新しい作業場所で配布物を開く。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-fresh-open__practice-1
         text: 必要な拡張の読み込みや最初の操作を、書いた説明の順に行うね。途中で作者だけが知っている補足が必要なら説明へ追加する。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-fresh-open__practice-2
         text: Gで星5個・間隔60になることを確かめ、停止してからもう一度試そう。最初の一回だけ成功していないかを見る。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-fresh-open__practice-3
         text: 試したファイル名・環境・実際の結果を記録するね。別の機器でまだ試していないなら、その条件は未確認として残す。
         waitFor: advance
     - broadcastMessageAndWait: distribution-fresh-open__講座の操作を確かめる
     - goto: distribution-fresh-open__more
   distribution-fresh-open__more:
-    - stage: distribution-fresh-open__moreBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -636,7 +998,19 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：新しい状態で開く
+          4 補足
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-fresh-open__question
         text: |-
           この場面で試すなら、どちら？
@@ -645,19 +1019,27 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-fresh-open__explanation
         text: A。人に渡すファイルと説明を同じ条件で確かめよう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-fresh-open__caution-0
         text: 拡張がキャッシュされている環境での成功だけでは、初めての受け手が読み込めるか分からない。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-fresh-open__caution-1
         text: 新しく開くと現在の作品が置き換わる場合がある。未保存の編集を先に保存してから行う。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-fresh-open__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -665,7 +1047,7 @@ scenes:
         waitFor: advance
     - goto: distribution-showcase__motivation
   distribution-showcase__motivation:
-    - stage: distribution-showcase__motivationBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -676,21 +1058,37 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：発表して改善する
+          1 動機
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-showcase__want
         text: 発表でコードを全部説明しようとして、何ができる作品か伝わらなかった。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-showcase__clarify
         text: まず目的と一回の動作を見せて、その後に工夫を説明したいのかな？
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-showcase__answer
         text: そう。質問と次に直すことも分けて残したい。
         waitFor: advance
     - goto: distribution-showcase__feature
   distribution-showcase__feature:
-    - stage: distribution-showcase__featureBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -701,29 +1099,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：発表して改善する
+          2 機能
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-showcase__capability
         text: 発表の目的・操作・確認済みの版を揃え、質問から次の改善を整理できます。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-showcase__feature-0
         text: 発表のあとは、何を聞くと役に立つ？
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-showcase__feature-1
         text: 「どこから始めた？」「どこで止まった？」と、行動を尋ねよう。作品の説明と案内のどちらを改善するか決めやすい。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-showcase__feature-2
         text: 環境で起動できない場合に備えて、短い画面画像と操作説明を持っておく。試せる人には手元で触ってもらう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-showcase__how
         text: 「発表して改善する」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: distribution-showcase__practice
   distribution-showcase__practice:
-    - stage: distribution-showcase__practiceBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -734,29 +1152,49 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：発表して改善する
+          3 使い方
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-showcase__prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の練習スプライトは標準ブロックで星を五つ並べる。会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認しよう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-showcase__practice-0
         text: 「個数を変えると、同じ定義で星を並べられる作品です」のように、見せたいことを一文にしよう。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-showcase__practice-1
         text: 確認済みの配布版を開き、最初の操作で星が五つ現れる様子を見せるね。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-showcase__practice-2
         text: 必要なら個数の入力と定義の関係を示し、作品の目的に関係する工夫を説明しよう。出典や協力者の表示も確認する。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-showcase__practice-3
         text: 質問・観察した困りごと・作者の改善案を分けて記録するね。次に変える一つを決め、版と説明を更新してから再び試す。
         waitFor: advance
     - goto: distribution-showcase__more
   distribution-showcase__more:
-    - stage: distribution-showcase__moreBoard
+    - stage: board
     - Pura.show:
         skin: PuraExplain
         x: -85
@@ -767,7 +1205,19 @@ scenes:
         x: 85
         y: -95
         scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          配布・発表：発表して改善する
+          4 補足
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-showcase__question
         text: |-
           この場面で試すなら、どちら？
@@ -776,24 +1226,43 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-showcase__explanation
         text: B。実際の行動が分かる感想から、次の配布版の変更を一つ決めよう。
         waitFor: advance
     - Pura.say:
+        styles:
+          - pura
         stableId: distribution-showcase__caution-0
         text: 発表中に未確認の修正を本番の配布版へ上書きしない。変更したら別の版として確認する。
         waitFor: advance
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-showcase__caution-1
         text: 公開範囲に合わせて素材の条件、個人情報、接続先を確認する。作業用の認証情報を作品や説明へ含めない。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles:
+          - moko
         stableId: distribution-showcase__takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           実際の行動が分かる感想から、次の配布版の変更を一つ決めよう。
         waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
 assets:
   PuraExplain:
     kind: costume
@@ -807,83 +1276,19 @@ assets:
     kind: costume
     target: Moko
     name: MokoCelebrate
-  distribution-audience__motivationBoard:
+  board:
     kind: backdrop
-    name: distribution-audience__motivation
-  distribution-audience__featureBoard:
-    kind: backdrop
-    name: distribution-audience__feature
-  distribution-audience__practiceBoard:
-    kind: backdrop
-    name: distribution-audience__practice
-  distribution-audience__moreBoard:
-    kind: backdrop
-    name: distribution-audience__more
-  distribution-format__motivationBoard:
-    kind: backdrop
-    name: distribution-format__motivation
-  distribution-format__featureBoard:
-    kind: backdrop
-    name: distribution-format__feature
-  distribution-format__practiceBoard:
-    kind: backdrop
-    name: distribution-format__practice
-  distribution-format__moreBoard:
-    kind: backdrop
-    name: distribution-format__more
-  distribution-version__motivationBoard:
-    kind: backdrop
-    name: distribution-version__motivation
-  distribution-version__featureBoard:
-    kind: backdrop
-    name: distribution-version__feature
-  distribution-version__practiceBoard:
-    kind: backdrop
-    name: distribution-version__practice
-  distribution-version__moreBoard:
-    kind: backdrop
-    name: distribution-version__more
-  distribution-instructions__motivationBoard:
-    kind: backdrop
-    name: distribution-instructions__motivation
-  distribution-instructions__featureBoard:
-    kind: backdrop
-    name: distribution-instructions__feature
-  distribution-instructions__practiceBoard:
-    kind: backdrop
-    name: distribution-instructions__practice
-  distribution-instructions__moreBoard:
-    kind: backdrop
-    name: distribution-instructions__more
-  distribution-fresh-open__motivationBoard:
-    kind: backdrop
-    name: distribution-fresh-open__motivation
-  distribution-fresh-open__featureBoard:
-    kind: backdrop
-    name: distribution-fresh-open__feature
-  distribution-fresh-open__practiceBoard:
-    kind: backdrop
-    name: distribution-fresh-open__practice
-  distribution-fresh-open__moreBoard:
-    kind: backdrop
-    name: distribution-fresh-open__more
-  distribution-showcase__motivationBoard:
-    kind: backdrop
-    name: distribution-showcase__motivation
-  distribution-showcase__featureBoard:
-    kind: backdrop
-    name: distribution-showcase__feature
-  distribution-showcase__practiceBoard:
-    kind: backdrop
-    name: distribution-showcase__practice
-  distribution-showcase__moreBoard:
-    kind: backdrop
-    name: distribution-showcase__more
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
 actors:
   Pura: PuraExplain
   Moko: MokoThink
+  Heading: Heading
 cover:
-  backdrop: distribution-audience__motivationBoard
+  backdrop: board
 controls:
   keymaps:
     production:
