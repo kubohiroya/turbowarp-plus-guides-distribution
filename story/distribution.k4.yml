@@ -181,7 +181,7 @@ scenes:
           この場面で試すなら、どちら？
           A：相手の目的と環境から決める
           B：使っている環境を推測で決める
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -388,7 +388,7 @@ scenes:
           この場面で試すなら、どちら？
           A：拡張を確認せず万能と書く
           B：形式に加え実行環境を書く
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -595,7 +595,7 @@ scenes:
           この場面で試すなら、どちら？
           A：版と変更点を記録する
           B：同じ「最新版」を上書きする
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -808,7 +808,7 @@ scenes:
           この場面で試すなら、どちら？
           A：作者の意図を先にすべて説明する
           B：最初の成功までを3行で案内する
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1016,7 +1016,7 @@ scenes:
           この場面で試すなら、どちら？
           A：配布する版を開き直す
           B：作業中の画面だけを試す
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1223,7 +1223,7 @@ scenes:
           この場面で試すなら、どちら？
           A：「良かった？」だけを聞く
           B：止まった場面と使った版を聞く
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1292,7 +1292,6 @@ cover:
 controls:
   keymaps:
     tutorial:
-      Space: null
       ArrowLeft: history.previousAction
       ArrowRight: navigation.nextAction
       ArrowUp: history.previousScene
