@@ -176,7 +176,7 @@
         {
           "id": "prepare",
           "actor": "pura",
-          "text": "この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の練習スプライトは標準ブロックで星を五つ並べる。会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認しよう。",
+          "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の練習スプライトは標準ブロックで星を五つ並べる。会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認しよう。",
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -361,6 +361,52 @@
             }
           ]
         }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "title": "最初の操作を書く",
+      "description": "初めて開く人が、入力する場所と最初の成功までたどれる説明を書けます。",
+      "src": "assets/diagram-distribution-instructions-0.gif",
+      "captions": [
+        "開いたら実行画面をクリックする",
+        "Gキーを一度押す",
+        "星が五つ出れば操作成功"
+      ]
+    },
+    {
+      "category": "用語",
+      "title": "操作手順",
+      "description": "受け手が試す行動を順に並べた説明。操作後に何が見えるかも添える。",
+      "src": "assets/diagram-distribution-instructions-1.gif",
+      "captions": [
+        "操作手順とは？",
+        "受け手が試す行動を順に並べた説明",
+        "操作後に何が見えるかも添える"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "title": "最初の操作を書く（操作手順）",
+      "description": "Plus Editorで配布版を開く → 実行画面をクリックしてGを押す → 星が五つ出るまでの順を書き残す",
+      "src": "assets/diagram-distribution-instructions-2.gif",
+      "captions": [
+        "Plus Editorで配布版を開く",
+        "実行画面をクリックしてGを押す",
+        "星が五つ出るまでの順を書き残す"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "title": "最初は必ず緑の旗を押す？",
+      "description": "練習作品の入口はGキー。実際に試した開始操作だけを書こう。",
+      "src": "assets/diagram-distribution-instructions-3.gif",
+      "captions": [
+        "最初は必ず緑の旗を押す？",
+        "練習作品の入口はGキー",
+        "実際に試した開始操作だけを書こう"
       ]
     }
   ]
