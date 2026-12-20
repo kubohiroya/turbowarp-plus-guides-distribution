@@ -1,0 +1,8 @@
+{
+  "distribution-audience": "想定する受け手の機器・入力方法・利用環境を明記して、最初の入口を一つ選ぶ。",
+  "distribution-format": "編集用SB3と実行用の形式を使い分け、出力物を開いて星5個の表示を確認する。",
+  "distribution-version": "配布するファイル名・版・確認した環境と結果を対応させる。",
+  "distribution-instructions": "初めて使う人が最初の成功まで進める手順と終了方法を短く書く。",
+  "distribution-fresh-open": "保存済みファイルから新しく開き直し、作者の編集画面なしで同じ操作ができるか確認する。",
+  "distribution-showcase": "発表時の質問・観察・次の改善案を分け、次に変える一つを選ぶ。"
+}
