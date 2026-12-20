@@ -2,16 +2,16 @@
   "version": 1,
   "course": "distribution",
   "app": {
-    "version": "4.0.108",
-    "baseSha256": "99631795309f34ffb3d2159d415c5919b01da71afa2c0b14338f87de02103618",
-    "runtimeSha256": "238a83cc91b3fe7fd35fe4c8c7d4865bcfeea14888591cbafc39b41dd1fd2c57",
+    "version": "4.0.113",
+    "baseSha256": "85acff042444d4b59343e27471cd8398b5870be19c439fc402a3f9cb139aa014",
+    "runtimeSha256": "8b517c80f72f90c1fc25fbdea309efcb484fc36e8d2703584db4916a5af2996d",
     "requiredCapability": "direct-story-start-v1"
   },
   "artifacts": [
     {
       "filename": "distribution-audience-4.0.sb3",
-      "bytes": 1857316,
-      "sha256": "dbca24383538e6bf9156276ecd446b4ed801ca75d0e9f38db4488ceff8a48997",
+      "bytes": 1850401,
+      "sha256": "913de4f2463b8e5340cfe1ee752003e7552e967c518ad19fefe93073874d98e2",
       "source": "story/lessons/distribution-audience.k4.yml",
       "sourceSha256": "c91ec96ce6ab0e3222b9ecc3fed43a892bef22d5555eaa24ab29a2a4026a2923",
       "sections": 4,
@@ -27,8 +27,8 @@
     },
     {
       "filename": "distribution-format-4.0.sb3",
-      "bytes": 1857296,
-      "sha256": "9152ea1eb5f68995901991b32a0301f55150d4d303e3d422638114eddac4aa5d",
+      "bytes": 1850379,
+      "sha256": "462cd7b368b5278d8d34b933a34018bd25ba8c81c99e32efd3a9f6adf5ef0bff",
       "source": "story/lessons/distribution-format.k4.yml",
       "sourceSha256": "ee0274dde25b496a37c5aa830ff12614d83227c14e380d7df8a4c922f1be7e20",
       "sections": 4,
@@ -44,8 +44,8 @@
     },
     {
       "filename": "distribution-version-4.0.sb3",
-      "bytes": 1857354,
-      "sha256": "c396508c46b4cfe991bf396cdcda8904680a50741c9e6949ab7698e4421288a0",
+      "bytes": 1850439,
+      "sha256": "aee299c682b2b6bbcf0bf2baf1731877cdc73245f41b79273524a96b54100e94",
       "source": "story/lessons/distribution-version.k4.yml",
       "sourceSha256": "7e6f8c4eb6db80940b6024de89937e3be11b1423dcc1a54b6c27d29344471790",
       "sections": 4,
@@ -61,8 +61,8 @@
     },
     {
       "filename": "distribution-instructions-4.0.sb3",
-      "bytes": 1857686,
-      "sha256": "3f91d18cff4c80da0d15366e77ae8d18301d80359b7a598307ffee4da3f714b2",
+      "bytes": 1850773,
+      "sha256": "388d3c4a2ebae3d53a6cb6a9ba62a150b60e888e552156e9c0436b974b920efa",
       "source": "story/lessons/distribution-instructions.k4.yml",
       "sourceSha256": "9b964da361452695594198e33007beef2ef00fb140acf5c78511582014d4f293",
       "sections": 4,
@@ -78,8 +78,8 @@
     },
     {
       "filename": "distribution-fresh-open-4.0.sb3",
-      "bytes": 1858014,
-      "sha256": "fd486f50af1ae1e7557a3c82d8d3f6a938f9984010b1f70223e35bbefe490ca6",
+      "bytes": 1851058,
+      "sha256": "a262edb3f72a31d66ee9acc55298eb38fe44b880db7352492f10360b9a73ec25",
       "source": "story/lessons/distribution-fresh-open.k4.yml",
       "sourceSha256": "947dc705a6d31c0f57992aa756a68d1e4bacf7019e7b2eca6f4490b4e929142a",
       "sections": 4,
@@ -95,8 +95,8 @@
     },
     {
       "filename": "distribution-showcase-4.0.sb3",
-      "bytes": 1857562,
-      "sha256": "653d9b5a333c38378d780fbb09d58dc53b033c2066b3c7e3d984e88cd0444f77",
+      "bytes": 1850651,
+      "sha256": "1046e2d2bee4488ece53e4ad0ce0bf859d530acb1a695eab34b5bc491d479db4",
       "source": "story/lessons/distribution-showcase.k4.yml",
       "sourceSha256": "632742b527fab4951741e69f27d55b0a7fe62286d5a281cc2122ae9024a79737",
       "sections": 4,
@@ -112,8 +112,8 @@
     },
     {
       "filename": "distribution-4.0.sb3",
-      "bytes": 1892578,
-      "sha256": "9ac7222ba8dbef10035bf49ba59ff46f1a9d723fc832417b81f2d53f7def9b30",
+      "bytes": 1884680,
+      "sha256": "2c0867e0e31fdd983044432ecfbbfbde3b625f43952bb373c506bb81362ce344",
       "source": "story/distribution.k4.yml",
       "sourceSha256": "6ad0db49dc95cfb6845adff9c83487b8aee3448516a5a831095c83a2c5bac3c8",
       "sections": 24,
