@@ -76,7 +76,7 @@ scenes:
           - "には、渡すものが違う。"
         figure:
           asset: figure_distribution_audience
-          alt: "誰にどう届けるの説明図"
+          alt: "誰にどう届ける。相手から形式を選ぶ：遊ぶ人＝開いてすぐ操作、編集する人＝ブロックと素材を開く、渡すもの＝遊び方と必要な形式"
           caption: "誰にどう届ける"
         waitFor: advance
     - Pura.say:

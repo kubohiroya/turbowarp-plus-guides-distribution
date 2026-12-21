@@ -75,7 +75,7 @@ scenes:
           - "しよう。"
         figure:
           asset: figure_distribution_format
-          alt: "配布形式を選ぶの説明図"
+          alt: "配布形式を選ぶ。形式と使い道：SB3＝Editor で開いて編集、単一 HTML＝対応ブラウザーで遊ぶ、確認すること＝拡張・通信・機器の条件"
           caption: "配布形式を選ぶ"
         waitFor: advance
     - Pura.say:

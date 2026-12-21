@@ -74,7 +74,7 @@ scenes:
           - "で開こう。作者の手元の状態を前提にしないテストだよ。"
         figure:
           asset: figure_distribution_fresh_open
-          alt: "新しい状態で開くの説明図"
+          alt: "新しい状態で開く。渡すファイルを試す：配布用の SB3＝保存した版を選ぶ、別の状態で開く＝必要な拡張や素材を確認、動作確認＝案内どおりに遊べるか"
           caption: "新しい状態で開く"
         waitFor: advance
     - Pura.say:

@@ -74,7 +74,7 @@ scenes:
           - "を書く。詳しい操作は、その次に書けるよ。"
         figure:
           asset: figure_distribution_instructions
-          alt: "最初の操作を書くの説明図"
+          alt: "最初の操作を書く。起動直後に必要な説明：開始＝緑の旗を押す、最初の操作＝G を 1 回押す、見える結果＝星が並ぶ"
           caption: "最初の操作を書く"
         waitFor: advance
     - Pura.say:

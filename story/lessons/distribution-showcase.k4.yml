@@ -76,7 +76,7 @@ scenes:
           - "」と、行動を尋ねよう。作品の説明と案内のどちらを改善するか決めやすい。"
         figure:
           asset: figure_distribution_showcase
-          alt: "発表して改善するの説明図"
+          alt: "発表して改善する。反応を次につなぐ：見せる＝最初の操作を伝える、観察する＝相手が迷った場所を記録、次の版へ＝一つ変えてもう一度確認"
           caption: "発表して改善する"
         waitFor: advance
     - Pura.say:

@@ -76,7 +76,7 @@ scenes:
           - "。どこを変えたかも一行残す。"
         figure:
           asset: figure_distribution_version
-          alt: "配布版を保存するの説明図"
+          alt: "配布版を保存する。いつの作品を渡すか：作業中＝次の修正を続ける、配布版＝確認した SB3 を固定、記録＝版・ファイル名・試した環境"
           caption: "配布版を保存する"
         waitFor: advance
     - Pura.say:
