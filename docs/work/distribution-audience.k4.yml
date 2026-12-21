@@ -14,6 +14,9 @@ presentation:
   speakers:
     Pura: {name: プラ, side: left}
     Moko: {name: モコ, side: right}
+inlineStyles:
+  keyword: {color: "#1d4ed8", fontWeight: bold}
+  important: {fontWeight: bold}
 variables:
   title: 配布・発表：誰にどう届ける
   summary: 受け手の機器・入力方法・利用できるEditorに合わせて届け方を決められます。
@@ -65,7 +68,16 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-1
-        text: まず誰が何をするかを決めるよ。遊んで感想を送る人と、ブロックを開いて続きを作る人には、渡すものが違う。
+        text:
+          - "まず誰が何をするかを決めるよ。"
+          - span: {text: "遊んで感想を送る人", style: keyword}
+          - "と、"
+          - span: {text: "ブロックを開いて続きを作る人", style: keyword}
+          - "には、渡すものが違う。"
+        figure:
+          asset: figure_distribution_audience
+          alt: "誰にどう届ける。相手から形式を選ぶ：遊ぶ人＝開いてすぐ操作、編集する人＝ブロックと素材を開く、渡すもの＝遊び方と必要な形式"
+          caption: "誰にどう届ける"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -158,6 +170,12 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  figure_distribution_audience:
+    kind: image
+    file: figures/audience.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }
