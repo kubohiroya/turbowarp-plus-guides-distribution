@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 発表用と編集途中のファイルが混ざって、どれを開くか迷った。
+        text: "発表用と編集途中のファイルが混ざって、どれを開くか迷った。「最新」「最新2」「本当の最新」……どれ？"
         waitFor: advance
     - Pura.say:
         styles: [pura]

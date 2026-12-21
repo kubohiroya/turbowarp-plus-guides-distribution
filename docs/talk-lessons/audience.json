@@ -25,7 +25,7 @@
         {
           "id": "want",
           "actor": "moko",
-          "text": "自分のPCでは動くけれど、相手が同じアプリを使えるか分からない。",
+          "text": "自分のPCでは動くけれど、相手が同じアプリを使えるか分からない。ぼくのPCは、ぼくの言うことしか聞かないし。",
           "placement": {
             "pura": {
               "target": "code.workspace",

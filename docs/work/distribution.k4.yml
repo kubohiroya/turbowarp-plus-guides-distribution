@@ -46,7 +46,7 @@ scenes:
         styles:
           - moko
         anchor: distribution-audience__want
-        text: 自分のPCでは動くけれど、相手が同じアプリを使えるか分からない。
+        text: 自分のPCでは動くけれど、相手が同じアプリを使えるか分からない。ぼくのPCは、ぼくの言うことしか聞かないし。
         waitFor: advance
     - Pura.say:
         styles:
@@ -266,7 +266,7 @@ scenes:
         styles:
           - moko
         anchor: distribution-format__want
-        text: SB3とHTMLのどちらを渡せばよいか、ファイル名だけで選んでいた。
+        text: SB3とHTMLのどちらを渡せばよいか、ファイル名だけで選んでいた。名前だけでお弁当を選んだら、中身が野菜だけだったこともある。
         waitFor: advance
     - Pura.say:
         styles:
@@ -485,7 +485,7 @@ scenes:
         styles:
           - moko
         anchor: distribution-version__want
-        text: 発表用と編集途中のファイルが混ざって、どれを開くか迷った。
+        text: 発表用と編集途中のファイルが混ざって、どれを開くか迷った。「最新」「最新2」「本当の最新」……どれ？
         waitFor: advance
     - Pura.say:
         styles:
@@ -705,7 +705,7 @@ scenes:
         styles:
           - moko
         anchor: distribution-instructions__want
-        text: 「Gを押して」と書いたのに、相手はコードの検索欄へGを入力していた。
+        text: 「Gを押して」と書いたのに、相手はコードの検索欄へGを入力していた。ゲームを始める前に、検索の旅に出ちゃったんだね。
         waitFor: advance
     - Pura.say:
         styles:
@@ -927,7 +927,7 @@ scenes:
         styles:
           - moko
         anchor: distribution-fresh-open__want
-        text: 作業中は動いたのに、保存したファイルを相手が開くと違う状態だった。
+        text: 作業中は動いたのに、保存したファイルを相手が開くと違う状態だった。家では元気なのに、学校ではしゃべらない作品みたい。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1144,7 +1144,7 @@ scenes:
         styles:
           - moko
         anchor: distribution-showcase__want
-        text: 発表でコードを全部説明しようとして、何ができる作品か伝わらなかった。
+        text: 発表でコードを全部説明しようとして、何ができる作品か伝わらなかった。レシピを全部読み上げても、おいしさは伝わらないよね。
         waitFor: advance
     - Pura.say:
         styles:

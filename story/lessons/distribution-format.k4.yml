@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: SB3とHTMLのどちらを渡せばよいか、ファイル名だけで選んでいた。
+        text: "SB3とHTMLのどちらを渡せばよいか、ファイル名だけで選んでいた。名前だけでお弁当を選んだら、中身が野菜だけだったこともある。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
