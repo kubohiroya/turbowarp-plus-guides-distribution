@@ -34,17 +34,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
         styles: [moko]
-        stableId: want
+        anchor: want
         text: 「Gを押して」と書いたのに、相手はコードの検索欄へGを入力していた。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: clarify
+        anchor: clarify
         text: どこへ入力して、何が起きれば成功かまで説明したいのかな？
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: answer
+        anchor: answer
         text: そう。最初の一回を自分で再現できる手順にしたい。
         waitFor: advance
     - goto: feature
@@ -57,17 +57,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: capability
+        anchor: capability
         text: 初めて開く人が、入力する場所と最初の成功までたどれる説明を書けます。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-0
+        anchor: feature-0
         text: 長い説明を全部読んでから、星を見てほしい！
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-1
+        anchor: feature-1
         text:
           - "まず一つ操作できるように、"
           - span: {text: "開き方・起動・最初の操作", style: keyword}
@@ -79,17 +79,17 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-2
+        anchor: feature-2
         text: この教材の練習なら「作品を開く、実行画面を表示してクリックする、Gキーを押す」と書ける。星が五つ現れることまで説明しよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-3
+        anchor: feature-3
         text: 「緑の旗、G キー、星が出る」の順なら、受け取った人が図を見ながら最初の操作を試せるね。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: how
+        anchor: how
         text: 「最初の操作を書く」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
@@ -102,27 +102,27 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: prepare
+        anchor: prepare
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の練習スプライトは標準ブロックで星を五つ並べる。会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認しよう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-0
+        anchor: practice-0
         text: 説明を「指定のEditorで作品を開く→実行画面を表示してクリックする→Gキーを一回押す→星が五つ現れる」と書こう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-1
+        anchor: practice-1
         text: この教材の練習はGから始まるので、不要な緑の旗の手順を足さずに試すね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-2
+        anchor: practice-2
         text: コードを調べる人には、講座用スプライトのGのかたまりをクリックする方法も説明しよう。ほかのG処理がある作品では、この方法で対象を限定できる。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-3
+        anchor: practice-3
         text: 説明どおり別の人に操作してもらい、引っかかった言葉や場所を直すね。戻る方法や終了方法も短く添える。
         waitFor: advance
     - goto: more
@@ -135,7 +135,7 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: question
+        anchor: question
         text: |-
           この場面で試すなら、どちら？
           A：作者の意図を先にすべて説明する
@@ -144,23 +144,23 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: explanation
+        anchor: explanation
         text: B。相手が始められる説明を短くし、補足は必要なところに置こう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-0
+        anchor: caution-0
         text: 操作の主語と対象を省かない。「そこを押す」ではなく「実行画面をクリックする」のように書く。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: caution-1
+        anchor: caution-1
         text: この例の星は約1.8秒で消える。結果が一瞬で分からない場合は、見せ方や説明を調整する。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
-        stableId: takeaway
+        anchor: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           相手が始められる説明を短くし、補足は必要なところに置こう。
