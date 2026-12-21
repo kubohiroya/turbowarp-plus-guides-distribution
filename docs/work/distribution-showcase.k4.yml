@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 発表でコードを全部説明しようとして、何ができる作品か伝わらなかった。
+        text: "発表でコードを全部説明しようとして、何ができる作品か伝わらなかった。レシピを全部読み上げても、おいしさは伝わらないよね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

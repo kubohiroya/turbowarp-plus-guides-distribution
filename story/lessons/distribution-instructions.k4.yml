@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 「Gを押して」と書いたのに、相手はコードの検索欄へGを入力していた。
+        text: "「Gを押して」と書いたのに、相手はコードの検索欄へGを入力していた。ゲームを始める前に、検索の旅に出ちゃったんだね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

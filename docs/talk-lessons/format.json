@@ -25,7 +25,7 @@
         {
           "id": "want",
           "actor": "moko",
-          "text": "SB3とHTMLのどちらを渡せばよいか、ファイル名だけで選んでいた。",
+          "text": "SB3とHTMLのどちらを渡せばよいか、ファイル名だけで選んでいた。名前だけでお弁当を選んだら、中身が野菜だけだったこともある。",
           "placement": {
             "pura": {
               "target": "code.workspace",
