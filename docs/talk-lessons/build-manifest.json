@@ -5,7 +5,7 @@
   "lessons": 6,
   "sources": {
     "story/assessment-checks.json": "9c10fd3e22d143e1499d41208790c928b6e1cf494b42dcc8e70b0db12f3a1f94",
-    "scripts/guide-navigation.mjs": "be2490102128d4be70ecb305ce4119b892103891ba6bad480d0a768472956080",
+    "scripts/guide-navigation.mjs": "fcab233236f265e2dacc75a3bf604dd04c3f6673007fc8da0e42963d36b10691",
     "story/diagrams.tsv": "2fbda145fcd10c60b567810bd1a8f9cc9337e8f83b82abad1e34cf229a8e8580",
     "story/diagram-frames.json": "ca4b762f7cf8676a51f142866629f14498c64f51a0a48590a2d2238697455079",
     "scripts/diagram-index.mjs": "8c8b0be1e9e989bee736240081349582e7a232e07ff08df4b9eada0803854b3a",
@@ -35,13 +35,13 @@
     "exercises/talk/practice.ts": "c59536497a8d2938021778c23ae5f1997b25cfdde10ea69c9dc225df7cf1bbf8"
   },
   "files": {
-    "../practice-guide.html": "78746688dfcdb1cfc081492a2133c7ddfe3ab1c962a4758176f86fe51ff11769",
-    "../learning-path.html": "9255b185ea0d5c469d63ba83ae5ed8c31e9d32770557bf16423140757dcf53bd",
+    "../practice-guide.html": "f20865de3ea76866a2d1ce8f557e77e6bcc37e7b7439188d28a1d8af967ba690",
+    "../learning-path.html": "50c45bb5ad4dd122a241feed5329878cf94b54c79ea2105c8b0e3dcc30b687b3",
     "diagram-index.js": "06c07dd598753a8385b68a3a46481b107eb8803a4be1b78cd48224a05628d69f",
     "diagram-index.css": "b70f93352b013233fd21de2c9ddfe6066efdc779af08651eb22341364e723b0c",
     "index.json": "d226dc9436adb38fdaf82e616de34de25049405b2cdd404bcfb5593191e37a7c",
-    "index.html": "bc9d44c236214f613ccde06e13cdcba8b1d26f61f5dd127a3866da38105208ab",
-    "../index.html": "bd72acf61ba5c7cb2c968b1894f50aad447b347d32e093f4dfd3bacfdcf55056",
+    "index.html": "30b7582cc55b178748dc7b2cbd923b15bdfeedeb097af8cae6234de041d6b7ea",
+    "../index.html": "0a662531867ed523594aa609b6c35605cd1f5a0b8fd217c965b471818f381774",
     "practice-checks.json": "ac9779e7612309138b49729c0783cc2b839efa6d07870f998dbb809ecf4f3cac",
     "audience.json": "8217f0d5d0355d2ef121e88520fb1d9223e50b7f0db5cca3fa34132cf6a64761",
     "format.json": "202522de9b6129809adf544dd28b76b31a747815f0fa597e551f203cfc1fb3c6",
