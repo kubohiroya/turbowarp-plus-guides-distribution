@@ -34,17 +34,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
         styles: [moko]
-        stableId: want
-        text: 発表でコードを全部説明しようとして、何ができる作品か伝わらなかった。
+        anchor: want
+        text: "発表でコードを全部説明しようとして、何ができる作品か伝わらなかった。レシピを全部読み上げても、おいしさは伝わらないよね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: clarify
+        anchor: clarify
         text: まず目的と一回の動作を見せて、その後に工夫を説明したいのかな？
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: answer
+        anchor: answer
         text: そう。質問と次に直すことも分けて残したい。
         waitFor: advance
     - goto: feature
@@ -57,17 +57,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: capability
+        anchor: capability
         text: 発表の目的・操作・確認済みの版を揃え、質問から次の改善を整理できます。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-0
+        anchor: feature-0
         text: 発表のあとは、何を聞くと役に立つ？
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-1
+        anchor: feature-1
         text:
           - "「"
           - span: {text: "どこから始めた？", style: keyword}
@@ -81,12 +81,12 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-2
+        anchor: feature-2
         text: 環境で起動できない場合に備えて、短い画面画像と操作説明を持っておく。試せる人には手元で触ってもらう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: how
+        anchor: how
         text: 「発表して改善する」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
@@ -99,29 +99,29 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: prepare
+        anchor: prepare
         point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の練習スプライトは標準ブロックで星を五つ並べる。会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認しよう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-0
+        anchor: practice-0
         text: 「個数を変えると、同じ定義で星を並べられる作品です」のように、見せたいことを一文にしよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-1
+        anchor: practice-1
         text: 確認済みの配布版を開き、最初の操作で星が五つ現れる様子を見せるね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-2
+        anchor: practice-2
         point: {block: call, input: count}
         text: 必要なら個数の入力と定義の関係を示し、作品の目的に関係する工夫を説明しよう。出典や協力者の表示も確認する。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-3
+        anchor: practice-3
         text: 質問・観察した困りごと・作者の改善案を分けて記録するね。次に変える一つを決め、版と説明を更新してから再び試す。
         waitFor: advance
     - goto: more
@@ -134,7 +134,7 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: question
+        anchor: question
         text: |-
           この場面で試すなら、どちら？
           A：「良かった？」だけを聞く
@@ -143,23 +143,23 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: explanation
+        anchor: explanation
         text: B。実際の行動が分かる感想から、次の配布版の変更を一つ決めよう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-0
+        anchor: caution-0
         text: 発表中に未確認の修正を本番の配布版へ上書きしない。変更したら別の版として確認する。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: caution-1
+        anchor: caution-1
         text: 公開範囲に合わせて素材の条件、個人情報、接続先を確認する。作業用の認証情報を作品や説明へ含めない。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
-        stableId: takeaway
+        anchor: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           実際の行動が分かる感想から、次の配布版の変更を一つ決めよう。
