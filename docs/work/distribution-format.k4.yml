@@ -14,6 +14,9 @@ presentation:
   speakers:
     Pura: {name: プラ, side: left}
     Moko: {name: モコ, side: right}
+inlineStyles:
+  keyword: {color: "#1d4ed8", fontWeight: bold}
+  important: {fontWeight: bold}
 variables:
   title: 配布・発表：配布形式を選ぶ
   summary: 編集用ファイルと実行用の形式を区別し、受け手に必要なものを選べます。
@@ -65,7 +68,15 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-1
-        text: SB3 はブロックや素材をまとめられる。使った拡張やエディター機能が動くかどうかは、開く環境で確認しよう。
+        text:
+          - span: {text: "SB3", style: keyword}
+          - " はブロックや素材をまとめられる。使った拡張やエディター機能が動くかどうかは、"
+          - span: {text: "開く環境で確認", style: keyword}
+          - "しよう。"
+        figure:
+          asset: figure_distribution_format
+          alt: "配布形式を選ぶ。形式と使い道：SB3＝Editor で開いて編集、単一 HTML＝対応ブラウザーで遊ぶ、確認すること＝拡張・通信・機器の条件"
+          caption: "配布形式を選ぶ"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -158,6 +169,12 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  figure_distribution_format:
+    kind: image
+    file: figures/format.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }

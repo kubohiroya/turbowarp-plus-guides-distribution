@@ -99,7 +99,20 @@ scenes:
         styles:
           - pura
         stableId: distribution-audience__feature-1
-        text: まず誰が何をするかを決めるよ。遊んで感想を送る人と、ブロックを開いて続きを作る人には、渡すものが違う。
+        text:
+          - まず誰が何をするかを決めるよ。
+          - span:
+              text: 遊んで感想を送る人
+              style: keyword
+          - と、
+          - span:
+              text: ブロックを開いて続きを作る人
+              style: keyword
+          - には、渡すものが違う。
+        figure:
+          asset: figure_distribution_audience
+          alt: 誰にどう届ける。相手から形式を選ぶ：遊ぶ人＝開いてすぐ操作、編集する人＝ブロックと素材を開く、渡すもの＝遊び方と必要な形式
+          caption: 誰にどう届ける
         waitFor: advance
     - Pura.say:
         styles:
@@ -306,7 +319,19 @@ scenes:
         styles:
           - pura
         stableId: distribution-format__feature-1
-        text: SB3 はブロックや素材をまとめられる。使った拡張やエディター機能が動くかどうかは、開く環境で確認しよう。
+        text:
+          - span:
+              text: SB3
+              style: keyword
+          - " はブロックや素材をまとめられる。使った拡張やエディター機能が動くかどうかは、"
+          - span:
+              text: 開く環境で確認
+              style: keyword
+          - しよう。
+        figure:
+          asset: figure_distribution_format
+          alt: 配布形式を選ぶ。形式と使い道：SB3＝Editor で開いて編集、単一 HTML＝対応ブラウザーで遊ぶ、確認すること＝拡張・通信・機器の条件
+          caption: 配布形式を選ぶ
         waitFor: advance
     - Pura.say:
         styles:
@@ -513,7 +538,20 @@ scenes:
         styles:
           - pura
         stableId: distribution-version__feature-1
-        text: 受け取る人が特定できる版名にしよう。例えば demo-v1.sb3 と demo-v2.sb3。どこを変えたかも一行残す。
+        text:
+          - "受け取る人が特定できる版名にしよう。例えば "
+          - span:
+              text: demo-v1.sb3
+              style: keyword
+          - " と "
+          - span:
+              text: demo-v2.sb3
+              style: keyword
+          - 。どこを変えたかも一行残す。
+        figure:
+          asset: figure_distribution_version
+          alt: 配布版を保存する。いつの作品を渡すか：作業中＝次の修正を続ける、配布版＝確認した SB3 を固定、記録＝版・ファイル名・試した環境
+          caption: 配布版を保存する
         waitFor: advance
     - Pura.say:
         styles:
@@ -720,7 +758,16 @@ scenes:
         styles:
           - pura
         stableId: distribution-instructions__feature-1
-        text: まず一つ操作できるように、開き方・起動・最初の操作を書く。詳しい操作は、その次に書けるよ。
+        text:
+          - まず一つ操作できるように、
+          - span:
+              text: 開き方・起動・最初の操作
+              style: keyword
+          - を書く。詳しい操作は、その次に書けるよ。
+        figure:
+          asset: figure_distribution_instructions
+          alt: 最初の操作を書く。起動直後に必要な説明：開始＝緑の旗を押す、最初の操作＝G を 1 回押す、見える結果＝星が並ぶ
+          caption: 最初の操作を書く
         waitFor: advance
     - Pura.say:
         styles:
@@ -933,7 +980,16 @@ scenes:
         styles:
           - pura
         stableId: distribution-fresh-open__feature-1
-        text: 保存したファイルを一度閉じ、案内どおり新しいウィンドウや別の人の環境で開こう。作者の手元の状態を前提にしないテストだよ。
+        text:
+          - 保存したファイルを一度閉じ、案内どおり
+          - span:
+              text: 新しいウィンドウや別の人の環境
+              style: keyword
+          - で開こう。作者の手元の状態を前提にしないテストだよ。
+        figure:
+          asset: figure_distribution_fresh_open
+          alt: 新しい状態で開く。渡すファイルを試す：配布用の SB3＝保存した版を選ぶ、別の状態で開く＝必要な拡張や素材を確認、動作確認＝案内どおりに遊べるか
+          caption: 新しい状態で開く
         waitFor: advance
     - Pura.say:
         styles:
@@ -1141,7 +1197,20 @@ scenes:
         styles:
           - pura
         stableId: distribution-showcase__feature-1
-        text: 「どこから始めた？」「どこで止まった？」と、行動を尋ねよう。作品の説明と案内のどちらを改善するか決めやすい。
+        text:
+          - 「
+          - span:
+              text: どこから始めた？
+              style: keyword
+          - 」「
+          - span:
+              text: どこで止まった？
+              style: keyword
+          - 」と、行動を尋ねよう。作品の説明と案内のどちらを改善するか決めやすい。
+        figure:
+          asset: figure_distribution_showcase
+          alt: 発表して改善する。反応を次につなぐ：見せる＝最初の操作を伝える、観察する＝相手が迷った場所を記録、次の版へ＝一つ変えてもう一度確認
+          caption: 発表して改善する
         waitFor: advance
     - Pura.say:
         styles:
@@ -1299,6 +1368,48 @@ assets:
     kind: costume
     target: Heading
     name: Heading
+  figure_distribution_audience:
+    kind: image
+    file: lessons/figures/audience.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_distribution_format:
+    kind: image
+    file: lessons/figures/format.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_distribution_version:
+    kind: image
+    file: lessons/figures/version.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_distribution_instructions:
+    kind: image
+    file: lessons/figures/instructions.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_distribution_fresh_open:
+    kind: image
+    file: lessons/figures/fresh-open.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_distribution_showcase:
+    kind: image
+    file: lessons/figures/showcase.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
 actors:
   Pura: PuraExplain
   Moko: MokoThink
