@@ -100,6 +100,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の練習スプライトは標準ブロックで星を五つ並べる。会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認しよう。
         waitFor: advance
     - Pura.say:
@@ -110,6 +111,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-1
+        point: {block: key}
         text: 講座用スプライトのGをコード画面で実行し、基準の動きを確認するね。遊ぶ人にはGキーが必要な例であることを説明する。
         waitFor: advance
     - Pura.say:

@@ -162,6 +162,7 @@
           "id": "prepare",
           "actor": "pura",
           "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の練習スプライトは標準ブロックで星を五つ並べる。会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認しよう。",
+          "point": "code.workspace",
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -191,6 +192,9 @@
           "id": "practice-0",
           "actor": "pura",
           "text": "講座用スプライトのGで星5個・間隔60を確認し、この状態を配布する版として決めよう。",
+          "point": {
+            "block": "key"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -206,6 +210,7 @@
           "id": "practice-1",
           "actor": "moko",
           "text": "作品を保存して、版が分かるファイル名を付けるね。元の編集用と配布用を取り違えない場所へ置く。",
+          "point": "editor.fileMenu",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -221,6 +226,7 @@
           "id": "practice-2",
           "actor": "pura",
           "text": "保存したファイルを新しく開き、Gの入力値と実行結果が同じか確認しよう。",
+          "point": "editor.fileMenu",
           "placement": {
             "pura": {
               "target": "code.workspace",
