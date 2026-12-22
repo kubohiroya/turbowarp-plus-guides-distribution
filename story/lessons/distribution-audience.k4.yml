@@ -113,6 +113,10 @@ scenes:
         anchor: practice-1
         point: {block: key}
         text: 講座用スプライトのGをコード画面で実行し、基準の動きを確認するね。遊ぶ人にはGキーが必要な例であることを説明する。
+        figure:
+          asset: blocks_audience_g
+          alt: "「gキーが押されたとき」の台本。もしの中で「星を並べる 5 60」を呼び出します。帽子の「gキーが押されたとき」が赤い枠で囲まれています。"
+          caption: "基準の動きはGキーで始まる（赤い枠：gキーが押されたとき）"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -172,6 +176,13 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_audience_g:
+    kind: image
+    file: figures/blocks/audience-g.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_distribution_audience:
     kind: image
     file: figures/audience.svg

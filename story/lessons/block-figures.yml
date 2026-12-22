@@ -1,0 +1,46 @@
+# 会話に添えるブロック図の定義です。npm run figures:blocks で figures/blocks/*.svg を作ります
+# （Playwright が要ります。入っていなければ先に npm i --no-save playwright）。
+# 図は練習作品のブロックを Plus Editor で描き、そのまま静的な SVG に写したものです。PNG は使いません。
+#
+# anchors: 図を添えるセリフ。project: ブロックを読む作品。target: スプライト名。
+# parts: 上から並べる台本。script は帽子ブロックから下まで、block はそのブロックだけ。
+# highlight: 赤い枠で囲むブロック。opcode（カテゴリなしの名前でもよい）・hat（所属する台本の
+#            帽子ブロック）・label（値の一致）・has（値の一部）・nth（何番目か、0から）で選びます。
+output: figures/blocks
+figures:
+  audience:
+    - anchors: [practice-1]
+      file: audience-g.svg
+      project: docs/work/distribution-audience-4.0.sb3
+      target: 講座：誰にどう届ける
+      parts: [{script: {opcode: whenkeypressed, label: g}}]
+      highlight: [{opcode: whenkeypressed, label: g}]
+      caption: 基準の動きはGキーで始まる（赤い枠：gキーが押されたとき）
+      alt: 「gキーが押されたとき」の台本。もしの中で「星を並べる 5 60」を呼び出します。帽子の「gキーが押されたとき」が赤い枠で囲まれています。
+  instructions:
+    - anchors: [practice-2]
+      file: instructions-g-click.svg
+      project: docs/work/distribution-instructions-4.0.sb3
+      target: 講座：最初の操作を書く
+      parts: [{script: {opcode: whenkeypressed, label: g}}]
+      highlight: [{opcode: whenkeypressed, label: g}]
+      caption: コード画面でクリックするGのかたまり（赤い枠）
+      alt: 講座用スプライトの「gキーが押されたとき」の台本。この帽子が赤い枠で囲まれています。ここをクリックすると、この台本だけが動きます。
+  showcase:
+    - anchors: [practice-2]
+      file: showcase-call-define.svg
+      project: docs/work/distribution-showcase-4.0.sb3
+      target: 講座：発表して改善する
+      parts: [{script: {opcode: whenkeypressed, label: g}}, {script: {opcode: procedures_definition}}]
+      highlight: [{opcode: procedures_call}, {opcode: procedures_definition}]
+      caption: 個数の入力と定義の関係（赤い枠：星を並べる 5 60・定義の帽子）
+      alt: 上は「gキーが押されたとき」の台本で「星を並べる 5 60」が赤い枠、下は「星を並べる 個数 間隔」の定義で帽子が赤い枠です。最初の入力5が個数として定義に渡ります。
+  version:
+    - anchors: [practice-0, practice-2]
+      file: version-g-call.svg
+      project: docs/work/distribution-version-4.0.sb3
+      target: 講座：配布版を保存する
+      parts: [{script: {opcode: whenkeypressed, label: g}}]
+      highlight: [{opcode: procedures_call}]
+      caption: 配布する版のGの入力値（赤い枠：星を並べる 5 60）
+      alt: 「gキーが押されたとき」の台本。もしの中の「星を並べる 5 60」が赤い枠で囲まれています。個数5、間隔60です。
