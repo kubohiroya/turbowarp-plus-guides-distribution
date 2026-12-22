@@ -169,6 +169,10 @@ scenes:
         point:
           block: key
         text: 講座用スプライトのGをコード画面で実行し、基準の動きを確認するね。遊ぶ人にはGキーが必要な例であることを説明する。
+        figure:
+          asset: blocks_audience_g
+          alt: 「gキーが押されたとき」の台本。もしの中で「星を並べる 5 60」を呼び出します。帽子の「gキーが押されたとき」が赤い枠で囲まれています。
+          caption: 基準の動きはGキーで始まる（赤い枠：gキーが押されたとき）
         waitFor: advance
     - Pura.say:
         styles:
@@ -607,6 +611,10 @@ scenes:
         point:
           block: key
         text: 講座用スプライトのGで星5個・間隔60を確認し、この状態を配布する版として決めよう。
+        figure:
+          asset: blocks_version_g_call
+          alt: 「gキーが押されたとき」の台本。もしの中の「星を並べる 5 60」が赤い枠で囲まれています。個数5、間隔60です。
+          caption: 配布する版のGの入力値（赤い枠：星を並べる 5 60）
         waitFor: advance
     - Moko.say:
         styles:
@@ -621,6 +629,10 @@ scenes:
         anchor: distribution-version__practice-2
         point: editor.fileMenu
         text: 保存したファイルを新しく開き、Gの入力値と実行結果が同じか確認しよう。
+        figure:
+          asset: blocks_version_g_call
+          alt: 「gキーが押されたとき」の台本。もしの中の「星を並べる 5 60」が赤い枠で囲まれています。個数5、間隔60です。
+          caption: 配布する版のGの入力値（赤い枠：星を並べる 5 60）
         waitFor: advance
     - Moko.say:
         styles:
@@ -846,6 +858,10 @@ scenes:
         point:
           block: key
         text: コードを調べる人には、講座用スプライトのGのかたまりをクリックする方法も説明しよう。ほかのG処理がある作品では、この方法で対象を限定できる。
+        figure:
+          asset: blocks_instructions_g_click
+          alt: 講座用スプライトの「gキーが押されたとき」の台本。この帽子が赤い枠で囲まれています。ここをクリックすると、この台本だけが動きます。
+          caption: コード画面でクリックするGのかたまり（赤い枠）
         waitFor: advance
     - Moko.say:
         styles:
@@ -1289,6 +1305,10 @@ scenes:
           block: call
           input: count
         text: 必要なら個数の入力と定義の関係を示し、作品の目的に関係する工夫を説明しよう。出典や協力者の表示も確認する。
+        figure:
+          asset: blocks_showcase_call_define
+          alt: 上は「gキーが押されたとき」の台本で「星を並べる 5 60」が赤い枠、下は「星を並べる 個数 間隔」の定義で帽子が赤い枠です。最初の入力5が個数として定義に渡ります。
+          caption: 個数の入力と定義の関係（赤い枠：星を並べる 5 60・定義の帽子）
         waitFor: advance
     - Moko.say:
         styles:
@@ -1387,6 +1407,12 @@ assets:
     kind: costume
     target: Heading
     name: Heading
+  blocks_audience_g:
+    kind: image
+    file: lessons/figures/blocks/audience-g.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_distribution_audience:
     kind: image
     file: lessons/figures/audience.svg
@@ -1399,9 +1425,21 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
+  blocks_version_g_call:
+    kind: image
+    file: lessons/figures/blocks/version-g-call.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_distribution_version:
     kind: image
     file: lessons/figures/version.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_instructions_g_click:
+    kind: image
+    file: lessons/figures/blocks/instructions-g-click.svg
     delivery: embedded
     loading: eager
     retention: story
@@ -1414,6 +1452,12 @@ assets:
   figure_distribution_fresh_open:
     kind: image
     file: lessons/figures/fresh-open.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_showcase_call_define:
+    kind: image
+    file: lessons/figures/blocks/showcase-call-define.svg
     delivery: embedded
     loading: eager
     retention: story

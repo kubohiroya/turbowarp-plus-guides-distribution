@@ -121,6 +121,10 @@ scenes:
         anchor: practice-2
         point: {block: key}
         text: コードを調べる人には、講座用スプライトのGのかたまりをクリックする方法も説明しよう。ほかのG処理がある作品では、この方法で対象を限定できる。
+        figure:
+          asset: blocks_instructions_g_click
+          alt: "講座用スプライトの「gキーが押されたとき」の台本。この帽子が赤い枠で囲まれています。ここをクリックすると、この台本だけが動きます。"
+          caption: "コード画面でクリックするGのかたまり（赤い枠）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -175,6 +179,13 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_instructions_g_click:
+    kind: image
+    file: figures/blocks/instructions-g-click.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_distribution_instructions:
     kind: image
     file: figures/instructions.svg

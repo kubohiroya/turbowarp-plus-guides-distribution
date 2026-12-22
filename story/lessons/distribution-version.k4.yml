@@ -108,6 +108,10 @@ scenes:
         anchor: practice-0
         point: {block: key}
         text: 講座用スプライトのGで星5個・間隔60を確認し、この状態を配布する版として決めよう。
+        figure:
+          asset: blocks_version_g_call
+          alt: "「gキーが押されたとき」の台本。もしの中の「星を並べる 5 60」が赤い枠で囲まれています。個数5、間隔60です。"
+          caption: "配布する版のGの入力値（赤い枠：星を並べる 5 60）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -120,6 +124,10 @@ scenes:
         anchor: practice-2
         point: editor.fileMenu
         text: 保存したファイルを新しく開き、Gの入力値と実行結果が同じか確認しよう。
+        figure:
+          asset: blocks_version_g_call
+          alt: "「gキーが押されたとき」の台本。もしの中の「星を並べる 5 60」が赤い枠で囲まれています。個数5、間隔60です。"
+          caption: "配布する版のGの入力値（赤い枠：星を並べる 5 60）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -174,6 +182,13 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_version_g_call:
+    kind: image
+    file: figures/blocks/version-g-call.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_distribution_version:
     kind: image
     file: figures/version.svg
