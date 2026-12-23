@@ -1,0 +1,58 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>紙芝居の「次へ」は伝わる？｜プラとモコ</title><link rel="stylesheet" href="lesson.css">
+<header><a href="../talk-lessons/#chapter-04">配布・発表</a>　情報社会と情報デザイン
+<h1>紙芝居の「次へ」は伝わる？</h1>50分 × 2　プラとモコの制作実習</header>
+<main><div role="navigation" aria-label="上位の目次" data-guide-up style="display:flex;flex-wrap:wrap;gap:.25rem .6rem;align-items:center;margin:0 0 1rem;font:600 .92rem/2 system-ui,sans-serif"><a href="https://kubohiroya.github.io/turbowarp-plus-packages/">TurboWarp Plus プロジェクト</a><span aria-hidden="true" style="opacity:.6">›</span><a href="https://kubohiroya.github.io/turbowarp-plus-packages/courses.html">全講座一覧</a><span aria-hidden="true" style="opacity:.6">›</span><a href="https://kubohiroya.github.io/turbowarp-plus-guides-intro/talk-lessons/specialists.html">専門講座一覧</a><span aria-hidden="true" style="opacity:.6">›</span><a data-catalog href="../index.html">講座トップ</a></div>
+<p>学園祭で初めて紙芝居に触れる人が、自力で次の場面へ進めるようにしよう。個人名や本人の写真、連絡先は記入しない。記録はページを離れる前に手元に保存しよう。</p>
+<form>
+<article><h2>1　何を借りて、誰に見せる？　15分</h2>
+<p>モコ「教室で使った絵、学校の外にも見せていい？」<br>プラ「まず出典に戻ろう。加工して配る場合の条件はどこに書いてあるかな？」</p>
+<p><a href="https://kubohiroya.github.io/turbowarp-plus-guides-remix/talk-lessons/#chapter-02">リミックスの利用条件</a>を参照し、二場面の紙芝居から絵か音を一つ選ぶ。未確認なら自作の矢印や自分の言葉に置き換えよう。</p>
+<label>想定する相手・場所・つまずきの予想<textarea name="課題"></textarea></label>
+<label>素材名・作者・出典URL・利用条件・変更点・表示するクレジット<textarea name="出典"></textarea></label>
+<label>顔、声、背景、ファイル名から誰かが分からないか。確認方法と対処<textarea name="個人情報"></textarea></label>
+</article>
+<article><h2>2　同じ操作を三つの方法で伝える　35分</h2>
+<p>プラ「右向きの矢印だけで次へ進めるかな？」<br>モコ「音を出せない教室でも分かるか、比べたいな」</p>
+<p>まず案内文を書き、絵にする記号を選ぶ。文字のみ・画像のみ・音声のみを順に試す。最後に組み合わせ、無音でも伝わるように字幕を付けよう。音声はブラウザーで合成する。個人情報は入力しない。</p>
+<label>案内文・読み上げ原稿<input name="原稿" maxlength="60" value="ここを押して次の場面へ"></label>
+<label>画像<select name="画像"><option>右矢印</option><option>三角</option></select></label>
+<label>提示方法<select name="媒体"><option>文字</option><option>画像</option><option>音声</option><option>組み合わせ</option></select></label>
+<label><input type="checkbox" name="青"> 青に変える</label>
+<label><input type="checkbox" name="大"> 文字と画像を拡大</label>
+<label><input type="checkbox" name="字幕"> 字幕を付ける</label>
+<div id="scene"><p id="story" aria-live="polite">場面1　浜辺に小さな箱が流れ着いた。</p>
+<button type="button" id="advance"><svg aria-hidden="true" viewBox="0 0 60 32"><path fill="currentColor"/></svg><span></span></button>
+<p id="caption"></p></div>
+<button type="button" id="listen">音声を試す</button><button type="button" id="reset">場面1に戻す</button>
+<output id="audio" aria-live="polite"></output>
+<p>音が出ないときは同じ原稿をペアで読み上げる。画面を見ずに伝わるか、色を変えても意味が保たれるかも確認しよう。</p>
+<a class="go" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;screen=editor&amp;autoplay=1&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-kamishibai-authoring%2Fwork%2Fkamishibai-authoring-navigate-4.0.sb3" target="_blank" rel="noopener">Editorで「場面をつなぐ」を開く</a>
+<p>実習作品で案内の文言を変えて保存し、最初の場面から試す。画像の指定は<a href="https://kubohiroya.github.io/turbowarp-plus-guides-kamishibai-authoring/talk-lessons/#chapter-03">紙芝居の画像単元</a>を参照。上の試作と作品は自動同期しない。</p>
+<label>文字・画像・音声での違い。色、字幕、文字の大きさを選んだ理由<textarea name="媒体比較"></textarea></label>
+</article>
+<article><h2>3　説明しないで見てみよう　25分</h2>
+<p>モコ「押す場所、教えてあげたい！」<br>プラ「今は待って、どこで手が止まったか記録しよう」</p>
+<p><a href="https://kubohiroya.github.io/turbowarp-plus-guides-playtesting/talk-lessons/#chapter-02">観察の手順</a>を確認し、協力者に「次の場面を見てください」とだけ伝える。試す前に案を保存し、一つだけ変えて同じ条件で再試行。慣れの影響を振り返る。</p>
+<button type="button" id="before">現在の案を改善前として記録</button>
+<label>改善前の設定と観察事実（秒数、誤操作、発言など）<textarea name="改善前"></textarea></label>
+<label>変更を一つに絞った理由<textarea name="変更"></textarea></label>
+<button type="button" id="after">現在の案を改善後として記録</button>
+<label>改善後の設定と観察事実。予想と違った点や未解決の問題<textarea name="改善後"></textarea></label>
+</article>
+<article><h2>4　公開する範囲を決める　25分</h2>
+<p>プラ「AIが『この画像は自由に使える』って答えたら？」<br>モコ「元の配布ページと見比べよう。作者と見る人で困ることが違うかも」</p>
+<p><a href="https://kubohiroya.github.io/turbowarp-plus-guides-vibe-coding/talk-lessons/#chapter-10">AIの提案をテストする</a>。生成した説明の事実関係、素材の由来、表現の偏りを原資料と照合。AIを使わない場合は上の発言を検証する。出典が特定できない場合は未確認と書く。</p>
+<label>提案・照合先・分かったこと・採否<textarea name="AI検証"></textarea></label>
+<label>作者、初めて見る人、運営者それぞれの利益と不利益<textarea name="立場"></textarea></label>
+<label>公開範囲の案<select name="公開範囲"><option>保留</option><option>自分だけ</option><option>教室内</option><option>校内</option><option>一般公開</option></select></label>
+<label>その理由、公開後に起こり得る影響、取り下げ方法、次の改善<textarea name="判断"></textarea></label>
+<button type="button" id="save">実習記録を保存（テキスト）</button>
+<p>ここでは公開操作を行わない。<a href="../talk-lessons/#chapter-05">別の環境で開き直す手順</a>で配布版も確認しよう。</p></article></form>
+<details><summary>教員向け　授業の進め方と評価例</summary>
+<p>第1時は問題発見と素材の確認、三媒体の制作。第2時は観察、再設計、公開判断の相互説明。端末が1台なら制作者と観察者を交代する。</p>
+<ul><li>中学校 技術D(1)(4)　操作を支える工夫を探し、選択理由を説明する。例「音声は画面を見なくても届くが、周囲にも聞こえるので字幕を併用した」。</li>
+<li>情報Ⅰ(1)(2)・SP・HCI　出典、プライバシー、利用者への影響と観察事実を結び付ける。例「矢印を再生だと思ったため『次へ』を追加。再試行時の迷いは減ったが、慣れの影響もある」。</li>
+<li>情報Ⅱ(1)(2)・MR　媒体ごとの制約を説明し、公開条件と再検証方法を提案する。例「転載条件が不明の写真は自作図に交換。騒音下と無音の両方で字幕を試す」。</li></ul>
+<p>作品だけなら制作段階。前後の観察事実を示せれば改善段階。異なる立場の得失と残る不確実性まで説明できれば評価段階。各領域の一部を扱う。</p></details>
+</main><script src="media.js"></script></html>
