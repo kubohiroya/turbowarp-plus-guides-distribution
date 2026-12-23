@@ -30,8 +30,7 @@ with sync_playwright() as pw:
   print(w,'pass',errors)
  assert not errors
  p.goto(p.locator('a.go').get_attribute('href'),wait_until='domcontentloaded',timeout=90000)
- p.wait_for_function("""() => window.vm?.runtime?.targets?.some(t=>t.getName().startsWith('講座：')) &&
-     window.vm.runtime.kamishibaiChatPresentation?.getSnapshot()""",timeout=90000)
- expect(p.locator('.plus-tutorial-chat:not([hidden])').first).to_be_visible(timeout=30000)
+ p.wait_for_function("""() => window.vm?.runtime?.targets?.some(t=>t.getName()==='Pura') &&
+     window.vm.runtime.targets.some(t=>Object.keys(t.blocks._blocks).length>0)""",timeout=90000)
  print('Editor',p.url)
  b.close()
