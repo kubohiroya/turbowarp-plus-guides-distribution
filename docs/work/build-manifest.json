@@ -26,9 +26,9 @@
   },
   "sources": {
     "scripts/build.ts": "92ae4af63b1ffe125769102d963d3d8cec7906764039a995106958503ae815af",
-    "scripts/kamishibai-loader.ts": "779d7308f028f49beef6f6dde9198f88c717cabd03559b99f68e58c868f502d4",
+    "scripts/kamishibai-loader.ts": "e4a9618a3547ea9e7807b8c9af78e6a586b10daa2cdf9378d313d67d126845eb",
     "scripts/build-dsl-lessons.ts": "0e7b23b97d99d20c2aac99a899a2f51c63bd23e58d7ba317ffe64550d9080f53",
-    "scripts/lesson-dsl.ts": "150e5215ceac9769265a4ea183071104838e5bf3d4dd65143fb45700858a83ae",
+    "scripts/lesson-dsl.ts": "eed3485a8c594de0be75649d62546563db78c10e52b952b62d79287d0e87704c",
     "story/course.json": "e31726ddd639b01dd1865bf540ae03c7d46ccd93d274c48d4a1519236c41f5a5",
     "story/lessons/distribution-audience.k4.yml": "a2e76d04b76ff9a0a295e1937d05dccfc659bf07ebb95bd1e9f9f98034b5dcce",
     "story/lessons/distribution-format.k4.yml": "3ac797755824444e8160b5fcb3d8d127e8943db292a3aaf06d708fd6dcad4adf",
