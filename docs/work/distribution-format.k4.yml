@@ -112,6 +112,10 @@ scenes:
         anchor: practice-1
         point: editor.fileMenu
         text: ファイルメニューで作品を書き出す方法を確認するね。実行用形式を作る場合は、対応するパッケージ化の手順と拡張の制約も読む。
+        figure:
+          asset: result_format_practice_1
+          alt: "ファイルメニューが開いている。「プロジェクトを保存」と、「書き出し・公開」の中の「書き出し…」が赤い枠で囲まれている。"
+          caption: "「ファイル」を開いた画面：編集用は「プロジェクトを保存」、遊ぶ人向けは「書き出し…」"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -122,6 +126,10 @@ scenes:
         styles: [moko]
         anchor: practice-3
         text: 出力したものを開き、Gの操作と星5個の表示を確認するね。開発中のEditorで動いたという結果だけでは済ませない。
+        figure:
+          asset: result_format_practice_3
+          alt: "Gを実行した後のステージ。星が五つ並び、表示した数は5、最後の間隔は60。"
+          caption: "出力したものでも、この結果になるか確かめる"
         waitFor: advance
     - goto: more
   more:
@@ -171,6 +179,14 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_format_practice_1:
+    kind: image
+    file: figures/results/format-practice-1.svg
+    delivery: embedded
+  result_format_practice_3:
+    kind: image
+    file: figures/results/format-practice-3.svg
+    delivery: embedded
   figure_distribution_format:
     kind: image
     file: figures/format.svg

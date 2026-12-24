@@ -116,6 +116,10 @@ scenes:
         styles: [pura]
         anchor: practice-2
         text: Gで星5個・間隔60になることを確かめ、停止してからもう一度試そう。最初の一回だけ成功していないかを見る。
+        figure:
+          asset: result_fresh_open_practice_2
+          alt: "一回目は星が五つ並ぶ。停止すると星は消える。もう一度Gを押すと、また五つ並ぶ。"
+          caption: "一回目・止めた後・二回目：二回目も同じ五つ"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -171,6 +175,10 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_fresh_open_practice_2:
+    kind: image
+    file: figures/results/fresh-open-practice-2.svg
+    delivery: embedded
   figure_distribution_fresh_open:
     kind: image
     file: figures/fresh-open.svg

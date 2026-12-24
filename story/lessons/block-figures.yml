@@ -8,15 +8,6 @@
 #            帽子ブロック）・label（値の一致）・has（値の一部）・nth（何番目か、0から）で選びます。
 output: figures/blocks
 figures:
-  audience:
-    - anchors: [practice-1]
-      file: audience-g.svg
-      project: docs/work/distribution-audience-4.0.sb3
-      target: 講座：誰にどう届ける
-      parts: [{script: {opcode: whenkeypressed, label: g}}]
-      highlight: [{opcode: whenkeypressed, label: g}]
-      caption: 基準の動きはGキーで始まる（赤い枠：gキーが押されたとき）
-      alt: 「gキーが押されたとき」の台本。もしの中で「星を並べる 5 60」を呼び出します。帽子の「gキーが押されたとき」が赤い枠で囲まれています。
   instructions:
     - anchors: [practice-2]
       file: instructions-g-click.svg
@@ -36,7 +27,7 @@ figures:
       caption: 個数の入力と定義の関係（赤い枠：星を並べる 5 60・定義の帽子）
       alt: 上は「gキーが押されたとき」の台本で「星を並べる 5 60」が赤い枠、下は「星を並べる 個数 間隔」の定義で帽子が赤い枠です。最初の入力5が個数として定義に渡ります。
   version:
-    - anchors: [practice-0, practice-2]
+    - anchors: [practice-2]
       file: version-g-call.svg
       project: docs/work/distribution-version-4.0.sb3
       target: 講座：配布版を保存する
