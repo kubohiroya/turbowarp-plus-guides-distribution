@@ -170,9 +170,9 @@ scenes:
           block: key
         text: 講座用スプライトのGをコード画面で実行し、基準の動きを確認するね。遊ぶ人にはGキーが必要な例であることを説明する。
         figure:
-          asset: blocks_audience_g
-          alt: 「gキーが押されたとき」の台本。もしの中で「星を並べる 5 60」を呼び出します。帽子の「gキーが押されたとき」が赤い枠で囲まれています。
-          caption: 基準の動きはGキーで始まる（赤い枠：gキーが押されたとき）
+          asset: result_audience_practice_1
+          alt: Gキーの帽子が赤い枠で囲まれている。ステージに星が五つ並び、表示した数は5、最後の間隔は60。
+          caption: 基準の動き：Gで星が五つ並ぶ
         waitFor: advance
     - Pura.say:
         styles:
@@ -394,6 +394,10 @@ scenes:
         anchor: distribution-format__practice-1
         point: editor.fileMenu
         text: ファイルメニューで作品を書き出す方法を確認するね。実行用形式を作る場合は、対応するパッケージ化の手順と拡張の制約も読む。
+        figure:
+          asset: result_format_practice_1
+          alt: ファイルメニューが開いている。「プロジェクトを保存」と、「書き出し・公開」の中の「書き出し…」が赤い枠で囲まれている。
+          caption: 「ファイル」を開いた画面：編集用は「プロジェクトを保存」、遊ぶ人向けは「書き出し…」
         waitFor: advance
     - Pura.say:
         styles:
@@ -406,6 +410,10 @@ scenes:
           - moko
         anchor: distribution-format__practice-3
         text: 出力したものを開き、Gの操作と星5個の表示を確認するね。開発中のEditorで動いたという結果だけでは済ませない。
+        figure:
+          asset: result_format_practice_3
+          alt: Gを実行した後のステージ。星が五つ並び、表示した数は5、最後の間隔は60。
+          caption: 出力したものでも、この結果になるか確かめる
         waitFor: advance
     - goto: distribution-format__more
   distribution-format__more:
@@ -612,9 +620,9 @@ scenes:
           block: key
         text: 講座用スプライトのGで星5個・間隔60を確認し、この状態を配布する版として決めよう。
         figure:
-          asset: blocks_version_g_call
-          alt: 「gキーが押されたとき」の台本。もしの中の「星を並べる 5 60」が赤い枠で囲まれています。個数5、間隔60です。
-          caption: 配布する版のGの入力値（赤い枠：星を並べる 5 60）
+          asset: result_version_practice_0
+          alt: 赤い枠で囲まれた「星を並べる 5 60」と、実行後のステージ。星が五つ並び、表示した数は5、最後の間隔は60。
+          caption: 配布する版の結果：星5個・間隔60
         waitFor: advance
     - Moko.say:
         styles:
@@ -622,6 +630,10 @@ scenes:
         anchor: distribution-version__practice-1
         point: editor.fileMenu
         text: 作品を保存して、版が分かるファイル名を付けるね。元の編集用と配布用を取り違えない場所へ置く。
+        figure:
+          asset: result_version_practice_1
+          alt: 「プロジェクトを保存」の画面。名前の欄に「星を並べる-v1」と入り、赤い枠で囲まれている。保存先はSB3ファイル。
+          caption: 保存の画面：名前に版を入れてから「保存先を選ぶ…」
         waitFor: advance
     - Pura.say:
         styles:
@@ -1080,6 +1092,10 @@ scenes:
           - pura
         anchor: distribution-fresh-open__practice-2
         text: Gで星5個・間隔60になることを確かめ、停止してからもう一度試そう。最初の一回だけ成功していないかを見る。
+        figure:
+          asset: result_fresh_open_practice_2
+          alt: 一回目は星が五つ並ぶ。停止すると星は消える。もう一度Gを押すと、また五つ並ぶ。
+          caption: 一回目・止めた後・二回目：二回目も同じ五つ
         waitFor: advance
     - Moko.say:
         styles:
@@ -1296,6 +1312,10 @@ scenes:
           - moko
         anchor: distribution-showcase__practice-1
         text: 確認済みの配布版を開き、最初の操作で星が五つ現れる様子を見せるね。
+        figure:
+          asset: result_showcase_practice_1
+          alt: ステージに星が五つ、同じ間隔で横に並ぶ。
+          caption: 最初の操作（G）で見せる画面
         waitFor: advance
     - Pura.say:
         styles:
@@ -1407,24 +1427,38 @@ assets:
     kind: costume
     target: Heading
     name: Heading
-  blocks_audience_g:
+  result_audience_practice_1:
     kind: image
-    file: lessons/figures/blocks/audience-g.svg
+    file: lessons/figures/results/audience-practice-1.svg
     delivery: embedded
-    loading: eager
-    retention: story
   figure_distribution_audience:
     kind: image
     file: lessons/figures/audience.svg
     delivery: embedded
     loading: eager
     retention: story
+  result_format_practice_1:
+    kind: image
+    file: lessons/figures/results/format-practice-1.svg
+    delivery: embedded
+  result_format_practice_3:
+    kind: image
+    file: lessons/figures/results/format-practice-3.svg
+    delivery: embedded
   figure_distribution_format:
     kind: image
     file: lessons/figures/format.svg
     delivery: embedded
     loading: eager
     retention: story
+  result_version_practice_1:
+    kind: image
+    file: lessons/figures/results/version-practice-1.svg
+    delivery: embedded
+  result_version_practice_0:
+    kind: image
+    file: lessons/figures/results/version-practice-0.svg
+    delivery: embedded
   blocks_version_g_call:
     kind: image
     file: lessons/figures/blocks/version-g-call.svg
@@ -1449,12 +1483,20 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
+  result_fresh_open_practice_2:
+    kind: image
+    file: lessons/figures/results/fresh-open-practice-2.svg
+    delivery: embedded
   figure_distribution_fresh_open:
     kind: image
     file: lessons/figures/fresh-open.svg
     delivery: embedded
     loading: eager
     retention: story
+  result_showcase_practice_1:
+    kind: image
+    file: lessons/figures/results/showcase-practice-1.svg
+    delivery: embedded
   blocks_showcase_call_define:
     kind: image
     file: lessons/figures/blocks/showcase-call-define.svg

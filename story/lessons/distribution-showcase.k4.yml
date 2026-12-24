@@ -112,6 +112,10 @@ scenes:
         styles: [moko]
         anchor: practice-1
         text: 確認済みの配布版を開き、最初の操作で星が五つ現れる様子を見せるね。
+        figure:
+          asset: result_showcase_practice_1
+          alt: "ステージに星が五つ、同じ間隔で横に並ぶ。"
+          caption: "最初の操作（G）で見せる画面"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -176,6 +180,10 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_showcase_practice_1:
+    kind: image
+    file: figures/results/showcase-practice-1.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_showcase_call_define:
     kind: image

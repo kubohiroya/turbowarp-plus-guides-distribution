@@ -109,15 +109,19 @@ scenes:
         point: {block: key}
         text: 講座用スプライトのGで星5個・間隔60を確認し、この状態を配布する版として決めよう。
         figure:
-          asset: blocks_version_g_call
-          alt: "「gキーが押されたとき」の台本。もしの中の「星を並べる 5 60」が赤い枠で囲まれています。個数5、間隔60です。"
-          caption: "配布する版のGの入力値（赤い枠：星を並べる 5 60）"
+          asset: result_version_practice_0
+          alt: "赤い枠で囲まれた「星を並べる 5 60」と、実行後のステージ。星が五つ並び、表示した数は5、最後の間隔は60。"
+          caption: "配布する版の結果：星5個・間隔60"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
         point: editor.fileMenu
         text: 作品を保存して、版が分かるファイル名を付けるね。元の編集用と配布用を取り違えない場所へ置く。
+        figure:
+          asset: result_version_practice_1
+          alt: "「プロジェクトを保存」の画面。名前の欄に「星を並べる-v1」と入り、赤い枠で囲まれている。保存先はSB3ファイル。"
+          caption: "保存の画面：名前に版を入れてから「保存先を選ぶ…」"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -182,6 +186,14 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_version_practice_1:
+    kind: image
+    file: figures/results/version-practice-1.svg
+    delivery: embedded
+  result_version_practice_0:
+    kind: image
+    file: figures/results/version-practice-0.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_version_g_call:
     kind: image
