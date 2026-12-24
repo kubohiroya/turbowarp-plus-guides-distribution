@@ -180,11 +180,11 @@
             },
             {
               "label": "機能ガイド：保存と書き出し",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/save/"
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/save/"
             },
             {
               "label": "機能ガイド：実行画面",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/stage/"
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/stage/"
             }
           ]
         },
@@ -343,11 +343,11 @@
             },
             {
               "label": "機能ガイド：保存と書き出し",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/save/"
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/save/"
             },
             {
               "label": "機能ガイド：実行画面",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/stage/"
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/stage/"
             }
           ]
         }
