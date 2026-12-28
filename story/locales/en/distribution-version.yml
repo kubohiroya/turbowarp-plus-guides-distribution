@@ -1,0 +1,141 @@
+# distribution-version の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: 配布・発表：配布版を保存する
+    en: "Sharing and presenting: Save the version to share"
+  - ja: 講座：配布版を保存する
+    en: "Lesson: Save the version to share"
+  - ja: 発表に使う版を固定し、ファイル名・保存内容・確認結果を対応させられます。
+    en: Settle on the version to present, and match the file name, the saved contents and the results you checked.
+lines:
+  want:
+    ja: 発表用と編集途中のファイルが混ざって、どれを開くか迷った。「最新」「最新2」「本当の最新」……どれ？
+    en: My files for presenting and for editing got mixed up, and I didn't know which one to open. "Latest", "Latest 2", "The real latest"... which one?
+  clarify:
+    ja: 配る版を一つ決めて、あとで同じ内容を再現したいのかな？
+    en: So you want to settle on one version to share, and be able to get the same contents again later?
+  answer:
+    ja: うん。ファイル名と実際の中身が一致しているかも確認したい。
+    en: Yes. I also want to check that the file name matches what's really in it.
+  capability:
+    ja: 発表に使う版を固定し、ファイル名・保存内容・確認結果を対応させられます。
+    en: You can settle on the version to present, and match the file name, the saved contents and the results you checked.
+  feature-0:
+    ja: 上書きが怖いから全部「最新版」にしよう。
+    en: I'm scared of overwriting, so I'll call them all "latest version".
+  feature-1:
+    ja: 受け取る人が特定できる版名にしよう。例えば demo-v1.sb3 と demo-v2.sb3。どこを変えたかも一行残す。
+    en:
+      - "Use version names that let the receiver tell which one it is, such as "
+      - span:
+          text: demo-v1.sb3
+          style: keyword
+      - " and "
+      - span:
+          text: demo-v2.sb3
+          style: keyword
+      - . Leave a line about what you changed, too.
+    figure:
+      alt:
+        ja: 配布版を保存する。いつの作品を渡すか：作業中＝次の修正を続ける、配布版＝確認した SB3 を固定、記録＝版・ファイル名・試した環境
+        en: "Save the version to share. Which one do you hand over? In progress: carry on with the next fix. Version to share: keep the SB3 you checked. Notes: version, file name and environment tested."
+      caption:
+        ja: 配布版を保存する
+        en: Save the version to share
+  feature-2:
+    ja: 発表直前に操作説明だけ直したら、更新したファイルを開き直し、発表で使う版に合わせるよ。
+    en: If you fix just the instructions right before presenting, open the updated file again, and make sure it's the version you'll present.
+  how:
+    ja: 「配布版を保存する」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Save the version to share" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: 講座用スプライトのGで星5個・間隔60を確認し、この状態を配布する版として決めよう。
+    en: Check 5 stars with a spacing of 60 using the lesson sprite's G, and settle on this state as the version to share.
+    figure:
+      alt:
+        ja: 赤い枠で囲まれた「星を並べる 5 60」と、実行後のステージ。星が五つ並び、表示した数は5、最後の間隔は60。
+        en: '"line up stars 5 60", outlined in red, and the stage after running it. Five stars are lined up, stars shown is 5 and last spacing is 60.'
+      caption:
+        ja: 配布する版の結果：星5個・間隔60
+        en: "The version to share: 5 stars, spacing 60"
+  practice-1:
+    ja: 作品を保存して、版が分かるファイル名を付けるね。元の編集用と配布用を取り違えない場所へ置く。
+    en: I'll save the project with a file name that shows the version. I'll put the original for editing and the one for sharing where I won't mix them up.
+    figure:
+      alt:
+        ja: 「プロジェクトを保存」の画面。名前の欄に「星を並べる-v1」と入り、赤い枠で囲まれている。保存先はSB3ファイル。
+        en: The "Save Project" screen. The name field says "line-up-stars-v1" and is outlined in red. It saves to an SB3 file.
+      caption:
+        ja: 保存の画面：名前に版を入れてから「保存先を選ぶ…」
+        en: 'The save screen: put the version in the name, then "Choose Where to Save…"'
+  practice-2:
+    ja: 保存したファイルを新しく開き、Gの入力値と実行結果が同じか確認しよう。
+    en: Open the saved file afresh, and check that the input values of G and the result are the same.
+    figure:
+      alt:
+        ja: 「gキーが押されたとき」の台本。もしの中の「星を並べる 5 60」が赤い枠で囲まれています。個数5、間隔60です。
+        en: The "when g key pressed" script. Inside the if block, "line up stars 5 60" is outlined in red. The count is 5 and the spacing is 60.
+      caption:
+        ja: 配布する版のGの入力値（赤い枠：星を並べる 5 60）
+        en: The input values of G in the version to share ("line up stars 5 60" outlined in red)
+  practice-3:
+    ja: 確認記録へファイル名・版・使用環境・結果を書くね。発表直前に修正した場合は、出力し直したファイルで必要な確認をやり直す。
+    en: I'll write the file name, version, environment and result in my notes. If I fix something right before presenting, I'll export it again and redo the checks that file needs.
+  question:
+    ja: |-
+      この場面で試すなら、どちら？
+      A：版と変更点を記録する
+      B：同じ「最新版」を上書きする
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Which would you try here?
+      A: Record the version and what changed
+      B: Keep overwriting the same "latest version"
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: A。どのファイルで感想や不具合が出たか、後から照合できる。
+    en: A. You can check later which file a comment or a problem was about.
+  caution-0:
+    ja: ファイル名を変えただけでは中身の版は変わらない。Gitを使う場合はコミットと出力物の対応も残す。
+    en: Changing just the file name doesn't change the version of what's inside. If you use Git, also note which commit each exported file came from.
+  caution-1:
+    ja: 実行で変わった変数や位置が保存される場合がある。受け手に見せたい初期状態を確認する。
+    en: Variables and positions that changed while it was running may get saved. I'll check the starting state I want the receiver to see.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      どのファイルで感想や不具合が出たか、後から照合できる。
+    en: |-
+      I'll check for myself what I used and what happened.
+      I can check later which file a comment or a problem was about.
+figures:
+  figures/version.svg:
+    - ja: 配布版を保存する
+      en: Save the version to share
+    - ja: いつの作品を渡すか
+      en: Which one do you hand over?
+    - ja: 作業中
+      en: In progress
+    - ja: 次の修正を続ける
+      en: Carry on with the next fix
+    - ja: 配布版
+      en: Version to share
+    - ja: 確認した SB3 を固定
+      en: Keep the SB3 you checked
+    - ja: 記録
+      en: Notes
+    - ja: 版・ファイル名・試した環境
+      en: Version, file name, environment tested
+resultLabels:
+  - ja: Gを実行した後
+    en: After running G
+  - ja: ファイル
+    en: File
+  - ja: プロジェクトを保存
+    en: Save Project
+  - ja: 星を並べる-v1
+    en: line-up-stars-v1
+  - ja: SB3 ファイル
+    en: SB3 file
+  - ja: 保存先を選ぶ
+    en: Choose Where to Save

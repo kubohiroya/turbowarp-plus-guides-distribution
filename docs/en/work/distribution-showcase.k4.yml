@@ -1,0 +1,348 @@
+# Sharing and presenting: Present it and improve
+# Generated from the Japanese source story/lessons/distribution-showcase.k4.yml and story/locales/en/distribution-showcase.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: "Sharing and presenting: Present it and improve"
+  summary: Prepare the purpose, the steps and a checked version for your presentation, and sort out the next improvement from the questions.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: want
+        text: I tried to explain all of my code in the presentation, and no one could tell what the project does. Reading out a whole recipe doesn't show how good it tastes.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: clarify
+        text: So you want to show the purpose and run it once first, and explain your ideas after that?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: answer
+        text: Yes. I also want to note the questions and the next fixes separately.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: capability
+        text: You can prepare the purpose, the steps and a checked version for your presentation, and sort out the next improvement from the questions.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-0
+        text: After presenting, what's useful to ask?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text:
+          - 'Ask about what they did: "'
+          - span:
+              text: Where did you start?
+              style: keyword
+          - '" and "'
+          - span:
+              text: Where did you stop?
+              style: keyword
+          - '" It helps you decide whether to improve the explanation or the instructions.'
+        figure:
+          asset: figure_distribution_showcase
+          alt: "Present it and improve. Use the reactions next time. Show: explain the first step. Watch: note where people got lost. Next version: change one thing and check again."
+          caption: Present it and improve
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-2
+        text: In case it won't start in some environment, have a short screenshot and instructions ready. If people can try it, let them use it themselves.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: how
+        text: I want to try "Present it and improve" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, check separately what those need to run.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-0
+        text: Put what you want to show into one sentence, such as "This project can line up stars with the same definition when you change the count."
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-1
+        text: I'll open the checked version, and show how five stars appear with the first step.
+        figure:
+          asset: result_showcase_practice_1
+          alt: Five stars are lined up on the stage with equal spacing.
+          caption: What the first step (G) shows
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-2
+        point:
+          block: call
+          input: count
+        text: If it's needed, show how the count input connects to the definition, and explain the ideas that serve the project's purpose. Check the credits for sources and helpers too.
+        figure:
+          asset: blocks_showcase_call_define
+          alt: The "when g key pressed" script is at the top, with "line up stars 5 60" outlined in red. Below is the definition "line up stars count spacing", with its hat outlined in red. The first input, 5, goes into the definition as the count.
+          caption: How the count input connects to the definition ("line up stars 5 60" and the define hat outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-3
+        text: I'll note the questions, the trouble I saw and the author's ideas separately. I'll decide on one next change, update the version and the instructions, and then try again.
+        waitFor: advance
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: question
+        text: |-
+          Which would you try here?
+          A: Ask only "Was it good?"
+          B: Ask where they stopped and which version they used
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: explanation
+        text: B. Choose one change for the next version from comments that show what people really did.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: caution-0
+        text: Don't overwrite the version you share with an unchecked fix while you're presenting. If you change something, check it as a separate version.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: caution-1
+        text: I'll check the terms of the assets, personal information and connections to match who can see it. I won't put my working credentials in the project or the instructions.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          I'll choose one change for the next version from comments that show what people really did.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  result_showcase_practice_1:
+    kind: image
+    file: figures/results/showcase-practice-1.svg
+    delivery: embedded
+  blocks_showcase_call_define:
+    kind: image
+    file: figures/blocks/showcase-call-define.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_distribution_showcase:
+    kind: image
+    file: figures/showcase.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

@@ -1,0 +1,124 @@
+# distribution-showcase の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: 配布・発表：発表して改善する
+    en: "Sharing and presenting: Present it and improve"
+  - ja: 講座：発表して改善する
+    en: "Lesson: Present it and improve"
+  - ja: 発表の目的・操作・確認済みの版を揃え、質問から次の改善を整理できます。
+    en: Prepare the purpose, the steps and a checked version for your presentation, and sort out the next improvement from the questions.
+lines:
+  want:
+    ja: 発表でコードを全部説明しようとして、何ができる作品か伝わらなかった。レシピを全部読み上げても、おいしさは伝わらないよね。
+    en: I tried to explain all of my code in the presentation, and no one could tell what the project does. Reading out a whole recipe doesn't show how good it tastes.
+  clarify:
+    ja: まず目的と一回の動作を見せて、その後に工夫を説明したいのかな？
+    en: So you want to show the purpose and run it once first, and explain your ideas after that?
+  answer:
+    ja: そう。質問と次に直すことも分けて残したい。
+    en: Yes. I also want to note the questions and the next fixes separately.
+  capability:
+    ja: 発表の目的・操作・確認済みの版を揃え、質問から次の改善を整理できます。
+    en: You can prepare the purpose, the steps and a checked version for your presentation, and sort out the next improvement from the questions.
+  feature-0:
+    ja: 発表のあとは、何を聞くと役に立つ？
+    en: After presenting, what's useful to ask?
+  feature-1:
+    ja: 「どこから始めた？」「どこで止まった？」と、行動を尋ねよう。作品の説明と案内のどちらを改善するか決めやすい。
+    en:
+      - 'Ask about what they did: "'
+      - span:
+          text: Where did you start?
+          style: keyword
+      - '" and "'
+      - span:
+          text: Where did you stop?
+          style: keyword
+      - '" It helps you decide whether to improve the explanation or the instructions.'
+    figure:
+      alt:
+        ja: 発表して改善する。反応を次につなぐ：見せる＝最初の操作を伝える、観察する＝相手が迷った場所を記録、次の版へ＝一つ変えてもう一度確認
+        en: "Present it and improve. Use the reactions next time. Show: explain the first step. Watch: note where people got lost. Next version: change one thing and check again."
+      caption:
+        ja: 発表して改善する
+        en: Present it and improve
+  feature-2:
+    ja: 環境で起動できない場合に備えて、短い画面画像と操作説明を持っておく。試せる人には手元で触ってもらう。
+    en: In case it won't start in some environment, have a short screenshot and instructions ready. If people can try it, let them use it themselves.
+  how:
+    ja: 「発表して改善する」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Present it and improve" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: 「個数を変えると、同じ定義で星を並べられる作品です」のように、見せたいことを一文にしよう。
+    en: Put what you want to show into one sentence, such as "This project can line up stars with the same definition when you change the count."
+  practice-1:
+    ja: 確認済みの配布版を開き、最初の操作で星が五つ現れる様子を見せるね。
+    en: I'll open the checked version, and show how five stars appear with the first step.
+    figure:
+      alt:
+        ja: ステージに星が五つ、同じ間隔で横に並ぶ。
+        en: Five stars are lined up on the stage with equal spacing.
+      caption:
+        ja: 最初の操作（G）で見せる画面
+        en: What the first step (G) shows
+  practice-2:
+    ja: 必要なら個数の入力と定義の関係を示し、作品の目的に関係する工夫を説明しよう。出典や協力者の表示も確認する。
+    en: If it's needed, show how the count input connects to the definition, and explain the ideas that serve the project's purpose. Check the credits for sources and helpers too.
+    figure:
+      alt:
+        ja: 上は「gキーが押されたとき」の台本で「星を並べる 5 60」が赤い枠、下は「星を並べる 個数 間隔」の定義で帽子が赤い枠です。最初の入力5が個数として定義に渡ります。
+        en: The "when g key pressed" script is at the top, with "line up stars 5 60" outlined in red. Below is the definition "line up stars count spacing", with its hat outlined in red. The first input, 5, goes into the definition as the count.
+      caption:
+        ja: 個数の入力と定義の関係（赤い枠：星を並べる 5 60・定義の帽子）
+        en: How the count input connects to the definition ("line up stars 5 60" and the define hat outlined in red)
+  practice-3:
+    ja: 質問・観察した困りごと・作者の改善案を分けて記録するね。次に変える一つを決め、版と説明を更新してから再び試す。
+    en: I'll note the questions, the trouble I saw and the author's ideas separately. I'll decide on one next change, update the version and the instructions, and then try again.
+  question:
+    ja: |-
+      この場面で試すなら、どちら？
+      A：「良かった？」だけを聞く
+      B：止まった場面と使った版を聞く
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Which would you try here?
+      A: Ask only "Was it good?"
+      B: Ask where they stopped and which version they used
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: B。実際の行動が分かる感想から、次の配布版の変更を一つ決めよう。
+    en: B. Choose one change for the next version from comments that show what people really did.
+  caution-0:
+    ja: 発表中に未確認の修正を本番の配布版へ上書きしない。変更したら別の版として確認する。
+    en: Don't overwrite the version you share with an unchecked fix while you're presenting. If you change something, check it as a separate version.
+  caution-1:
+    ja: 公開範囲に合わせて素材の条件、個人情報、接続先を確認する。作業用の認証情報を作品や説明へ含めない。
+    en: I'll check the terms of the assets, personal information and connections to match who can see it. I won't put my working credentials in the project or the instructions.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      実際の行動が分かる感想から、次の配布版の変更を一つ決めよう。
+    en: |-
+      I'll check for myself what I used and what happened.
+      I'll choose one change for the next version from comments that show what people really did.
+figures:
+  figures/showcase.svg:
+    - ja: 発表して改善する
+      en: Present it and improve
+    - ja: 反応を次につなぐ
+      en: Use the reactions next time
+    - ja: 見せる
+      en: Show
+    - ja: 最初の操作を伝える
+      en: Explain the first step
+    - ja: 観察する
+      en: Watch
+    - ja: 相手が迷った場所を記録
+      en: Note where people got lost
+    - ja: 次の版へ
+      en: Next version
+    - ja: 一つ変えてもう一度確認
+      en: Change one thing and check again
+resultLabels:
+  - ja: Gを押した後
+    en: After pressing G
