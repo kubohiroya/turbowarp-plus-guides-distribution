@@ -1,0 +1,191 @@
+# 目次と用語索引の英訳。ja を原文（story の各台本、story/terms.tsv）と照合します。
+title:
+  ja: プラとモコの配布・発表講座
+  en: Sharing and presenting with Pura and Moko
+summary:
+  ja: 受け手の環境・配布する版・最初の操作を決め、保存した作品を開き直して確かめます。
+  en: Decide on the receiver's environment, the version to share and the first step, then open the saved project again and check it.
+units:
+  distribution-audience:
+    title:
+      ja: 配布・発表：誰にどう届ける
+      en: "Sharing and presenting: Who gets it, and how?"
+    summary:
+      ja: 受け手の機器・入力方法・利用できるEditorに合わせて届け方を決められます。
+      en: Choose how to deliver your project to match the receiver's device, input method and editor.
+  distribution-format:
+    title:
+      ja: 配布・発表：配布形式を選ぶ
+      en: "Sharing and presenting: Choose a format to share"
+    summary:
+      ja: 編集用ファイルと実行用の形式を区別し、受け手に必要なものを選べます。
+      en: Tell files for editing from formats for running, and choose the one the receiver needs.
+  distribution-version:
+    title:
+      ja: 配布・発表：配布版を保存する
+      en: "Sharing and presenting: Save the version to share"
+    summary:
+      ja: 発表に使う版を固定し、ファイル名・保存内容・確認結果を対応させられます。
+      en: Settle on the version to present, and match the file name, the saved contents and the results you checked.
+  distribution-instructions:
+    title:
+      ja: 配布・発表：最初の操作を書く
+      en: "Sharing and presenting: Write the first step"
+    summary:
+      ja: 初めて開く人が、入力する場所と最初の成功までたどれる説明を書けます。
+      en: Write instructions that lead someone new from where to put the input to their first success.
+  distribution-fresh-open:
+    title:
+      ja: 配布・発表：新しい状態で開く
+      en: "Sharing and presenting: Open it afresh"
+    summary:
+      ja: 作者の開いたままの状態に頼らず、保存した配布物だけで動作を確かめられます。
+      en: Check that it works from the saved file alone, without relying on what's open on the author's screen.
+  distribution-showcase:
+    title:
+      ja: 配布・発表：発表して改善する
+      en: "Sharing and presenting: Present it and improve"
+    summary:
+      ja: 発表の目的・操作・確認済みの版を揃え、質問から次の改善を整理できます。
+      en: Prepare the purpose, the steps and a checked version for your presentation, and sort out the next improvement from the questions.
+terms:
+  recipient:
+    term:
+      ja: 受け手
+      en: receiver
+    definition:
+      ja: 作品を受け取る人。遊ぶ人か、続きを作る人かで、必要なファイルや案内が変わる。
+      en: The person who gets your project. The files and instructions they need depend on whether they play it or carry on making it.
+  input:
+    term:
+      ja: 入力方法
+      en: input method
+    definition:
+      ja: キーを押す、画面に触れるなど、操作を機器に伝える手段。
+      en: A way to tell a device what to do, such as pressing a key or touching the screen.
+  distribution:
+    term:
+      ja: 配布
+      en: sharing
+    definition:
+      ja: ほかの人が使えるように作品を渡すこと。ここでは開き方や遊び方も一緒に届ける。
+      en: Handing over a project so that other people can use it. Here, you also give them instructions for opening and playing it.
+  extension:
+    term:
+      ja: 拡張
+      en: extension
+    definition:
+      ja: エディターに新しいブロックや機能を加える仕組み。
+      en: A way to add new blocks and features to the editor.
+  runtime:
+    term:
+      ja: 実行環境
+      en: environment
+    definition:
+      ja: 作品を動かす機器やアプリ、その版、使える拡張などの組み合わせ。
+      en: The combination of the device and app that run a project, their versions, the extensions that can be used and so on.
+  compatibility:
+    term:
+      ja: 互換性
+      en: compatibility
+    definition:
+      ja: ある環境で作った作品を、別の環境でも意図したとおりに使える性質。
+      en: Being able to use a project made in one environment as intended in another.
+  sb3:
+    term:
+      ja: SB3
+      en: SB3
+    definition:
+      ja: ブロックや画像、音などをまとめて保存し、対応するエディターで再び編集できる作品ファイルの形式。
+      en: A project file format that saves blocks, images, sounds and so on together, and can be edited again in a supported editor.
+  html:
+    term:
+      ja: HTML
+      en: HTML
+    definition:
+      ja: ウェブページの構造を書く言語。作品を動かす仕組みと一緒に書き出すと、ブラウザーで開ける。
+      en: A language for writing the structure of web pages. If you export a project together with what runs it, you can open it in a browser.
+  editable:
+    term:
+      ja: 編集用ファイル
+      en: file for editing
+    definition:
+      ja: ブロックや素材を後から変更できるように保存したファイル。
+      en: A file saved so that the blocks and assets can be changed later.
+  version:
+    term:
+      ja: 版名
+      en: version name
+    definition:
+      ja: 作品のどの時点の内容かを見分けるための名前。例えば、初回をv1、修正後をv2とする。
+      en: A name that shows which stage of a project you have. For example, the first one is v1, and the one after a fix is v2.
+  initial-state:
+    term:
+      ja: 初期状態
+      en: starting state
+    definition:
+      ja: 作品を始めるときのスプライトの位置や変数の値など。遊んだ後の値が残っていないか確かめよう。
+      en: Where the sprites are, what the variables hold and so on when a project starts. Check that no values are left from the last time it was played.
+  launch:
+    term:
+      ja: 起動
+      en: launch
+    definition:
+      ja: アプリや作品を動かし始めること。
+      en: To start running an app or a project.
+  stage:
+    term:
+      ja: 実行画面
+      en: Run view
+    definition:
+      ja: 作品の動きが見える画面。キーで操作するときは、先にここをクリックして入力先を合わせる。
+      en: The view where you see the project working. When you use keys, click here first so that the input goes to the right place.
+  package:
+    term:
+      ja: 配布物
+      en: release package
+    definition:
+      ja: 受け手に実際に渡す作品ファイルや説明書などの一式。
+      en: The whole set you really hand over to the receiver, such as the project file and the instructions.
+  test:
+    term:
+      ja: テスト
+      en: test
+    definition:
+      ja: 決めた手順で作品を動かし、期待した結果になるか確かめること。
+      en: To run a project with a set of steps and check whether the result is what you expected.
+  visibility:
+    term:
+      ja: 公開範囲
+      en: visibility
+    definition:
+      ja: 作品を見ることができる人の範囲。クラス内だけか、誰でも見られるかなどを区別する。
+      en: Who is able to see a project. For example, only your class, or anyone at all.
+  privacy:
+    term:
+      ja: 個人情報
+      en: personal information
+    definition:
+      ja: 本名や顔写真など、単独で、またはほかの情報と組み合わせて誰のことか分かる情報。
+      en: Information that shows who someone is, alone or combined with other information, such as a real name or a photo of a face.
+  credentials:
+    term:
+      ja: 認証情報
+      en: credentials
+    definition:
+      ja: パスワードなど、利用者の本人確認に使う情報。配る作品には入れない。
+      en: Information used to check who a user is, such as a password. Never put it in a project you share.
+  instructions:
+    term:
+      ja: 操作説明
+      en: instructions
+    definition:
+      ja: どの画面で何をすると何が起こるかを、操作する人に伝える案内。
+      en: A guide that tells the user what to do on which screen, and what happens when they do it.
+  presentation:
+    term:
+      ja: 発表
+      en: presentation
+    definition:
+      ja: 作品の目的や工夫を、実際の動きや操作を見せながら人に伝えること。
+      en: Telling people about the purpose and ideas of a project while showing how it really works.
