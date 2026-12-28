@@ -2,17 +2,17 @@
   "version": 1,
   "course": "distribution",
   "app": {
-    "version": "4.0.137",
-    "baseSha256": "9f23db7e1f7323c1c91d837589bc57620961bd0b829824352351b5fd2a7ea171",
-    "runtimeSha256": "1c30c634b2d7207c86a3fd9e950608a0dfb144e11626d089cb4aa010c6f5fcc4",
-    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.137/dist/builder/generated/dsl4-playback-runtime-extension.js",
+    "version": "4.0.138",
+    "baseSha256": "157e8c17c685a83bcb3416f335863f3403798d1fbec85538a2b85853f86a8bd0",
+    "runtimeSha256": "61addcfea22b96ecff2b40202ed679f014a422161335705afae6c6dbfb5377a8",
+    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.138/dist/builder/generated/dsl4-playback-runtime-extension.js",
     "requiredCapability": "direct-story-start-v1"
   },
   "artifacts": [
     {
       "filename": "distribution-audience-4.0.sb3",
       "bytes": 91391,
-      "sha256": "786624b175bc992d94a9ac5890f979a53bc732277f428bca649ca590c9acd795",
+      "sha256": "7fb4233418f8ea3db54254fd0a44e842ffe0131642c95ed4a40bf63a168cb669",
       "source": "story/lessons/distribution-audience.k4.yml",
       "sourceSha256": "9aaf60a7d49fcdb74815e2e508d0e67f65da6ded502f0fb36b9f60ff643c0229",
       "sections": 4,
@@ -28,8 +28,8 @@
     },
     {
       "filename": "distribution-format-4.0.sb3",
-      "bytes": 97770,
-      "sha256": "b4d32d9c0212f887504822b65a2a1f847d708d0fc408cfd635e3103c0b55d518",
+      "bytes": 97771,
+      "sha256": "b5adf1482bd8b62d36fbb31738d635205b1bbf207083e425265ab6b277712437",
       "source": "story/lessons/distribution-format.k4.yml",
       "sourceSha256": "582bfc3b3712fce1d6be705d235d959bc5c6d77875c74e68cbe5a2238a3f8896",
       "sections": 4,
@@ -45,8 +45,8 @@
     },
     {
       "filename": "distribution-version-4.0.sb3",
-      "bytes": 96066,
-      "sha256": "367aab44bdc01ac65db922a57c1d998050e016924a7659676c69fd7a5fdf8e9a",
+      "bytes": 96067,
+      "sha256": "897338d4ff45d5346098dc6e35975aab19d34f0cb3ce7bf1de37da9338772ab6",
       "source": "story/lessons/distribution-version.k4.yml",
       "sourceSha256": "5f5b2bc5fe321e81b2473cafcce3adb84319472e12e0f295ab48545c396f3924",
       "sections": 4,
@@ -62,8 +62,8 @@
     },
     {
       "filename": "distribution-instructions-4.0.sb3",
-      "bytes": 90588,
-      "sha256": "771ad0cb9e681447fb6a669e45e8eddb7f1c91c81740d0a8e5a25ef6b62a5db3",
+      "bytes": 90591,
+      "sha256": "7d11a193082a4aca56d80a3cb1a3ff09f14f0655c11f799c88398d5196f5defc",
       "source": "story/lessons/distribution-instructions.k4.yml",
       "sourceSha256": "6e846b763ea3fb151821c017d2d63562a6d09079ff360b117d10d3e7384bc571",
       "sections": 4,
@@ -80,7 +80,7 @@
     {
       "filename": "distribution-fresh-open-4.0.sb3",
       "bytes": 90265,
-      "sha256": "5d70eca919937aa65981a68794a3ab297088a8b35548e82a18e8b26d465e4688",
+      "sha256": "75a6e2ea5e25bf942c58a2547fe519ff727b22682221e8e1a6acdccbc564ad2c",
       "source": "story/lessons/distribution-fresh-open.k4.yml",
       "sourceSha256": "33a84885314cf9bd23cd7b28eab8e64c188997e1c791713c923d69f8049e19be",
       "sections": 4,
@@ -96,8 +96,8 @@
     },
     {
       "filename": "distribution-showcase-4.0.sb3",
-      "bytes": 95420,
-      "sha256": "9855b0b897588d2607f7be7a4b11f89955b734b5f6da7f34c1781effd41a8b0b",
+      "bytes": 95424,
+      "sha256": "0b4b18a559676b3b9bc9c89b3b22bd243e6f00295836923da37b9c53aecb17f1",
       "source": "story/lessons/distribution-showcase.k4.yml",
       "sourceSha256": "3c198e8520bbe8306738ec487608c202251a3a59025f72c081695aa701f3cdfd",
       "sections": 4,
@@ -113,8 +113,8 @@
     },
     {
       "filename": "distribution-4.0.sb3",
-      "bytes": 154054,
-      "sha256": "c5b0462fbf69172fd7cf3dfb3e6e1e7f851977126d1c599d7f58c7333d224363",
+      "bytes": 154055,
+      "sha256": "d6af5beb5ddb0eb968cccab5fcf046a4b286f1fd5b8c6b52e3ebc1ddb1b80201",
       "source": "story/distribution.k4.yml",
       "sourceSha256": "80a4d08a0bfc3f387747da2715f434a8213a6bc85f1f30738d64b57a88fc622f",
       "sections": 24,
