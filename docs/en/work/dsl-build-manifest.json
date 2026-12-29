@@ -2,17 +2,17 @@
   "version": 1,
   "course": "distribution",
   "app": {
-    "version": "4.0.138",
-    "baseSha256": "157e8c17c685a83bcb3416f335863f3403798d1fbec85538a2b85853f86a8bd0",
-    "runtimeSha256": "61addcfea22b96ecff2b40202ed679f014a422161335705afae6c6dbfb5377a8",
-    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.138/dist/builder/generated/dsl4-playback-runtime-extension.js",
+    "version": "4.0.139",
+    "baseSha256": "741dc32828892dcb468c03ba2f79fa1fd82edc233307660e05719a4a2b8b538a",
+    "runtimeSha256": "a9d9a3165428439bf9b6ea85ef9ab901fe87a1903ca4d0c318f4d24bc91dc014",
+    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.139/dist/builder/generated/dsl4-playback-runtime-extension.js",
     "requiredCapability": "direct-story-start-v1"
   },
   "artifacts": [
     {
       "filename": "distribution-audience-4.0.sb3",
-      "bytes": 90002,
-      "sha256": "da62e943944d68dc3dd8e17fe5975d67a3982efe38d0f9ff43c42effe93ebe0e",
+      "bytes": 90001,
+      "sha256": "82b2a63f35b47276c26d5742be0279b00468c3c695120c0656f7286a935ce398",
       "source": "docs/en/work/distribution-audience.k4.yml",
       "sourceSha256": "503c215b041cfc065906268dbb47c734e191ed9f89f21d99dcbdefa67cdcc18c",
       "sections": 4,
@@ -28,8 +28,8 @@
     },
     {
       "filename": "distribution-format-4.0.sb3",
-      "bytes": 98591,
-      "sha256": "358f4aa3020b50685bc71429be33fa80c778f5dfda46e86e0a0a38be93edd044",
+      "bytes": 98590,
+      "sha256": "2462d7a8043c5d5d30d9d67a73c321bbc2c2629f3c5ae61fac811160fd944c58",
       "source": "docs/en/work/distribution-format.k4.yml",
       "sourceSha256": "38862669f87085d78f93909ae9c33000cd9da8dc0d9ef539a0082280ee7284b6",
       "sections": 4,
@@ -45,8 +45,8 @@
     },
     {
       "filename": "distribution-version-4.0.sb3",
-      "bytes": 94604,
-      "sha256": "bec97fa460f02d59455f6a6d1167b42fa04555252249dd67a8138ac714294906",
+      "bytes": 94603,
+      "sha256": "6457a948bfd8101614b1702b59271f11ade6b19086b24c2f07ca757f1153f03e",
       "source": "docs/en/work/distribution-version.k4.yml",
       "sourceSha256": "f05a3477631fdb1e395f4f52e0526ffe6b4ddc364923c741afe23a1626cb4c20",
       "sections": 4,
@@ -62,8 +62,8 @@
     },
     {
       "filename": "distribution-instructions-4.0.sb3",
-      "bytes": 89075,
-      "sha256": "8a0f7a6a5a1468778148b2c369daa8403fee392e730743e5a45724bf4925d556",
+      "bytes": 89073,
+      "sha256": "ce5f431fd7d5cc33bd82d7251dea9f43c1d816931be311815db42ac2c4ae679d",
       "source": "docs/en/work/distribution-instructions.k4.yml",
       "sourceSha256": "1dc787a9f2660e582e14b5b0ef3f7cc914b94a2f584a7ce8b8ef4e4b2dbbcc0a",
       "sections": 4,
@@ -79,8 +79,8 @@
     },
     {
       "filename": "distribution-fresh-open-4.0.sb3",
-      "bytes": 89225,
-      "sha256": "e37af7e82b39f21fa7a1b59b52533f4a5b953da2b0ba4c276bf3183b535513eb",
+      "bytes": 89224,
+      "sha256": "1258139298296efd9dcaf11d9c6372c4f9c8c78f646addcf080a39e89344c2a4",
       "source": "docs/en/work/distribution-fresh-open.k4.yml",
       "sourceSha256": "01455795fdcdc1f8a3e3a03f1c45249b3bc890e10071915a050cb632f7743495",
       "sections": 4,
@@ -97,7 +97,7 @@
     {
       "filename": "distribution-showcase-4.0.sb3",
       "bytes": 93688,
-      "sha256": "efa575542713fa347d0433fa6ee032872bd14dbcff9e4ba91dce111c240aa0ef",
+      "sha256": "23790ce85f0fe482ea93ed890a4c2cff1d22bbd652f963fbcf4c66f84699decb",
       "source": "docs/en/work/distribution-showcase.k4.yml",
       "sourceSha256": "9e6e7d65b351f03c27f764ceff9f21d3e5671ca3b54bffc61b09b33a0a9e5c05",
       "sections": 4,
@@ -114,7 +114,7 @@
     {
       "filename": "distribution-4.0.sb3",
       "bytes": 153647,
-      "sha256": "bf792f3baabdcbbda46b55a96938394f230daadf46c20ba3d0a8e6fa45c6228d",
+      "sha256": "e6a450188f85d63bee55a5bc19ac5150ee33c84f40ad8e8fe32c8fa21fd4f48d",
       "source": "docs/en/work/distribution.k4.yml",
       "sourceSha256": "39e478d41c9589dc515021e18f599aaccc0fbd73c75d144136308e9eef531032",
       "sections": 24,
