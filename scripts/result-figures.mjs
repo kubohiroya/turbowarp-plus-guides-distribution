@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MPL-2.0
-// 「操作した後」の図の定義。描くのは scripts/render-result-figures.mjs。
+// 「操作した後」の図の定義。描くのは `npm run figures:results`（共通テンプレート）。
 const run=label=>[['key','g'],['wait',900],['snap',label]],show=['表示した数','最後の間隔'];
 const five={expect:{'表示した数':5,'最後の間隔':60},show,stage:true};
 export const results={
