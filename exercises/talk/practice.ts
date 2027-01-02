@@ -1,3 +1,3 @@
 // SPDX-License-Identifier: MPL-2.0
-import {starPractice} from '../../scripts/talk-star-practice.ts';
+import {starPractice} from '@kubohiroya/turbowarp-plus-guides-template/src/talk-star-practice.mjs';
 export function createPractice(unit: string, title: string) {return starPractice('distribution', unit, title);}
