@@ -69,13 +69,13 @@ scenes:
         styles:
           - pura
         anchor: clarify
-        text: So you want to settle on one version to share, and be able to get the same contents again later?
+        text: So they all claim to be the latest. Do you want to settle on one version to share, and be able to get the same contents again later?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I also want to check that the file name matches what's really in it.
+        text: Yeah. And check that the file name matches what's in it. Nobody wants a cup that says pudding and turns out to be soup.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,20 +110,20 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can settle on the version to present, and match the file name, the saved contents and the results you checked.
+        text: Here you will learn to settle on the version to present, and match the file name, the saved contents and the results you checked.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: I'm scared of overwriting, so I'll call them all "latest version".
+        text: I'm scared of overwriting, so I'll call them all "latest version". Now I'm safe!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "Use version names that let the receiver tell which one it is, such as "
+          - "I understand, but please use version names that let the receiver tell which one it is, such as "
           - span:
               text: demo-v1.sb3
               style: keyword
@@ -141,13 +141,13 @@ scenes:
         styles:
           - pura
         anchor: feature-2
-        text: If you fix just the instructions right before presenting, open the updated file again, and make sure it's the version you'll present.
+        text: Even if you fix just the instructions right before presenting, please open the updated file again, and make sure it is the version you will present.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Save the version to share" for myself. What do I use, and what should I check?
+        text: I'll try "Save the version to share", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -183,7 +183,7 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, check separately what those need to run.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, please check separately what those need to run.
         waitFor: advance
     - Pura.say:
         styles:
@@ -191,7 +191,7 @@ scenes:
         anchor: practice-0
         point:
           block: key
-        text: Check 5 stars with a spacing of 60 using the lesson sprite's G, and settle on this state as the version to share.
+        text: Please check 5 stars with a spacing of 60 using the lesson sprite's G, and settle on this state as the version to share.
         figure:
           asset: result_version_practice_0
           alt: '"line up stars 5 60", outlined in red, and the stage after running it. Five stars are lined up, stars shown is 5 and last spacing is 60.'
@@ -202,7 +202,7 @@ scenes:
           - moko
         anchor: practice-1
         point: editor.fileMenu
-        text: I'll save the project with a file name that shows the version. I'll put the original for editing and the one for sharing where I won't mix them up.
+        text: I saved it with a file name that shows the version. The original for editing and the one for sharing go in different places, so I don't mix them up.
         figure:
           asset: result_version_practice_1
           alt: The "Save Project" screen. The name field says "line-up-stars-v1" and is outlined in red. It saves to an SB3 file.
@@ -213,7 +213,7 @@ scenes:
           - pura
         anchor: practice-2
         point: editor.fileMenu
-        text: Open the saved file afresh, and check that the input values of G and the result are the same.
+        text: Now please open the saved file afresh. Check that the input values of G and the result are the same.
         figure:
           asset: blocks_version_g_call
           alt: The "when g key pressed" script. Inside the if block, "line up stars 5 60" is outlined in red. The count is 5 and the spacing is 60.
@@ -223,7 +223,7 @@ scenes:
         styles:
           - moko
         anchor: practice-3
-        text: I'll write the file name, version, environment and result in my notes. If I fix something right before presenting, I'll export it again and redo the checks that file needs.
+        text: They're the same! In my notes I write the file name, version, environment and result. If I fix something right before presenting, I export it again and redo the checks it needs. A pain, but I do it!
         waitFor: advance
     - goto: more
   more:
@@ -262,25 +262,25 @@ scenes:
           Which would you try here?
           A: Record the version and what changed
           B: Keep overwriting the same "latest version"
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: A. You can check later which file a comment or a problem was about.
+        text: The answer is A. You can check later which file a comment or a problem was about.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: Changing just the file name doesn't change the version of what's inside. If you use Git, also note which commit each exported file came from.
+        text: Changing just the file name does not change the version of what is inside. If you use Git, please also note which commit each exported file came from. A commit's ID is calculated from its contents, and... oh, I will stop here.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: Variables and positions that changed while it was running may get saved. I'll check the starting state I want the receiver to see.
+        text: Variables and positions that changed while it was running may get saved as they are. I'll check that it's the starting state I want the receiver to see.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -288,8 +288,8 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          I can check later which file a comment or a problem was about.
+          I'll run it and check for myself.
+          If I write down the version and what changed, I can tell later which file a comment or a problem was about!
         waitFor: advance
 bubbleStyles:
   pura:

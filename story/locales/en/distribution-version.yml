@@ -12,21 +12,21 @@ lines:
     ja: 発表用と編集途中のファイルが混ざって、どれを開くか迷った。「最新」「最新2」「本当の最新」……どれ？
     en: My files for presenting and for editing got mixed up, and I didn't know which one to open. "Latest", "Latest 2", "The real latest"... which one?
   clarify:
-    ja: 配る版を一つ決めて、あとで同じ内容を再現したいのかな？
-    en: So you want to settle on one version to share, and be able to get the same contents again later?
+    ja: どれも最新と名乗っているのですね。配る版を一つ決めて、あとで同じ内容を再現したいということでしょうか？
+    en: So they all claim to be the latest. Do you want to settle on one version to share, and be able to get the same contents again later?
   answer:
-    ja: うん。ファイル名と実際の中身が一致しているかも確認したい。
-    en: Yes. I also want to check that the file name matches what's really in it.
+    ja: うん。ファイル名と中身がちゃんと合ってるかも見たい。ラベルはプリンなのに、中身が茶わん蒸しだと困るもん。
+    en: Yeah. And check that the file name matches what's in it. Nobody wants a cup that says pudding and turns out to be soup.
   capability:
-    ja: 発表に使う版を固定し、ファイル名・保存内容・確認結果を対応させられます。
-    en: You can settle on the version to present, and match the file name, the saved contents and the results you checked.
+    ja: ここでは、発表に使う版を固定し、ファイル名・保存内容・確認結果を対応させられるようになります。
+    en: Here you will learn to settle on the version to present, and match the file name, the saved contents and the results you checked.
   feature-0:
-    ja: 上書きが怖いから全部「最新版」にしよう。
-    en: I'm scared of overwriting, so I'll call them all "latest version".
+    ja: 上書きが怖いから、全部「最新版」って名前にしとこう。これで安心！
+    en: I'm scared of overwriting, so I'll call them all "latest version". Now I'm safe!
   feature-1:
-    ja: 受け取る人が特定できる版名にしよう。例えば demo-v1.sb3 と demo-v2.sb3。どこを変えたかも一行残す。
+    ja: お気持ちは分かりますが、受け取る人が特定できる版名にしましょう。例えば demo-v1.sb3 と demo-v2.sb3 です。どこを変えたかも一行残してくださいね。
     en:
-      - "Use version names that let the receiver tell which one it is, such as "
+      - "I understand, but please use version names that let the receiver tell which one it is, such as "
       - span:
           text: demo-v1.sb3
           style: keyword
@@ -43,14 +43,14 @@ lines:
         ja: 配布版を保存する
         en: Save the version to share
   feature-2:
-    ja: 発表直前に操作説明だけ直したら、更新したファイルを開き直し、発表で使う版に合わせるよ。
-    en: If you fix just the instructions right before presenting, open the updated file again, and make sure it's the version you'll present.
+    ja: 発表直前に操作説明だけ直したときも、更新したファイルを開き直し、発表で使う版に合わせてください。
+    en: Even if you fix just the instructions right before presenting, please open the updated file again, and make sure it is the version you will present.
   how:
-    ja: 「配布版を保存する」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Save the version to share" for myself. What do I use, and what should I check?
+    ja: 「配布版を保存する」、ぼくもやってみる。どこを触って、何を見ればいいの？
+    en: I'll try "Save the version to share", too. What do I touch, and what do I look at?
   practice-0:
-    ja: 講座用スプライトのGで星5個・間隔60を確認し、この状態を配布する版として決めよう。
-    en: Check 5 stars with a spacing of 60 using the lesson sprite's G, and settle on this state as the version to share.
+    ja: 講座用スプライトのGで星5個・間隔60を確認し、この状態を配布する版として決めましょう。
+    en: Please check 5 stars with a spacing of 60 using the lesson sprite's G, and settle on this state as the version to share.
     figure:
       alt:
         ja: 赤い枠で囲まれた「星を並べる 5 60」と、実行後のステージ。星が五つ並び、表示した数は5、最後の間隔は60。
@@ -59,8 +59,8 @@ lines:
         ja: 配布する版の結果：星5個・間隔60
         en: "The version to share: 5 stars, spacing 60"
   practice-1:
-    ja: 作品を保存して、版が分かるファイル名を付けるね。元の編集用と配布用を取り違えない場所へ置く。
-    en: I'll save the project with a file name that shows the version. I'll put the original for editing and the one for sharing where I won't mix them up.
+    ja: 保存して、版が分かるファイル名を付けたよ。元の編集用と配布用は、取り違えないように別の場所に置くね。
+    en: I saved it with a file name that shows the version. The original for editing and the one for sharing go in different places, so I don't mix them up.
     figure:
       alt:
         ja: 「プロジェクトを保存」の画面。名前の欄に「星を並べる-v1」と入り、赤い枠で囲まれている。保存先はSB3ファイル。
@@ -69,8 +69,8 @@ lines:
         ja: 保存の画面：名前に版を入れてから「保存先を選ぶ…」
         en: 'The save screen: put the version in the name, then "Choose Where to Save…"'
   practice-2:
-    ja: 保存したファイルを新しく開き、Gの入力値と実行結果が同じか確認しよう。
-    en: Open the saved file afresh, and check that the input values of G and the result are the same.
+    ja: では、保存したファイルを新しく開いてください。Gの入力値と実行結果が同じか確認しましょう。
+    en: Now please open the saved file afresh. Check that the input values of G and the result are the same.
     figure:
       alt:
         ja: 「gキーが押されたとき」の台本。もしの中の「星を並べる 5 60」が赤い枠で囲まれています。個数5、間隔60です。
@@ -79,35 +79,35 @@ lines:
         ja: 配布する版のGの入力値（赤い枠：星を並べる 5 60）
         en: The input values of G in the version to share ("line up stars 5 60" outlined in red)
   practice-3:
-    ja: 確認記録へファイル名・版・使用環境・結果を書くね。発表直前に修正した場合は、出力し直したファイルで必要な確認をやり直す。
-    en: I'll write the file name, version, environment and result in my notes. If I fix something right before presenting, I'll export it again and redo the checks that file needs.
+    ja: 同じだった！ 確認記録に、ファイル名・版・使用環境・結果を書くね。発表直前に直したら、出力し直して、必要な確認もやり直す。めんどくさいけど！
+    en: They're the same! In my notes I write the file name, version, environment and result. If I fix something right before presenting, I export it again and redo the checks it needs. A pain, but I do it!
   question:
     ja: |-
-      この場面で試すなら、どちら？
+      この場面で試すなら、どちらでしょうか？
       A：版と変更点を記録する
       B：同じ「最新版」を上書きする
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       Which would you try here?
       A: Record the version and what changed
       B: Keep overwriting the same "latest version"
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: A。どのファイルで感想や不具合が出たか、後から照合できる。
-    en: A. You can check later which file a comment or a problem was about.
+    ja: 答えはAです。どのファイルで感想や不具合が出たか、後から照合できます。
+    en: The answer is A. You can check later which file a comment or a problem was about.
   caution-0:
-    ja: ファイル名を変えただけでは中身の版は変わらない。Gitを使う場合はコミットと出力物の対応も残す。
-    en: Changing just the file name doesn't change the version of what's inside. If you use Git, also note which commit each exported file came from.
+    ja: ファイル名を変えただけでは、中身の版は変わりません。Gitを使う場合は、コミットと出力物の対応も残しましょう。コミットの番号は中身から計算されていて……おっと、ここまでにします。
+    en: Changing just the file name does not change the version of what is inside. If you use Git, please also note which commit each exported file came from. A commit's ID is calculated from its contents, and... oh, I will stop here.
   caution-1:
-    ja: 実行で変わった変数や位置が保存される場合がある。受け手に見せたい初期状態を確認する。
-    en: Variables and positions that changed while it was running may get saved. I'll check the starting state I want the receiver to see.
+    ja: 動かして変わった変数や位置が、そのまま保存されちゃうことがあるんだって。受け手に見せたい初期状態になってるか、見ておくね。
+    en: Variables and positions that changed while it was running may get saved as they are. I'll check that it's the starting state I want the receiver to see.
   takeaway:
     ja: |-
-      操作した場所と結果を自分で確かめるね。
-      どのファイルで感想や不具合が出たか、後から照合できる。
+      ぼくも動かして確かめるね。
+      版と変更点を書いとけば、どのファイルの感想や不具合か、後から分かる！
     en: |-
-      I'll check for myself what I used and what happened.
-      I can check later which file a comment or a problem was about.
+      I'll run it and check for myself.
+      If I write down the version and what changed, I can tell later which file a comment or a problem was about!
 figures:
   figures/version.svg:
     - ja: 配布版を保存する

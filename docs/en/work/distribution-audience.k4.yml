@@ -69,13 +69,13 @@ scenes:
         styles:
           - pura
         anchor: clarify
-        text: So you want to decide first who gets it, on which device, and what they should be able to do?
+        text: I see. So you want to decide first who gets it, on which device, and what they should be able to do. Is that right?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I also want to separate whether I'm asking them to edit it or to play it.
+        text: Yeah. And whether I want them to edit it or to play it. Those are different.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,20 +110,20 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can choose how to deliver your project to match the receiver's device, input method and editor.
+        text: Here you will learn to choose how to deliver your project to match the receiver's device, input method and editor.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: Does everyone who gets it have the same editor?
+        text: Huh? Doesn't everyone who gets it have the same editor?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "First we decide who will do what. "
+          - "Not always. First, let us decide who will do what. "
           - span:
               text: Someone who plays and sends comments
               style: keyword
@@ -141,13 +141,13 @@ scenes:
         styles:
           - pura
         anchor: feature-2
-        text: The chat view and the pop-out guide need a version of Plus Editor that supports them. For the practice project you share, check separately, from what's in it, which extensions and environment it needs.
+        text: The chat view and the pop-out guide need a version of Plus Editor that supports them. For the practice project you share, please check separately, from what is in it, which extensions and environment it needs.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Who gets it, and how?" for myself. What do I use, and what should I check?
+        text: I want to try "Who gets it, and how?", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -183,13 +183,13 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, check separately what those need to run.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, please check separately what those need to run.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: "Write one line each: who receives it, the device, whether there's a keyboard, and whether they edit or play."
+        text: "Please write one line each: who receives it, the device, whether there is a keyboard, and whether they edit or play."
         waitFor: advance
     - Moko.say:
         styles:
@@ -197,7 +197,7 @@ scenes:
         anchor: practice-1
         point:
           block: key
-        text: I'll run the lesson sprite's G in the code area, and check how it should work. I'll tell people who play that this example needs a G key.
+        text: Done! Next I run the lesson sprite's G in the code area, and see how it should work. I have to tell people who play that this example needs a G key.
         figure:
           asset: result_audience_practice_1
           alt: The G key hat is outlined in red. Five stars are lined up on the stage, stars shown is 5 and last spacing is 60.
@@ -207,13 +207,13 @@ scenes:
         styles:
           - pura
         anchor: practice-2
-        text: List the extensions and the environment the project you share uses. Tell showing the conversation guide apart from handing over just the practice project.
+        text: Let us list the extensions and the environment the project you share uses. To be safe, please tell showing the conversation guide apart from handing over just the practice project.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-3
-        text: I'll narrow it down to one link or file for the receiver to open first, and explain the environment and the controls they need.
+        text: I'll narrow it down to one link or file to open first. A huge menu makes me dither, too. And I'll write down the environment and the controls they need.
         waitFor: advance
     - goto: more
   more:
@@ -252,25 +252,25 @@ scenes:
           Which would you try here?
           A: Decide from the receiver's purpose and environment
           B: Guess which environment they use
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: A. Before you hand it over, decide what the receiver will do first.
+        text: The answer is A. Before you hand it over, please decide what the receiver will do first.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: The practice sprite working with standard blocks is different from the whole project being compatible. Check the extensions and assets in it too.
+        text: The practice sprite working with standard blocks is different from the whole project being compatible. Please check the extensions and assets in it, too. Compatibility goes deep, version by version, and... excuse me, let us move on.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: If someone can only use touch, controls that only explain the G key aren't enough. I'll provide an input method they can really use, and test it.
+        text: If someone can only use touch, just saying "press the G key" isn't enough. I'll give them an input method they can really use, and test it.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -278,8 +278,8 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Before I hand it over, I'll decide what the receiver will do first.
+          I'll run it and check for myself.
+          What will the receiver do first? I decide that before I hand it over!
         waitFor: advance
 bubbleStyles:
   pura:
