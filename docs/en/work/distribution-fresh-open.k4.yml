@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: It worked while I was making it, but when the other person opened the saved file, it was different. It's like a project that's lively at home and won't say a word at school.
+        text: It worked while I was making it, but when the other person opened the saved file, it was different. It's like a kid who's lively at home and won't say a word at school.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So you want to open just the file you share, and try it from the start of the instructions?
+        text: That must worry you. So you want to open just the file you share, and try it from the start of the instructions. Is that right?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want a check that doesn't rely on my cache or on edits I haven't saved.
+        text: Yeah. I don't want it to work just because of my cache or edits I haven't saved.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,24 +110,24 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can check that it works from the saved file alone, without relying on what's open on the author's screen.
+        text: That is a good attitude. I will show you how to check that it works from the saved file alone, without relying on what is open on the author's screen.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: The stars came out here, so am I ready to present?
+        text: The stars came out here. So I'm ready to present! Snack time!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "Close the saved file, then follow the instructions and open it in "
+          - "One more thing before the snack. Please close the saved file, then follow the instructions and open it in "
           - span:
               text: a new window or someone else's environment
               style: keyword
-          - . It's a test that doesn't assume the state of the author's own screen.
+          - . It is a test that does not assume the state of the author's own screen.
         figure:
           asset: figure_distribution_fresh_open
           alt: "Open it afresh. Try the file you hand over. SB3 to share: choose the saved version. Open it elsewhere: check extensions and assets. Test: can you play as explained?"
@@ -137,13 +137,13 @@ scenes:
         styles:
           - pura
         anchor: feature-2
-        text: "Record these together: which key first worked, whether you turned on the extensions it needs, and the name of the file you used."
+        text: "Please record these three together: which key first worked, whether you turned on the extensions it needs, and the name of the file you used."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Open it afresh" for myself. What do I use, and what should I check?
+        text: I'll try "Open it afresh". What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -179,26 +179,26 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, check separately what those need to run.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, please check separately what those need to run.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
         point: editor.fileMenu
-        text: Save the file you'll share, and keep the project you're editing separately too. Open the file to share in a new workspace.
+        text: Please save the file you will share, and keep the project you are editing separately, too. Then open the file to share in a new workspace.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-1
-        text: I'll load the extensions it needs and take the first step in the order I wrote. If it needs a note only the author would know, I'll add it to the instructions.
+        text: I'll load the extensions it needs and take the first step, in the order I wrote. ...Oh, I left out something only I know. I'll add it to the instructions!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-2
-        text: Check that G gives 5 stars with a spacing of 60, then stop it and try once more. See that it doesn't work only the first time.
+        text: Please check that G gives 5 stars with a spacing of 60, then stop it and try once more. This is to be sure that it does not work only the first time.
         figure:
           asset: result_fresh_open_practice_2
           alt: The first time, five stars are lined up. When it is stopped, the stars disappear. Press G again, and five line up once more.
@@ -208,7 +208,7 @@ scenes:
         styles:
           - moko
         anchor: practice-3
-        text: I'll record the file name, the environment and the result I really got. If I haven't tried another device yet, I'll leave that marked as unverified.
+        text: It worked the second time, too! I noted the file name, the environment and the result I really got. I haven't tried another device yet, so I'll be honest and mark it as unverified.
         waitFor: advance
     - broadcastMessageAndWait: check lesson action
     - goto: more
@@ -248,25 +248,25 @@ scenes:
           Which would you try here?
           A: Open the version to share again
           B: Try only the screen you're working on
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: A. Check the file you give people and the instructions under the same conditions.
+        text: The answer is A. Please check the file you give people and the instructions under the same conditions as the people who receive them.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: If it only worked where the extensions are cached, you can't tell whether someone opening it for the first time can load them.
+        text: If it only worked where the extensions are cached, you cannot tell whether someone opening it for the first time can load them. A cache keeps a copy of what was loaded once, and... oh, I am going on too long.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: Opening a file may replace the current project. I'll save any unsaved edits before I do it.
+        text: Opening a file may replace the project I have open now. So I save any unsaved edits first, and then do it.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -274,8 +274,8 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          I'll check the file I give people and the instructions under the same conditions.
+          I'll run it and check for myself.
+          I try it the way the receiver does, with just the file and the instructions. No relying on my own screen!
         waitFor: advance
 bubbleStyles:
   pura:

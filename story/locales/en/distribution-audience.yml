@@ -9,24 +9,24 @@ strings:
     en: Choose how to deliver your project to match the receiver's device, input method and editor.
 lines:
   want:
-    ja: 自分のPCでは動くけれど、相手が同じアプリを使えるか分からない。ぼくのPCは、ぼくの言うことしか聞かないし。
+    ja: ぼくのPCでは動くけど、相手が同じアプリを使えるか分かんない。ぼくのPCは、ぼくの言うことしか聞かないし。
     en: It works on my PC, but I don't know if the other person can use the same app. My PC only listens to me, after all.
   clarify:
-    ja: 誰に、どの機器で、何をできる状態で渡すかを先に決めたいのかな？
-    en: So you want to decide first who gets it, on which device, and what they should be able to do?
+    ja: なるほど。誰に、どの機器で、何をできる状態で渡すかを、先に決めておきたいのですね？
+    en: I see. So you want to decide first who gets it, on which device, and what they should be able to do. Is that right?
   answer:
     ja: うん。編集してほしいのか、遊んでほしいのかも分けたい。
-    en: Yes. I also want to separate whether I'm asking them to edit it or to play it.
+    en: Yeah. And whether I want them to edit it or to play it. Those are different.
   capability:
-    ja: 受け手の機器・入力方法・利用できるEditorに合わせて届け方を決められます。
-    en: You can choose how to deliver your project to match the receiver's device, input method and editor.
+    ja: ここでは、受け手の機器・入力方法・利用できるEditorに合わせて、届け方を決められるようになります。
+    en: Here you will learn to choose how to deliver your project to match the receiver's device, input method and editor.
   feature-0:
-    ja: 受け取った人は、みんな同じエディターを持っている？
-    en: Does everyone who gets it have the same editor?
+    ja: えー、受け取る人って、みんな同じエディターを持ってるんじゃないの？
+    en: Huh? Doesn't everyone who gets it have the same editor?
   feature-1:
-    ja: まず誰が何をするかを決めるよ。遊んで感想を送る人と、ブロックを開いて続きを作る人には、渡すものが違う。
+    ja: そうとは限らないんですよ。まず誰が何をするかを決めましょう。遊んで感想を送る人と、ブロックを開いて続きを作る人には、渡すものが違います。
     en:
-      - "First we decide who will do what. "
+      - "Not always. First, let us decide who will do what. "
       - span:
           text: Someone who plays and sends comments
           style: keyword
@@ -43,17 +43,17 @@ lines:
         ja: 誰にどう届ける
         en: Who gets it, and how?
   feature-2:
-    ja: 会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配布する練習作品そのものが必要とする拡張や環境は、作品の中身から別に確認しよう。
-    en: The chat view and the pop-out guide need a version of Plus Editor that supports them. For the practice project you share, check separately, from what's in it, which extensions and environment it needs.
+    ja: 会話画面ととびだすガイドには、対応版のPlus Editorが必要です。配布する練習作品そのものが必要とする拡張や環境は、作品の中身から別に確認してくださいね。
+    en: The chat view and the pop-out guide need a version of Plus Editor that supports them. For the practice project you share, please check separately, from what is in it, which extensions and environment it needs.
   how:
-    ja: 「誰にどう届ける」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Who gets it, and how?" for myself. What do I use, and what should I check?
+    ja: 「誰にどう届ける」、ぼくもやってみたい。どこを触って、何を見ればいいの？
+    en: I want to try "Who gets it, and how?", too. What do I touch, and what do I look at?
   practice-0:
-    ja: 受け手、機器、キーボードの有無、編集するか遊ぶかを一行ずつ書こう。
-    en: "Write one line each: who receives it, the device, whether there's a keyboard, and whether they edit or play."
+    ja: 受け手、機器、キーボードの有無、編集するか遊ぶかを、一行ずつ書いてみましょう。
+    en: "Please write one line each: who receives it, the device, whether there is a keyboard, and whether they edit or play."
   practice-1:
-    ja: 講座用スプライトのGをコード画面で実行し、基準の動きを確認するね。遊ぶ人にはGキーが必要な例であることを説明する。
-    en: I'll run the lesson sprite's G in the code area, and check how it should work. I'll tell people who play that this example needs a G key.
+    ja: 書いた！ 次は、講座用スプライトのGをコード画面で実行して、基準の動きを見るね。遊ぶ人には「Gキーがいるよ」って説明しとかなきゃ。
+    en: Done! Next I run the lesson sprite's G in the code area, and see how it should work. I have to tell people who play that this example needs a G key.
     figure:
       alt:
         ja: Gキーの帽子が赤い枠で囲まれている。ステージに星が五つ並び、表示した数は5、最後の間隔は60。
@@ -62,38 +62,38 @@ lines:
         ja: 基準の動き：Gで星が五つ並ぶ
         en: "How it should work: G lines up five stars"
   practice-2:
-    ja: 配布する作品が使う拡張と実行環境を一覧にしよう。会話ガイドを見せる場合と、練習作品だけ渡す場合を区別する。
-    en: List the extensions and the environment the project you share uses. Tell showing the conversation guide apart from handing over just the practice project.
+    ja: 配布する作品が使う拡張と、実行環境を一覧にしましょう。念のため、会話ガイドを見せる場合と、練習作品だけ渡す場合は区別してくださいね。
+    en: Let us list the extensions and the environment the project you share uses. To be safe, please tell showing the conversation guide apart from handing over just the practice project.
   practice-3:
-    ja: 受け手が最初に開くリンクやファイルを一つに絞り、必要な環境と操作を案内するね。
-    en: I'll narrow it down to one link or file for the receiver to open first, and explain the environment and the controls they need.
+    ja: 最初に開くリンクやファイルは、一つに絞る。メニューが多いと、ぼくも迷うし。必要な環境と操作も一緒に書いとくね。
+    en: I'll narrow it down to one link or file to open first. A huge menu makes me dither, too. And I'll write down the environment and the controls they need.
   question:
     ja: |-
-      この場面で試すなら、どちら？
+      この場面で試すなら、どちらでしょうか？
       A：相手の目的と環境から決める
       B：使っている環境を推測で決める
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       Which would you try here?
       A: Decide from the receiver's purpose and environment
       B: Guess which environment they use
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: A。渡す前に、受け取った人が最初にする行動を決めよう。
-    en: A. Before you hand it over, decide what the receiver will do first.
+    ja: 答えはAです。渡す前に、受け取った人が最初にする行動を決めておきましょう。
+    en: The answer is A. Before you hand it over, please decide what the receiver will do first.
   caution-0:
-    ja: 標準ブロックの練習スプライトが動くことと、作品全体の互換性は別。含まれている拡張や素材も確認する。
-    en: The practice sprite working with standard blocks is different from the whole project being compatible. Check the extensions and assets in it too.
+    ja: 標準ブロックの練習スプライトが動くことと、作品全体の互換性は別です。含まれている拡張や素材も確認しましょう。互換性の話は版ごとに奥が深く……失礼、先へ進みますね。
+    en: The practice sprite working with standard blocks is different from the whole project being compatible. Please check the extensions and assets in it, too. Compatibility goes deep, version by version, and... excuse me, let us move on.
   caution-1:
-    ja: タッチ操作しか使えない相手には、Gキーだけの操作説明では不十分。実際に使える入力方法を用意して試す。
-    en: If someone can only use touch, controls that only explain the G key aren't enough. I'll provide an input method they can really use, and test it.
+    ja: タッチ操作しかできない人に「Gキーを押して」だけじゃダメだよね。ほんとに使える入力方法を用意して、試してみる。
+    en: If someone can only use touch, just saying "press the G key" isn't enough. I'll give them an input method they can really use, and test it.
   takeaway:
     ja: |-
-      操作した場所と結果を自分で確かめるね。
-      渡す前に、受け取った人が最初にする行動を決めよう。
+      ぼくも動かして確かめるね。
+      受け取った人が、最初に何をするか。渡す前に、それを決めとく！
     en: |-
-      I'll check for myself what I used and what happened.
-      Before I hand it over, I'll decide what the receiver will do first.
+      I'll run it and check for myself.
+      What will the receiver do first? I decide that before I hand it over!
 figures:
   figures/audience.svg:
     - ja: 誰にどう届ける

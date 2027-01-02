@@ -35,17 +35,17 @@
 <div class="action" id="want"><a class="say" href="../../talk-lessons/index.html#distribution-fresh-open--want">会話で読む</a><span class="ln" id="L35">35</span>    - Moko.say:
 <span class="ln" id="L36">36</span>        styles: [moko]
 <span class="ln" id="L37">37</span>        anchor: want
-<span class="ln" id="L38">38</span>        text: &quot;作業中は動いたのに、保存したファイルを相手が開くと違う状態だった。家では元気なのに、学校ではしゃべらない作品みたい。&quot;
+<span class="ln" id="L38">38</span>        text: &quot;作ってるときは動いたのに、保存したファイルを相手が開いたら違う状態だった。家では元気なのに、学校ではしゃべらない子みたい。&quot;
 <span class="ln" id="L39">39</span>        waitFor: advance
 </div><div class="action" id="clarify"><a class="say" href="../../talk-lessons/index.html#distribution-fresh-open--clarify">会話で読む</a><span class="ln" id="L40">40</span>    - Pura.say:
 <span class="ln" id="L41">41</span>        styles: [pura]
 <span class="ln" id="L42">42</span>        anchor: clarify
-<span class="ln" id="L43">43</span>        text: 配布物だけを新しく開いて、説明の最初から試したいのかな？
+<span class="ln" id="L43">43</span>        text: &quot;それは心配になりますね。配布物だけを新しく開いて、説明の最初から試してみたい、ということでしょうか？&quot;
 <span class="ln" id="L44">44</span>        waitFor: advance
 </div><div class="action" id="answer"><a class="say" href="../../talk-lessons/index.html#distribution-fresh-open--answer">会話で読む</a><span class="ln" id="L45">45</span>    - Moko.say:
 <span class="ln" id="L46">46</span>        styles: [moko]
 <span class="ln" id="L47">47</span>        anchor: answer
-<span class="ln" id="L48">48</span>        text: うん。自分のキャッシュや未保存の編集に頼らない確認がしたい。
+<span class="ln" id="L48">48</span>        text: &quot;うん。ぼくのキャッシュとか、未保存の編集のおかげで動いてた、っていうのは無しにしたい。&quot;
 <span class="ln" id="L49">49</span>        waitFor: advance
 </div><span class="ln" id="L50">50</span>    - goto: feature
 <span class="ln" id="L51">51</span><span id="scene-feature"></span>  feature:
@@ -58,20 +58,20 @@
 <div class="action" id="capability"><a class="say" href="../../talk-lessons/index.html#distribution-fresh-open--capability">会話で読む</a><span class="ln" id="L58">58</span>    - Pura.say:
 <span class="ln" id="L59">59</span>        styles: [pura]
 <span class="ln" id="L60">60</span>        anchor: capability
-<span class="ln" id="L61">61</span>        text: 作者の開いたままの状態に頼らず、保存した配布物だけで動作を確かめられます。
+<span class="ln" id="L61">61</span>        text: &quot;よい心がけです。作者の開いたままの状態に頼らず、保存した配布物だけで動作を確かめる方法をお伝えします。&quot;
 <span class="ln" id="L62">62</span>        waitFor: advance
 </div><div class="action" id="feature-0"><a class="say" href="../../talk-lessons/index.html#distribution-fresh-open--feature-0">会話で読む</a><span class="ln" id="L63">63</span>    - Moko.say:
 <span class="ln" id="L64">64</span>        styles: [moko]
 <span class="ln" id="L65">65</span>        anchor: feature-0
-<span class="ln" id="L66">66</span>        text: 手元で星が出たから、発表の準備は完了？
+<span class="ln" id="L66">66</span>        text: &quot;手元で星が出たよ。じゃあ、発表の準備は完了！ おやつにしよう！&quot;
 <span class="ln" id="L67">67</span>        waitFor: advance
 </div><div class="action" id="feature-1"><a class="say" href="../../talk-lessons/index.html#distribution-fresh-open--feature-1">会話で読む</a><span class="ln" id="L68">68</span>    - Pura.say:
 <span class="ln" id="L69">69</span>        styles: [pura]
 <span class="ln" id="L70">70</span>        anchor: feature-1
 <span class="ln" id="L71">71</span>        text:
-<span class="ln" id="L72">72</span>          - &quot;保存したファイルを一度閉じ、案内どおり&quot;
+<span class="ln" id="L72">72</span>          - &quot;おやつの前に、もう一つだけ。保存したファイルを一度閉じ、案内どおり&quot;
 <span class="ln" id="L73">73</span>          - span: {text: &quot;新しいウィンドウや別の人の環境&quot;, style: keyword}
-<span class="ln" id="L74">74</span>          - &quot;で開こう。作者の手元の状態を前提にしないテストだよ。&quot;
+<span class="ln" id="L74">74</span>          - &quot;で開きましょう。作者の手元の状態を前提にしないテストです。&quot;
 <span class="ln" id="L75">75</span>        figure:
 <span class="ln" id="L76">76</span>          asset: figure_distribution_fresh_open
 <span class="ln" id="L77">77</span>          alt: &quot;新しい状態で開く。渡すファイルを試す：配布用の SB3＝保存した版を選ぶ、別の状態で開く＝必要な拡張や素材を確認、動作確認＝案内どおりに遊べるか&quot;
@@ -80,12 +80,12 @@
 </div><div class="action" id="feature-2"><a class="say" href="../../talk-lessons/index.html#distribution-fresh-open--feature-2">会話で読む</a><span class="ln" id="L80">80</span>    - Pura.say:
 <span class="ln" id="L81">81</span>        styles: [pura]
 <span class="ln" id="L82">82</span>        anchor: feature-2
-<span class="ln" id="L83">83</span>        text: どのキーで最初に成功したか、必要な拡張を有効にしたか、使ったファイル名を一緒に記録する。
+<span class="ln" id="L83">83</span>        text: &quot;どのキーで最初に成功したか、必要な拡張を有効にしたか、使ったファイル名は何か。この三つを一緒に記録しておきましょう。&quot;
 <span class="ln" id="L84">84</span>        waitFor: advance
 </div><div class="action" id="how"><a class="say" href="../../talk-lessons/index.html#distribution-fresh-open--how">会話で読む</a><span class="ln" id="L85">85</span>    - Moko.say:
 <span class="ln" id="L86">86</span>        styles: [moko]
 <span class="ln" id="L87">87</span>        anchor: how
-<span class="ln" id="L88">88</span>        text: 「新しい状態で開く」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+<span class="ln" id="L88">88</span>        text: &quot;「新しい状態で開く」、やってみる。どこを触って、何を見ればいいの？&quot;
 <span class="ln" id="L89">89</span>        waitFor: advance
 </div><span class="ln" id="L90">90</span>    - goto: practice
 <span class="ln" id="L91">91</span><span id="scene-practice"></span>  practice:
@@ -99,23 +99,23 @@
 <span class="ln" id="L99">99</span>        styles: [pura]
 <span class="ln" id="L100">100</span>        anchor: prepare
 <span class="ln" id="L101">101</span>        point: code.workspace
-<span class="ln" id="L102">102</span>        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の練習スプライトは標準ブロックで星を五つ並べる。会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認しよう。
+<span class="ln" id="L102">102</span>        text: &quot;講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。別の作品で試すときは、その作品を先に保存してください。この教材の練習スプライトは、標準ブロックで星を五つ並べます。会話画面ととびだすガイドには、対応版のPlus Editorが必要です。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認してくださいね。&quot;
 <span class="ln" id="L103">103</span>        waitFor: advance
 </div><div class="action" id="practice-0"><a class="say" href="../../talk-lessons/index.html#distribution-fresh-open--practice-0">会話で読む</a><span class="ln" id="L104">104</span>    - Pura.say:
 <span class="ln" id="L105">105</span>        styles: [pura]
 <span class="ln" id="L106">106</span>        anchor: practice-0
 <span class="ln" id="L107">107</span>        point: editor.fileMenu
-<span class="ln" id="L108">108</span>        text: 配布するファイルを保存し、編集中の作品も別に残そう。新しい作業場所で配布物を開く。
+<span class="ln" id="L108">108</span>        text: &quot;配布するファイルを保存し、編集中の作品も別に残してください。それから、新しい作業場所で配布物を開きましょう。&quot;
 <span class="ln" id="L109">109</span>        waitFor: advance
 </div><div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#distribution-fresh-open--practice-1">会話で読む</a><span class="ln" id="L110">110</span>    - Moko.say:
 <span class="ln" id="L111">111</span>        styles: [moko]
 <span class="ln" id="L112">112</span>        anchor: practice-1
-<span class="ln" id="L113">113</span>        text: 必要な拡張の読み込みや最初の操作を、書いた説明の順に行うね。途中で作者だけが知っている補足が必要なら説明へ追加する。
+<span class="ln" id="L113">113</span>        text: &quot;必要な拡張の読み込みも最初の操作も、書いた説明の順にやるね。……あ、ぼくしか知らないこと、書き忘れてた。説明に足しとく！&quot;
 <span class="ln" id="L114">114</span>        waitFor: advance
 </div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#distribution-fresh-open--practice-2">会話で読む</a><span class="ln" id="L115">115</span>    - Pura.say:
 <span class="ln" id="L116">116</span>        styles: [pura]
 <span class="ln" id="L117">117</span>        anchor: practice-2
-<span class="ln" id="L118">118</span>        text: Gで星5個・間隔60になることを確かめ、停止してからもう一度試そう。最初の一回だけ成功していないかを見る。
+<span class="ln" id="L118">118</span>        text: &quot;Gで星5個・間隔60になることを確かめ、停止してからもう一度試してください。念のため、最初の一回だけ成功していないかを見ます。&quot;
 <span class="ln" id="L119">119</span>        figure:
 <span class="ln" id="L120">120</span>          asset: result_fresh_open_practice_2
 <span class="ln" id="L121">121</span>          alt: &quot;一回目は星が五つ並ぶ。停止すると星は消える。もう一度Gを押すと、また五つ並ぶ。&quot;
@@ -124,7 +124,7 @@
 </div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#distribution-fresh-open--practice-3">会話で読む</a><span class="ln" id="L124">124</span>    - Moko.say:
 <span class="ln" id="L125">125</span>        styles: [moko]
 <span class="ln" id="L126">126</span>        anchor: practice-3
-<span class="ln" id="L127">127</span>        text: 試したファイル名・環境・実際の結果を記録するね。別の機器でまだ試していないなら、その条件は未確認として残す。
+<span class="ln" id="L127">127</span>        text: &quot;二回目も成功！ ファイル名と環境と、ほんとの結果をメモした。別の機器はまだ試してないから、正直に「未確認」って書いとくね。&quot;
 <span class="ln" id="L128">128</span>        waitFor: advance
 </div><span class="ln" id="L129">129</span>    - broadcastMessageAndWait: 講座の操作を確かめる
 <span class="ln" id="L130">130</span>    - goto: more
@@ -139,33 +139,33 @@
 <span class="ln" id="L139">139</span>        styles: [pura]
 <span class="ln" id="L140">140</span>        anchor: question
 <span class="ln" id="L141">141</span>        text: |-
-<span class="ln" id="L142">142</span>          この場面で試すなら、どちら？
+<span class="ln" id="L142">142</span>          この場面で試すなら、どちらでしょうか？
 <span class="ln" id="L143">143</span>          A：配布する版を開き直す
 <span class="ln" id="L144">144</span>          B：作業中の画面だけを試す
-<span class="ln" id="L145">145</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L145">145</span>          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
 <span class="ln" id="L146">146</span>        waitFor: advance
 </div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#distribution-fresh-open--explanation">会話で読む</a><span class="ln" id="L147">147</span>    - Pura.say:
 <span class="ln" id="L148">148</span>        styles: [pura]
 <span class="ln" id="L149">149</span>        anchor: explanation
-<span class="ln" id="L150">150</span>        text: A。人に渡すファイルと説明を同じ条件で確かめよう。
+<span class="ln" id="L150">150</span>        text: &quot;答えはAです。人に渡すファイルと説明を、受け取る人と同じ条件で確かめましょう。&quot;
 <span class="ln" id="L151">151</span>        waitFor: advance
 </div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#distribution-fresh-open--caution-0">会話で読む</a><span class="ln" id="L152">152</span>    - Pura.say:
 <span class="ln" id="L153">153</span>        styles: [pura]
 <span class="ln" id="L154">154</span>        anchor: caution-0
-<span class="ln" id="L155">155</span>        text: 拡張がキャッシュされている環境での成功だけでは、初めての受け手が読み込めるか分からない。
+<span class="ln" id="L155">155</span>        text: &quot;拡張がキャッシュされた環境での成功だけでは、初めての受け手が読み込めるか分かりません。キャッシュは、一度読んだものを手元に置いて……あ、つい長くなりました。&quot;
 <span class="ln" id="L156">156</span>        waitFor: advance
 </div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#distribution-fresh-open--caution-1">会話で読む</a><span class="ln" id="L157">157</span>    - Moko.say:
 <span class="ln" id="L158">158</span>        styles: [moko]
 <span class="ln" id="L159">159</span>        anchor: caution-1
-<span class="ln" id="L160">160</span>        text: 新しく開くと現在の作品が置き換わる場合がある。未保存の編集を先に保存してから行う。
+<span class="ln" id="L160">160</span>        text: &quot;新しく開くと、今の作品が置き換わっちゃうことがあるんだよね。だから、未保存の編集は先に保存してからやる。&quot;
 <span class="ln" id="L161">161</span>        waitFor: advance
 </div><span class="ln" id="L162">162</span>    - Moko.setSkin: MokoCelebrate
 <div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#distribution-fresh-open--takeaway">会話で読む</a><span class="ln" id="L163">163</span>    - Moko.say:
 <span class="ln" id="L164">164</span>        styles: [moko]
 <span class="ln" id="L165">165</span>        anchor: takeaway
 <span class="ln" id="L166">166</span>        text: |-
-<span class="ln" id="L167">167</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L168">168</span>          人に渡すファイルと説明を同じ条件で確かめよう。
+<span class="ln" id="L167">167</span>          ぼくも動かして確かめるね。
+<span class="ln" id="L168">168</span>          渡すファイルと説明だけで、受け取る人と同じようにやってみる。ぼくの手元は当てにしない！
 <span class="ln" id="L169">169</span>        waitFor: advance
 </div><span class="ln" id="L170">170</span>bubbleStyles:
 <span class="ln" id="L171">171</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

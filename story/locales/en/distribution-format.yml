@@ -9,28 +9,28 @@ strings:
     en: Tell files for editing from formats for running, and choose the one the receiver needs.
 lines:
   want:
-    ja: SB3とHTMLのどちらを渡せばよいか、ファイル名だけで選んでいた。名前だけでお弁当を選んだら、中身が野菜だけだったこともある。
-    en: I'd been choosing between SB3 and HTML just by the file name. I once chose a lunch box just by its name, and it was all vegetables.
+    ja: SB3とHTMLのどっちを渡すか、ファイル名だけで選んでた。名前だけでお弁当を選んだら、中身が野菜だけだったこともあるのに。
+    en: I'd been choosing between SB3 and HTML just by the file name. And I once chose a lunch box just by its name, and it was all vegetables.
   clarify:
-    ja: 編集を続ける用途と、すぐ遊ぶ用途で選びたいのかな？
-    en: So you want to choose by whether they'll carry on editing or play right away?
+    ja: それは残念でしたね。編集を続けるためか、すぐ遊ぶためか、用途で選びたいということでしょうか？
+    en: That was unlucky. So you want to choose by whether they will carry on editing or play right away. Is that right?
   answer:
-    ja: そう。どちらでも同じ拡張が動くとは限らないことも確かめたい。
-    en: Yes. I also want to check that the same extensions don't always work in both.
+    ja: そう。あと、どっちでも同じ拡張が動くとは限らないんでしょ？ そこも確かめたい。
+    en: Yeah. And the same extensions don't always work in both, right? I want to check that, too.
   capability:
-    ja: 編集用ファイルと実行用の形式を区別し、受け手に必要なものを選べます。
-    en: You can tell files for editing from formats for running, and choose the one the receiver needs.
+    ja: はい。ここでは、編集用ファイルと実行用の形式を区別し、受け手に必要なものを選べるようになります。
+    en: Yes. Here you will learn to tell files for editing from formats for running, and to choose the one the receiver needs.
   feature-0:
-    ja: 拡張機能がある作品も、SB3 ならどこでも開く？
-    en: Does a project with extensions open anywhere if it's an SB3?
+    ja: 拡張機能がある作品も、SB3 にしとけばどこでも開くよね？ それなら考えなくて済む！
+    en: Even a project with extensions opens anywhere if it's an SB3, right? Then I don't have to think!
   feature-1:
-    ja: SB3 はブロックや素材をまとめられる。使った拡張やエディター機能が動くかどうかは、開く環境で確認しよう。
+    ja: SB3 はブロックや素材をまとめられます。でも、使った拡張やエディター機能が動くかどうかは、開く環境で確認しましょう。
     en:
       - "An "
       - span:
           text: SB3
           style: keyword
-      - " can hold the blocks and assets together. Whether the extensions and editor features you used will work is something to "
+      - " can hold the blocks and assets together. But please remember: whether the extensions and editor features you used will work is something to "
       - span:
           text: check in the environment that opens it
           style: keyword
@@ -43,17 +43,17 @@ lines:
         ja: 配布形式を選ぶ
         en: Choose a format to share
   feature-2:
-    ja: プラとモコの案内は、案内を受けられる Plus Editor で開く。必要なエディターを書いたほうが先へ進める。
-    en: The guides with Pura and Moko open in a Plus Editor that can show them. If you write which editor is needed, people can get going sooner.
+    ja: わたしたちの案内は、案内を受けられる Plus Editor で開きます。必要なエディターを書いておくと、受け手の方が迷わず先へ進めますよ。
+    en: Our guides open in a Plus Editor that can show them. If you write which editor is needed, people can get going without getting lost.
   how:
-    ja: 「配布形式を選ぶ」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Choose a format to share" for myself. What do I use, and what should I check?
+    ja: 「配布形式を選ぶ」、ぼくもやってみる。どこを触って、何を見ればいいの？
+    en: I'll try "Choose a format to share", too. What do I touch, and what do I look at?
   practice-0:
-    ja: 編集してもらうなら作品ファイル、遊んでもらうなら対応する実行形式という用途を整理しよう。
-    en: "Sort out the uses: a project file if you want them to edit it, and a format that runs on their device if you want them to play it."
+    ja: 用途を整理しましょう。編集してもらうなら作品ファイル、遊んでもらうなら対応する実行形式です。
+    en: "Let us sort out the uses: a project file if you want them to edit it, and a format that runs on their device if you want them to play it."
   practice-1:
-    ja: ファイルメニューで作品を書き出す方法を確認するね。実行用形式を作る場合は、対応するパッケージ化の手順と拡張の制約も読む。
-    en: I'll look in the File menu to see how to export the project. If I make a version for running, I'll also read the packaging steps and the limits on extensions.
+    ja: ファイルメニューで、作品を書き出す方法を見てみるね。実行用形式を作るなら、パッケージ化の手順と拡張の制約も読む。長くても読む……。
+    en: I'll look in the File menu to see how to export the project. If I make a version for running, I'll read the packaging steps and the limits on extensions, too. Even if they're long...
     figure:
       alt:
         ja: ファイルメニューが開いている。「プロジェクトを保存」と、「書き出し・公開」の中の「書き出し…」が赤い枠で囲まれている。
@@ -62,11 +62,11 @@ lines:
         ja: 「ファイル」を開いた画面：編集用は「プロジェクトを保存」、遊ぶ人向けは「書き出し…」
         en: 'The File menu: "Save Project" for editing, "Export…" for people who play'
   practice-2:
-    ja: 選んだ形式を別の練習用の場所へ出力し、元の編集用ファイルも残そう。
-    en: Export the format you chose to a separate practice location, and keep the original file for editing too.
+    ja: 選んだ形式を、別の練習用の場所へ出力してください。大事なことなので、もう一つ。元の編集用ファイルも残しておきましょう。
+    en: "Please export the format you chose to a separate practice location. One more important thing: please keep the original file for editing, too."
   practice-3:
-    ja: 出力したものを開き、Gの操作と星5個の表示を確認するね。開発中のEditorで動いたという結果だけでは済ませない。
-    en: I'll open what I exported, and check the G key and the 5 stars. I won't settle for "it worked in the editor I made it in".
+    ja: 出力したやつを開いて、Gを押したよ。星5個、ちゃんと出た！ 「開発中のEditorで動いたもん」だけで済ませちゃダメなんだね。
+    en: I opened what I exported and pressed G. 5 stars, all there! "It worked in the editor I made it in" isn't good enough, is it?
     figure:
       alt:
         ja: Gを実行した後のステージ。星が五つ並び、表示した数は5、最後の間隔は60。
@@ -76,31 +76,31 @@ lines:
         en: Check that what you exported gives this result too
   question:
     ja: |-
-      この場面で試すなら、どちら？
+      この場面で試すなら、どちらでしょうか？
       A：拡張を確認せず万能と書く
       B：形式に加え実行環境を書く
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       Which would you try here?
       A: Say it works anywhere, without checking extensions
       B: Write the environment it needs as well as the format
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: B。ファイル形式と、その中の機能が動く条件を分けて確かめよう。
-    en: B. Check the file format separately from what the features inside it need to work.
+    ja: 答えはBです。ファイル形式と、その中の機能が動く条件を、分けて確かめましょう。
+    en: The answer is B. Please check the file format separately from what the features inside it need to work.
   caution-0:
-    ja: 実行用に書き出しても、素材の利用条件や外部通信の制約がなくなるわけではない。
-    en: Exporting a version for running doesn't remove the terms of use of the assets or the limits on network access.
+    ja: 実行用に書き出しても、素材の利用条件や外部通信の制約がなくなるわけではありません。書き出す前に確認してくださいね。
+    en: Exporting a version for running does not remove the terms of use of the assets or the limits on network access. Please check them before you export.
   caution-1:
-    ja: Plus専用の機能を含む作品を、別の実行環境で動くと確認なしに案内しない。
-    en: If a project has features that only Plus has, I won't tell people that it runs in another environment without checking.
+    ja: Plus専用の機能が入ってる作品を、確かめてもいないのに「ほかの環境でも動くよ」とは言わない。約束する。
+    en: If a project has features that only Plus has, I won't tell people it runs in another environment without checking. That's a promise.
   takeaway:
     ja: |-
-      操作した場所と結果を自分で確かめるね。
-      ファイル形式と、その中の機能が動く条件を分けて確かめよう。
+      ぼくも動かして確かめるね。
+      入れ物の形式と、中の機能が動く条件は別の話。お弁当箱と中身みたいに、分けて見る！
     en: |-
-      I'll check for myself what I used and what happened.
-      I'll check the file format separately from what the features inside it need to work.
+      I'll run it and check for myself.
+      The format is one thing, and what the features inside need to work is another. I check them separately, like a lunch box and what's in it!
 figures:
   figures/format.svg:
     - ja: 配布形式を選ぶ

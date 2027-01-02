@@ -52,13 +52,13 @@ scenes:
         styles:
           - pura
         anchor: distribution-audience__clarify
-        text: So you want to decide first who gets it, on which device, and what they should be able to do?
+        text: I see. So you want to decide first who gets it, on which device, and what they should be able to do. Is that right?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-audience__answer
-        text: Yes. I also want to separate whether I'm asking them to edit it or to play it.
+        text: Yeah. And whether I want them to edit it or to play it. Those are different.
         waitFor: advance
     - goto: distribution-audience__feature
   distribution-audience__feature:
@@ -87,20 +87,20 @@ scenes:
         styles:
           - pura
         anchor: distribution-audience__capability
-        text: You can choose how to deliver your project to match the receiver's device, input method and editor.
+        text: Here you will learn to choose how to deliver your project to match the receiver's device, input method and editor.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-audience__feature-0
-        text: Does everyone who gets it have the same editor?
+        text: Huh? Doesn't everyone who gets it have the same editor?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-audience__feature-1
         text:
-          - "First we decide who will do what. "
+          - "Not always. First, let us decide who will do what. "
           - span:
               text: Someone who plays and sends comments
               style: keyword
@@ -118,13 +118,13 @@ scenes:
         styles:
           - pura
         anchor: distribution-audience__feature-2
-        text: The chat view and the pop-out guide need a version of Plus Editor that supports them. For the practice project you share, check separately, from what's in it, which extensions and environment it needs.
+        text: The chat view and the pop-out guide need a version of Plus Editor that supports them. For the practice project you share, please check separately, from what is in it, which extensions and environment it needs.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-audience__how
-        text: I want to try "Who gets it, and how?" for myself. What do I use, and what should I check?
+        text: I want to try "Who gets it, and how?", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: distribution-audience__practice
   distribution-audience__practice:
@@ -154,13 +154,13 @@ scenes:
           - pura
         anchor: distribution-audience__prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, check separately what those need to run.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, please check separately what those need to run.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-audience__practice-0
-        text: "Write one line each: who receives it, the device, whether there's a keyboard, and whether they edit or play."
+        text: "Please write one line each: who receives it, the device, whether there is a keyboard, and whether they edit or play."
         waitFor: advance
     - Moko.say:
         styles:
@@ -168,7 +168,7 @@ scenes:
         anchor: distribution-audience__practice-1
         point:
           block: key
-        text: I'll run the lesson sprite's G in the code area, and check how it should work. I'll tell people who play that this example needs a G key.
+        text: Done! Next I run the lesson sprite's G in the code area, and see how it should work. I have to tell people who play that this example needs a G key.
         figure:
           asset: result_audience_practice_1
           alt: The G key hat is outlined in red. Five stars are lined up on the stage, stars shown is 5 and last spacing is 60.
@@ -178,13 +178,13 @@ scenes:
         styles:
           - pura
         anchor: distribution-audience__practice-2
-        text: List the extensions and the environment the project you share uses. Tell showing the conversation guide apart from handing over just the practice project.
+        text: Let us list the extensions and the environment the project you share uses. To be safe, please tell showing the conversation guide apart from handing over just the practice project.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-audience__practice-3
-        text: I'll narrow it down to one link or file for the receiver to open first, and explain the environment and the controls they need.
+        text: I'll narrow it down to one link or file to open first. A huge menu makes me dither, too. And I'll write down the environment and the controls they need.
         waitFor: advance
     - goto: distribution-audience__more
   distribution-audience__more:
@@ -217,25 +217,25 @@ scenes:
           Which would you try here?
           A: Decide from the receiver's purpose and environment
           B: Guess which environment they use
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-audience__explanation
-        text: A. Before you hand it over, decide what the receiver will do first.
+        text: The answer is A. Before you hand it over, please decide what the receiver will do first.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-audience__caution-0
-        text: The practice sprite working with standard blocks is different from the whole project being compatible. Check the extensions and assets in it too.
+        text: The practice sprite working with standard blocks is different from the whole project being compatible. Please check the extensions and assets in it, too. Compatibility goes deep, version by version, and... excuse me, let us move on.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-audience__caution-1
-        text: If someone can only use touch, controls that only explain the G key aren't enough. I'll provide an input method they can really use, and test it.
+        text: If someone can only use touch, just saying "press the G key" isn't enough. I'll give them an input method they can really use, and test it.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -243,8 +243,8 @@ scenes:
           - moko
         anchor: distribution-audience__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Before I hand it over, I'll decide what the receiver will do first.
+          I'll run it and check for myself.
+          What will the receiver do first? I decide that before I hand it over!
         waitFor: advance
     - goto: distribution-format__motivation
   distribution-format__motivation:
@@ -273,19 +273,19 @@ scenes:
         styles:
           - moko
         anchor: distribution-format__want
-        text: I'd been choosing between SB3 and HTML just by the file name. I once chose a lunch box just by its name, and it was all vegetables.
+        text: I'd been choosing between SB3 and HTML just by the file name. And I once chose a lunch box just by its name, and it was all vegetables.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-format__clarify
-        text: So you want to choose by whether they'll carry on editing or play right away?
+        text: That was unlucky. So you want to choose by whether they will carry on editing or play right away. Is that right?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-format__answer
-        text: Yes. I also want to check that the same extensions don't always work in both.
+        text: Yeah. And the same extensions don't always work in both, right? I want to check that, too.
         waitFor: advance
     - goto: distribution-format__feature
   distribution-format__feature:
@@ -314,13 +314,13 @@ scenes:
         styles:
           - pura
         anchor: distribution-format__capability
-        text: You can tell files for editing from formats for running, and choose the one the receiver needs.
+        text: Yes. Here you will learn to tell files for editing from formats for running, and to choose the one the receiver needs.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-format__feature-0
-        text: Does a project with extensions open anywhere if it's an SB3?
+        text: Even a project with extensions opens anywhere if it's an SB3, right? Then I don't have to think!
         waitFor: advance
     - Pura.say:
         styles:
@@ -331,7 +331,7 @@ scenes:
           - span:
               text: SB3
               style: keyword
-          - " can hold the blocks and assets together. Whether the extensions and editor features you used will work is something to "
+          - " can hold the blocks and assets together. But please remember: whether the extensions and editor features you used will work is something to "
           - span:
               text: check in the environment that opens it
               style: keyword
@@ -345,13 +345,13 @@ scenes:
         styles:
           - pura
         anchor: distribution-format__feature-2
-        text: The guides with Pura and Moko open in a Plus Editor that can show them. If you write which editor is needed, people can get going sooner.
+        text: Our guides open in a Plus Editor that can show them. If you write which editor is needed, people can get going without getting lost.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-format__how
-        text: I want to try "Choose a format to share" for myself. What do I use, and what should I check?
+        text: I'll try "Choose a format to share", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: distribution-format__practice
   distribution-format__practice:
@@ -381,20 +381,20 @@ scenes:
           - pura
         anchor: distribution-format__prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, check separately what those need to run.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, please check separately what those need to run.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-format__practice-0
-        text: "Sort out the uses: a project file if you want them to edit it, and a format that runs on their device if you want them to play it."
+        text: "Let us sort out the uses: a project file if you want them to edit it, and a format that runs on their device if you want them to play it."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-format__practice-1
         point: editor.fileMenu
-        text: I'll look in the File menu to see how to export the project. If I make a version for running, I'll also read the packaging steps and the limits on extensions.
+        text: I'll look in the File menu to see how to export the project. If I make a version for running, I'll read the packaging steps and the limits on extensions, too. Even if they're long...
         figure:
           asset: result_format_practice_1
           alt: The File menu is open. "Save Project", and "Export…" inside "Export and Publish", are outlined in red.
@@ -404,13 +404,13 @@ scenes:
         styles:
           - pura
         anchor: distribution-format__practice-2
-        text: Export the format you chose to a separate practice location, and keep the original file for editing too.
+        text: "Please export the format you chose to a separate practice location. One more important thing: please keep the original file for editing, too."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-format__practice-3
-        text: I'll open what I exported, and check the G key and the 5 stars. I won't settle for "it worked in the editor I made it in".
+        text: I opened what I exported and pressed G. 5 stars, all there! "It worked in the editor I made it in" isn't good enough, is it?
         figure:
           asset: result_format_practice_3
           alt: The stage after running G. Five stars are lined up, stars shown is 5 and last spacing is 60.
@@ -447,25 +447,25 @@ scenes:
           Which would you try here?
           A: Say it works anywhere, without checking extensions
           B: Write the environment it needs as well as the format
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-format__explanation
-        text: B. Check the file format separately from what the features inside it need to work.
+        text: The answer is B. Please check the file format separately from what the features inside it need to work.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-format__caution-0
-        text: Exporting a version for running doesn't remove the terms of use of the assets or the limits on network access.
+        text: Exporting a version for running does not remove the terms of use of the assets or the limits on network access. Please check them before you export.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-format__caution-1
-        text: If a project has features that only Plus has, I won't tell people that it runs in another environment without checking.
+        text: If a project has features that only Plus has, I won't tell people it runs in another environment without checking. That's a promise.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -473,8 +473,8 @@ scenes:
           - moko
         anchor: distribution-format__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          I'll check the file format separately from what the features inside it need to work.
+          I'll run it and check for myself.
+          The format is one thing, and what the features inside need to work is another. I check them separately, like a lunch box and what's in it!
         waitFor: advance
     - goto: distribution-version__motivation
   distribution-version__motivation:
@@ -509,13 +509,13 @@ scenes:
         styles:
           - pura
         anchor: distribution-version__clarify
-        text: So you want to settle on one version to share, and be able to get the same contents again later?
+        text: So they all claim to be the latest. Do you want to settle on one version to share, and be able to get the same contents again later?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-version__answer
-        text: Yes. I also want to check that the file name matches what's really in it.
+        text: Yeah. And check that the file name matches what's in it. Nobody wants a cup that says pudding and turns out to be soup.
         waitFor: advance
     - goto: distribution-version__feature
   distribution-version__feature:
@@ -544,20 +544,20 @@ scenes:
         styles:
           - pura
         anchor: distribution-version__capability
-        text: You can settle on the version to present, and match the file name, the saved contents and the results you checked.
+        text: Here you will learn to settle on the version to present, and match the file name, the saved contents and the results you checked.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-version__feature-0
-        text: I'm scared of overwriting, so I'll call them all "latest version".
+        text: I'm scared of overwriting, so I'll call them all "latest version". Now I'm safe!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-version__feature-1
         text:
-          - "Use version names that let the receiver tell which one it is, such as "
+          - "I understand, but please use version names that let the receiver tell which one it is, such as "
           - span:
               text: demo-v1.sb3
               style: keyword
@@ -575,13 +575,13 @@ scenes:
         styles:
           - pura
         anchor: distribution-version__feature-2
-        text: If you fix just the instructions right before presenting, open the updated file again, and make sure it's the version you'll present.
+        text: Even if you fix just the instructions right before presenting, please open the updated file again, and make sure it is the version you will present.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-version__how
-        text: I want to try "Save the version to share" for myself. What do I use, and what should I check?
+        text: I'll try "Save the version to share", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: distribution-version__practice
   distribution-version__practice:
@@ -611,7 +611,7 @@ scenes:
           - pura
         anchor: distribution-version__prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, check separately what those need to run.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, please check separately what those need to run.
         waitFor: advance
     - Pura.say:
         styles:
@@ -619,7 +619,7 @@ scenes:
         anchor: distribution-version__practice-0
         point:
           block: key
-        text: Check 5 stars with a spacing of 60 using the lesson sprite's G, and settle on this state as the version to share.
+        text: Please check 5 stars with a spacing of 60 using the lesson sprite's G, and settle on this state as the version to share.
         figure:
           asset: result_version_practice_0
           alt: '"line up stars 5 60", outlined in red, and the stage after running it. Five stars are lined up, stars shown is 5 and last spacing is 60.'
@@ -630,7 +630,7 @@ scenes:
           - moko
         anchor: distribution-version__practice-1
         point: editor.fileMenu
-        text: I'll save the project with a file name that shows the version. I'll put the original for editing and the one for sharing where I won't mix them up.
+        text: I saved it with a file name that shows the version. The original for editing and the one for sharing go in different places, so I don't mix them up.
         figure:
           asset: result_version_practice_1
           alt: The "Save Project" screen. The name field says "line-up-stars-v1" and is outlined in red. It saves to an SB3 file.
@@ -641,7 +641,7 @@ scenes:
           - pura
         anchor: distribution-version__practice-2
         point: editor.fileMenu
-        text: Open the saved file afresh, and check that the input values of G and the result are the same.
+        text: Now please open the saved file afresh. Check that the input values of G and the result are the same.
         figure:
           asset: blocks_version_g_call
           alt: The "when g key pressed" script. Inside the if block, "line up stars 5 60" is outlined in red. The count is 5 and the spacing is 60.
@@ -651,7 +651,7 @@ scenes:
         styles:
           - moko
         anchor: distribution-version__practice-3
-        text: I'll write the file name, version, environment and result in my notes. If I fix something right before presenting, I'll export it again and redo the checks that file needs.
+        text: They're the same! In my notes I write the file name, version, environment and result. If I fix something right before presenting, I export it again and redo the checks it needs. A pain, but I do it!
         waitFor: advance
     - goto: distribution-version__more
   distribution-version__more:
@@ -684,25 +684,25 @@ scenes:
           Which would you try here?
           A: Record the version and what changed
           B: Keep overwriting the same "latest version"
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-version__explanation
-        text: A. You can check later which file a comment or a problem was about.
+        text: The answer is A. You can check later which file a comment or a problem was about.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-version__caution-0
-        text: Changing just the file name doesn't change the version of what's inside. If you use Git, also note which commit each exported file came from.
+        text: Changing just the file name does not change the version of what is inside. If you use Git, please also note which commit each exported file came from. A commit's ID is calculated from its contents, and... oh, I will stop here.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-version__caution-1
-        text: Variables and positions that changed while it was running may get saved. I'll check the starting state I want the receiver to see.
+        text: Variables and positions that changed while it was running may get saved as they are. I'll check that it's the starting state I want the receiver to see.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -710,8 +710,8 @@ scenes:
           - moko
         anchor: distribution-version__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          I can check later which file a comment or a problem was about.
+          I'll run it and check for myself.
+          If I write down the version and what changed, I can tell later which file a comment or a problem was about!
         waitFor: advance
     - goto: distribution-instructions__motivation
   distribution-instructions__motivation:
@@ -746,13 +746,13 @@ scenes:
         styles:
           - pura
         anchor: distribution-instructions__clarify
-        text: So you want to explain where to put the input, and what should happen if it works?
+        text: Oh my, what a long journey. So you want to explain where to put the input, and what should happen if it works. Is that right?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-instructions__answer
-        text: Yes. I want steps that people can follow by themselves the first time.
+        text: Yeah. I want steps that get people through the first time without me sitting next to them.
         waitFor: advance
     - goto: distribution-instructions__feature
   distribution-instructions__feature:
@@ -781,20 +781,20 @@ scenes:
         styles:
           - pura
         anchor: distribution-instructions__capability
-        text: You can write instructions that lead someone new from where to put the input to their first success.
+        text: Here you will learn to write instructions that lead someone new from where to put the input to their first success.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-instructions__feature-0
-        text: I want everyone to read my whole long explanation before they see the stars!
+        text: But I want everyone to read my whole long explanation before they see the stars. I worked hard on it!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-instructions__feature-1
         text:
-          - "So that they can do one thing first, write "
+          - "I understand very well. But so that they can do one thing first, please write "
           - span:
               text: how to open it, how to start it and the first step
               style: keyword
@@ -808,19 +808,19 @@ scenes:
         styles:
           - pura
         anchor: distribution-instructions__feature-2
-        text: For the practice here, you could write "Open the project, show the Run view and click it, then press the G key." Explain up to five stars appearing.
+        text: For the practice here, you could write "Open the project, show the Run view and click it, then press the G key." To be safe, please explain up to five stars appearing.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-instructions__feature-3
-        text: If it goes "green flag, G key, stars appear", people can follow the diagram and try the first step.
+        text: If it goes "green flag, G key, stars appear", people can look at the diagram and try it right away. Even I skip long explanations...
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-instructions__how
-        text: I want to try "Write the first step" for myself. What do I use, and what should I check?
+        text: I want to try "Write the first step", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: distribution-instructions__practice
   distribution-instructions__practice:
@@ -850,19 +850,19 @@ scenes:
           - pura
         anchor: distribution-instructions__prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, check separately what those need to run.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, please check separately what those need to run.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-instructions__practice-0
-        text: Write the instructions as "Open the project in the editor named here → show the Run view and click it → press the G key once → five stars appear".
+        text: Please write the instructions as "Open the project in the editor named here → show the Run view and click it → press the G key once → five stars appear".
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-instructions__practice-1
-        text: The practice here starts from G, so I'll try it without adding a green flag step it doesn't need.
+        text: The practice here starts from G, right? Then I'll try it without adding a green flag step. Fewer steps, less work!
         waitFor: advance
     - Pura.say:
         styles:
@@ -870,7 +870,7 @@ scenes:
         anchor: distribution-instructions__practice-2
         point:
           block: key
-        text: For people who look into the code, also explain how to click the G script of the lesson sprite. In a project with other G scripts, this lets you run just the one you want.
+        text: For people who look into the code, please also explain how to click the G script of the lesson sprite. In a project with other G scripts, this lets you run just the one you want.
         figure:
           asset: blocks_instructions_g_click
           alt: The "when g key pressed" script of the lesson sprite, with its hat outlined in red. Clicking here runs only this script.
@@ -880,7 +880,7 @@ scenes:
         styles:
           - moko
         anchor: distribution-instructions__practice-3
-        text: I'll have someone else follow the instructions, and fix the words and places where they got stuck. I'll add briefly how to go back and how to finish.
+        text: I'll have someone else follow the instructions, and fix the words and places where they got stuck. I'll jot down how to go back and how to finish, too.
         waitFor: advance
     - goto: distribution-instructions__more
   distribution-instructions__more:
@@ -913,25 +913,25 @@ scenes:
           Which would you try here?
           A: Explain everything the author meant first
           B: Lead them to a first success in 3 lines
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-instructions__explanation
-        text: B. Keep the part that gets people started short, and put extra notes where they're needed.
+        text: The answer is B. Please keep the part that gets people started short, and put extra notes where they are needed. I should learn from that myself.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-instructions__caution-0
-        text: Don't leave out what to act on. Write "Click the Run view", not "Press there".
+        text: Please do not leave out what to act on. Write "Click the Run view", not "Press there". Key presses go to whichever part of the screen is selected, which is really quite... yes, next.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-instructions__caution-1
-        text: The stars in this example disappear after about 1.8 seconds. If the result goes by too fast to see, I'll adjust how it's shown or explained.
+        text: The stars in this example disappear after about 1.8 seconds. Blink and you miss them. If it goes by too fast to see, I'll adjust how it's shown or explained.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -939,8 +939,8 @@ scenes:
           - moko
         anchor: distribution-instructions__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          I'll keep the part that gets people started short, and put extra notes where they're needed.
+          I'll run it and check for myself.
+          Keep the start short, and put notes only where they're needed. About as long as the steps on a cup of noodles!
         waitFor: advance
     - goto: distribution-fresh-open__motivation
   distribution-fresh-open__motivation:
@@ -969,19 +969,19 @@ scenes:
         styles:
           - moko
         anchor: distribution-fresh-open__want
-        text: It worked while I was making it, but when the other person opened the saved file, it was different. It's like a project that's lively at home and won't say a word at school.
+        text: It worked while I was making it, but when the other person opened the saved file, it was different. It's like a kid who's lively at home and won't say a word at school.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-fresh-open__clarify
-        text: So you want to open just the file you share, and try it from the start of the instructions?
+        text: That must worry you. So you want to open just the file you share, and try it from the start of the instructions. Is that right?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-fresh-open__answer
-        text: Yes. I want a check that doesn't rely on my cache or on edits I haven't saved.
+        text: Yeah. I don't want it to work just because of my cache or edits I haven't saved.
         waitFor: advance
     - goto: distribution-fresh-open__feature
   distribution-fresh-open__feature:
@@ -1010,24 +1010,24 @@ scenes:
         styles:
           - pura
         anchor: distribution-fresh-open__capability
-        text: You can check that it works from the saved file alone, without relying on what's open on the author's screen.
+        text: That is a good attitude. I will show you how to check that it works from the saved file alone, without relying on what is open on the author's screen.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-fresh-open__feature-0
-        text: The stars came out here, so am I ready to present?
+        text: The stars came out here. So I'm ready to present! Snack time!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-fresh-open__feature-1
         text:
-          - "Close the saved file, then follow the instructions and open it in "
+          - "One more thing before the snack. Please close the saved file, then follow the instructions and open it in "
           - span:
               text: a new window or someone else's environment
               style: keyword
-          - . It's a test that doesn't assume the state of the author's own screen.
+          - . It is a test that does not assume the state of the author's own screen.
         figure:
           asset: figure_distribution_fresh_open
           alt: "Open it afresh. Try the file you hand over. SB3 to share: choose the saved version. Open it elsewhere: check extensions and assets. Test: can you play as explained?"
@@ -1037,13 +1037,13 @@ scenes:
         styles:
           - pura
         anchor: distribution-fresh-open__feature-2
-        text: "Record these together: which key first worked, whether you turned on the extensions it needs, and the name of the file you used."
+        text: "Please record these three together: which key first worked, whether you turned on the extensions it needs, and the name of the file you used."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-fresh-open__how
-        text: I want to try "Open it afresh" for myself. What do I use, and what should I check?
+        text: I'll try "Open it afresh". What do I touch, and what do I look at?
         waitFor: advance
     - goto: distribution-fresh-open__practice
   distribution-fresh-open__practice:
@@ -1073,26 +1073,26 @@ scenes:
           - pura
         anchor: distribution-fresh-open__prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, check separately what those need to run.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, please check separately what those need to run.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-fresh-open__practice-0
         point: editor.fileMenu
-        text: Save the file you'll share, and keep the project you're editing separately too. Open the file to share in a new workspace.
+        text: Please save the file you will share, and keep the project you are editing separately, too. Then open the file to share in a new workspace.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-fresh-open__practice-1
-        text: I'll load the extensions it needs and take the first step in the order I wrote. If it needs a note only the author would know, I'll add it to the instructions.
+        text: I'll load the extensions it needs and take the first step, in the order I wrote. ...Oh, I left out something only I know. I'll add it to the instructions!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-fresh-open__practice-2
-        text: Check that G gives 5 stars with a spacing of 60, then stop it and try once more. See that it doesn't work only the first time.
+        text: Please check that G gives 5 stars with a spacing of 60, then stop it and try once more. This is to be sure that it does not work only the first time.
         figure:
           asset: result_fresh_open_practice_2
           alt: The first time, five stars are lined up. When it is stopped, the stars disappear. Press G again, and five line up once more.
@@ -1102,7 +1102,7 @@ scenes:
         styles:
           - moko
         anchor: distribution-fresh-open__practice-3
-        text: I'll record the file name, the environment and the result I really got. If I haven't tried another device yet, I'll leave that marked as unverified.
+        text: It worked the second time, too! I noted the file name, the environment and the result I really got. I haven't tried another device yet, so I'll be honest and mark it as unverified.
         waitFor: advance
     - broadcastMessageAndWait: distribution-fresh-open__check lesson action
     - goto: distribution-fresh-open__more
@@ -1136,25 +1136,25 @@ scenes:
           Which would you try here?
           A: Open the version to share again
           B: Try only the screen you're working on
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-fresh-open__explanation
-        text: A. Check the file you give people and the instructions under the same conditions.
+        text: The answer is A. Please check the file you give people and the instructions under the same conditions as the people who receive them.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-fresh-open__caution-0
-        text: If it only worked where the extensions are cached, you can't tell whether someone opening it for the first time can load them.
+        text: If it only worked where the extensions are cached, you cannot tell whether someone opening it for the first time can load them. A cache keeps a copy of what was loaded once, and... oh, I am going on too long.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-fresh-open__caution-1
-        text: Opening a file may replace the current project. I'll save any unsaved edits before I do it.
+        text: Opening a file may replace the project I have open now. So I save any unsaved edits first, and then do it.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -1162,8 +1162,8 @@ scenes:
           - moko
         anchor: distribution-fresh-open__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          I'll check the file I give people and the instructions under the same conditions.
+          I'll run it and check for myself.
+          I try it the way the receiver does, with just the file and the instructions. No relying on my own screen!
         waitFor: advance
     - goto: distribution-showcase__motivation
   distribution-showcase__motivation:
@@ -1198,13 +1198,13 @@ scenes:
         styles:
           - pura
         anchor: distribution-showcase__clarify
-        text: So you want to show the purpose and run it once first, and explain your ideas after that?
+        text: That is a good way to put it. So you want to show the purpose and run it once first, and explain your ideas after that. Is that right?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-showcase__answer
-        text: Yes. I also want to note the questions and the next fixes separately.
+        text: Yeah. Give them a taste first. I also want to note the questions and the next fixes separately.
         waitFor: advance
     - goto: distribution-showcase__feature
   distribution-showcase__feature:
@@ -1233,20 +1233,20 @@ scenes:
         styles:
           - pura
         anchor: distribution-showcase__capability
-        text: You can prepare the purpose, the steps and a checked version for your presentation, and sort out the next improvement from the questions.
+        text: Here I will show you how to prepare the purpose, the steps and a checked version for your presentation, and sort out the next improvement from the questions you get.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-showcase__feature-0
-        text: After presenting, what's useful to ask?
+        text: What do I ask after presenting? Is "Wasn't it great?" no good?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-showcase__feature-1
         text:
-          - 'Ask about what they did: "'
+          - 'You might get a nice answer, but please ask about what they did: "'
           - span:
               text: Where did you start?
               style: keyword
@@ -1264,13 +1264,13 @@ scenes:
         styles:
           - pura
         anchor: distribution-showcase__feature-2
-        text: In case it won't start in some environment, have a short screenshot and instructions ready. If people can try it, let them use it themselves.
+        text: In case it does not start in some environment, please have a short screenshot and instructions ready. If people can try it, please let them use it themselves.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-showcase__how
-        text: I want to try "Present it and improve" for myself. What do I use, and what should I check?
+        text: I want to try "Present it and improve", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: distribution-showcase__practice
   distribution-showcase__practice:
@@ -1300,19 +1300,19 @@ scenes:
           - pura
         anchor: distribution-showcase__prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, check separately what those need to run.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, please check separately what those need to run.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-showcase__practice-0
-        text: Put what you want to show into one sentence, such as "This project can line up stars with the same definition when you change the count."
+        text: Please put what you want to show into one sentence, such as "This project can line up stars with the same definition when you change the count."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-showcase__practice-1
-        text: I'll open the checked version, and show how five stars appear with the first step.
+        text: I open the checked version and show the first step. ...Look, five stars!
         figure:
           asset: result_showcase_practice_1
           alt: Five stars are lined up on the stage with equal spacing.
@@ -1325,7 +1325,7 @@ scenes:
         point:
           block: call
           input: count
-        text: If it's needed, show how the count input connects to the definition, and explain the ideas that serve the project's purpose. Check the credits for sources and helpers too.
+        text: If it is needed, please show how the count input connects to the definition, and explain the ideas that serve the project's purpose. Check the credits for sources and helpers, too.
         figure:
           asset: blocks_showcase_call_define
           alt: The "when g key pressed" script is at the top, with "line up stars 5 60" outlined in red. Below is the definition "line up stars count spacing", with its hat outlined in red. The first input, 5, goes into the definition as the count.
@@ -1335,7 +1335,7 @@ scenes:
         styles:
           - moko
         anchor: distribution-showcase__practice-3
-        text: I'll note the questions, the trouble I saw and the author's ideas separately. I'll decide on one next change, update the version and the instructions, and then try again.
+        text: I write the questions, the trouble I saw and my own ideas separately. Fixing it all at once is a pain, so just one next change. I update the version and the instructions, then try again.
         waitFor: advance
     - goto: distribution-showcase__more
   distribution-showcase__more:
@@ -1368,25 +1368,25 @@ scenes:
           Which would you try here?
           A: Ask only "Was it good?"
           B: Ask where they stopped and which version they used
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-showcase__explanation
-        text: B. Choose one change for the next version from comments that show what people really did.
+        text: The answer is B. Please choose one change for the next version from comments that show what people really did.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: distribution-showcase__caution-0
-        text: Don't overwrite the version you share with an unchecked fix while you're presenting. If you change something, check it as a separate version.
+        text: Please do not overwrite the version you share with an unchecked fix while you are presenting. If you change something, check it as a separate version.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: distribution-showcase__caution-1
-        text: I'll check the terms of the assets, personal information and connections to match who can see it. I won't put my working credentials in the project or the instructions.
+        text: I'll check the terms of the assets, personal information and connections to match who can see it. My working credentials don't go in the project or in the instructions.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -1394,8 +1394,8 @@ scenes:
           - moko
         anchor: distribution-showcase__takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          I'll choose one change for the next version from comments that show what people really did.
+          I'll run it and check for myself.
+          I ask "Where did you stop?" and pick just one thing to change next. That'll do!
         waitFor: advance
 bubbleStyles:
   pura:

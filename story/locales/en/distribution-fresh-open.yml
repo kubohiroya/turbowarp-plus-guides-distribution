@@ -11,28 +11,28 @@ strings:
     en: In the SB3 you give to editors, check that you can open the definition of "line up stars" by searching the whole project.
 lines:
   want:
-    ja: 作業中は動いたのに、保存したファイルを相手が開くと違う状態だった。家では元気なのに、学校ではしゃべらない作品みたい。
-    en: It worked while I was making it, but when the other person opened the saved file, it was different. It's like a project that's lively at home and won't say a word at school.
+    ja: 作ってるときは動いたのに、保存したファイルを相手が開いたら違う状態だった。家では元気なのに、学校ではしゃべらない子みたい。
+    en: It worked while I was making it, but when the other person opened the saved file, it was different. It's like a kid who's lively at home and won't say a word at school.
   clarify:
-    ja: 配布物だけを新しく開いて、説明の最初から試したいのかな？
-    en: So you want to open just the file you share, and try it from the start of the instructions?
+    ja: それは心配になりますね。配布物だけを新しく開いて、説明の最初から試してみたい、ということでしょうか？
+    en: That must worry you. So you want to open just the file you share, and try it from the start of the instructions. Is that right?
   answer:
-    ja: うん。自分のキャッシュや未保存の編集に頼らない確認がしたい。
-    en: Yes. I want a check that doesn't rely on my cache or on edits I haven't saved.
+    ja: うん。ぼくのキャッシュとか、未保存の編集のおかげで動いてた、っていうのは無しにしたい。
+    en: Yeah. I don't want it to work just because of my cache or edits I haven't saved.
   capability:
-    ja: 作者の開いたままの状態に頼らず、保存した配布物だけで動作を確かめられます。
-    en: You can check that it works from the saved file alone, without relying on what's open on the author's screen.
+    ja: よい心がけです。作者の開いたままの状態に頼らず、保存した配布物だけで動作を確かめる方法をお伝えします。
+    en: That is a good attitude. I will show you how to check that it works from the saved file alone, without relying on what is open on the author's screen.
   feature-0:
-    ja: 手元で星が出たから、発表の準備は完了？
-    en: The stars came out here, so am I ready to present?
+    ja: 手元で星が出たよ。じゃあ、発表の準備は完了！ おやつにしよう！
+    en: The stars came out here. So I'm ready to present! Snack time!
   feature-1:
-    ja: 保存したファイルを一度閉じ、案内どおり新しいウィンドウや別の人の環境で開こう。作者の手元の状態を前提にしないテストだよ。
+    ja: おやつの前に、もう一つだけ。保存したファイルを一度閉じ、案内どおり新しいウィンドウや別の人の環境で開きましょう。作者の手元の状態を前提にしないテストです。
     en:
-      - "Close the saved file, then follow the instructions and open it in "
+      - "One more thing before the snack. Please close the saved file, then follow the instructions and open it in "
       - span:
           text: a new window or someone else's environment
           style: keyword
-      - . It's a test that doesn't assume the state of the author's own screen.
+      - . It is a test that does not assume the state of the author's own screen.
     figure:
       alt:
         ja: 新しい状態で開く。渡すファイルを試す：配布用の SB3＝保存した版を選ぶ、別の状態で開く＝必要な拡張や素材を確認、動作確認＝案内どおりに遊べるか
@@ -41,20 +41,20 @@ lines:
         ja: 新しい状態で開く
         en: Open it afresh
   feature-2:
-    ja: どのキーで最初に成功したか、必要な拡張を有効にしたか、使ったファイル名を一緒に記録する。
-    en: "Record these together: which key first worked, whether you turned on the extensions it needs, and the name of the file you used."
+    ja: どのキーで最初に成功したか、必要な拡張を有効にしたか、使ったファイル名は何か。この三つを一緒に記録しておきましょう。
+    en: "Please record these three together: which key first worked, whether you turned on the extensions it needs, and the name of the file you used."
   how:
-    ja: 「新しい状態で開く」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Open it afresh" for myself. What do I use, and what should I check?
+    ja: 「新しい状態で開く」、やってみる。どこを触って、何を見ればいいの？
+    en: I'll try "Open it afresh". What do I touch, and what do I look at?
   practice-0:
-    ja: 配布するファイルを保存し、編集中の作品も別に残そう。新しい作業場所で配布物を開く。
-    en: Save the file you'll share, and keep the project you're editing separately too. Open the file to share in a new workspace.
+    ja: 配布するファイルを保存し、編集中の作品も別に残してください。それから、新しい作業場所で配布物を開きましょう。
+    en: Please save the file you will share, and keep the project you are editing separately, too. Then open the file to share in a new workspace.
   practice-1:
-    ja: 必要な拡張の読み込みや最初の操作を、書いた説明の順に行うね。途中で作者だけが知っている補足が必要なら説明へ追加する。
-    en: I'll load the extensions it needs and take the first step in the order I wrote. If it needs a note only the author would know, I'll add it to the instructions.
+    ja: 必要な拡張の読み込みも最初の操作も、書いた説明の順にやるね。……あ、ぼくしか知らないこと、書き忘れてた。説明に足しとく！
+    en: I'll load the extensions it needs and take the first step, in the order I wrote. ...Oh, I left out something only I know. I'll add it to the instructions!
   practice-2:
-    ja: Gで星5個・間隔60になることを確かめ、停止してからもう一度試そう。最初の一回だけ成功していないかを見る。
-    en: Check that G gives 5 stars with a spacing of 60, then stop it and try once more. See that it doesn't work only the first time.
+    ja: Gで星5個・間隔60になることを確かめ、停止してからもう一度試してください。念のため、最初の一回だけ成功していないかを見ます。
+    en: Please check that G gives 5 stars with a spacing of 60, then stop it and try once more. This is to be sure that it does not work only the first time.
     figure:
       alt:
         ja: 一回目は星が五つ並ぶ。停止すると星は消える。もう一度Gを押すと、また五つ並ぶ。
@@ -63,35 +63,35 @@ lines:
         ja: 一回目・止めた後・二回目：二回目も同じ五つ
         en: "First time, after stopping, second time: the same five again"
   practice-3:
-    ja: 試したファイル名・環境・実際の結果を記録するね。別の機器でまだ試していないなら、その条件は未確認として残す。
-    en: I'll record the file name, the environment and the result I really got. If I haven't tried another device yet, I'll leave that marked as unverified.
+    ja: 二回目も成功！ ファイル名と環境と、ほんとの結果をメモした。別の機器はまだ試してないから、正直に「未確認」って書いとくね。
+    en: It worked the second time, too! I noted the file name, the environment and the result I really got. I haven't tried another device yet, so I'll be honest and mark it as unverified.
   question:
     ja: |-
-      この場面で試すなら、どちら？
+      この場面で試すなら、どちらでしょうか？
       A：配布する版を開き直す
       B：作業中の画面だけを試す
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       Which would you try here?
       A: Open the version to share again
       B: Try only the screen you're working on
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: A。人に渡すファイルと説明を同じ条件で確かめよう。
-    en: A. Check the file you give people and the instructions under the same conditions.
+    ja: 答えはAです。人に渡すファイルと説明を、受け取る人と同じ条件で確かめましょう。
+    en: The answer is A. Please check the file you give people and the instructions under the same conditions as the people who receive them.
   caution-0:
-    ja: 拡張がキャッシュされている環境での成功だけでは、初めての受け手が読み込めるか分からない。
-    en: If it only worked where the extensions are cached, you can't tell whether someone opening it for the first time can load them.
+    ja: 拡張がキャッシュされた環境での成功だけでは、初めての受け手が読み込めるか分かりません。キャッシュは、一度読んだものを手元に置いて……あ、つい長くなりました。
+    en: If it only worked where the extensions are cached, you cannot tell whether someone opening it for the first time can load them. A cache keeps a copy of what was loaded once, and... oh, I am going on too long.
   caution-1:
-    ja: 新しく開くと現在の作品が置き換わる場合がある。未保存の編集を先に保存してから行う。
-    en: Opening a file may replace the current project. I'll save any unsaved edits before I do it.
+    ja: 新しく開くと、今の作品が置き換わっちゃうことがあるんだよね。だから、未保存の編集は先に保存してからやる。
+    en: Opening a file may replace the project I have open now. So I save any unsaved edits first, and then do it.
   takeaway:
     ja: |-
-      操作した場所と結果を自分で確かめるね。
-      人に渡すファイルと説明を同じ条件で確かめよう。
+      ぼくも動かして確かめるね。
+      渡すファイルと説明だけで、受け取る人と同じようにやってみる。ぼくの手元は当てにしない！
     en: |-
-      I'll check for myself what I used and what happened.
-      I'll check the file I give people and the instructions under the same conditions.
+      I'll run it and check for myself.
+      I try it the way the receiver does, with just the file and the instructions. No relying on my own screen!
 figures:
   figures/fresh-open.svg:
     - ja: 新しい状態で開く

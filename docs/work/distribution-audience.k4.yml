@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "自分のPCでは動くけれど、相手が同じアプリを使えるか分からない。ぼくのPCは、ぼくの言うことしか聞かないし。"
+        text: "ぼくのPCでは動くけど、相手が同じアプリを使えるか分かんない。ぼくのPCは、ぼくの言うことしか聞かないし。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 誰に、どの機器で、何をできる状態で渡すかを先に決めたいのかな？
+        text: "なるほど。誰に、どの機器で、何をできる状態で渡すかを、先に決めておきたいのですね？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: うん。編集してほしいのか、遊んでほしいのかも分けたい。
+        text: "うん。編集してほしいのか、遊んでほしいのかも分けたい。"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,22 +58,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 受け手の機器・入力方法・利用できるEditorに合わせて届け方を決められます。
+        text: "ここでは、受け手の機器・入力方法・利用できるEditorに合わせて、届け方を決められるようになります。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: 受け取った人は、みんな同じエディターを持っている？
+        text: "えー、受け取る人って、みんな同じエディターを持ってるんじゃないの？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
-          - "まず誰が何をするかを決めるよ。"
+          - "そうとは限らないんですよ。まず誰が何をするかを決めましょう。"
           - span: {text: "遊んで感想を送る人", style: keyword}
           - "と、"
           - span: {text: "ブロックを開いて続きを作る人", style: keyword}
-          - "には、渡すものが違う。"
+          - "には、渡すものが違います。"
         figure:
           asset: figure_distribution_audience
           alt: "誰にどう届ける。相手から形式を選ぶ：遊ぶ人＝開いてすぐ操作、編集する人＝ブロックと素材を開く、渡すもの＝遊び方と必要な形式"
@@ -82,12 +82,12 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-2
-        text: 会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配布する練習作品そのものが必要とする拡張や環境は、作品の中身から別に確認しよう。
+        text: "会話画面ととびだすガイドには、対応版のPlus Editorが必要です。配布する練習作品そのものが必要とする拡張や環境は、作品の中身から別に確認してくださいね。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「誰にどう届ける」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「誰にどう届ける」、ぼくもやってみたい。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -101,18 +101,18 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の練習スプライトは標準ブロックで星を五つ並べる。会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認しよう。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。別の作品で試すときは、その作品を先に保存してください。この教材の練習スプライトは、標準ブロックで星を五つ並べます。会話画面ととびだすガイドには、対応版のPlus Editorが必要です。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認してくださいね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
-        text: 受け手、機器、キーボードの有無、編集するか遊ぶかを一行ずつ書こう。
+        text: "受け手、機器、キーボードの有無、編集するか遊ぶかを、一行ずつ書いてみましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
         point: {block: key}
-        text: 講座用スプライトのGをコード画面で実行し、基準の動きを確認するね。遊ぶ人にはGキーが必要な例であることを説明する。
+        text: "書いた！ 次は、講座用スプライトのGをコード画面で実行して、基準の動きを見るね。遊ぶ人には「Gキーがいるよ」って説明しとかなきゃ。"
         figure:
           asset: result_audience_practice_1
           alt: "Gキーの帽子が赤い枠で囲まれている。ステージに星が五つ並び、表示した数は5、最後の間隔は60。"
@@ -121,12 +121,12 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: practice-2
-        text: 配布する作品が使う拡張と実行環境を一覧にしよう。会話ガイドを見せる場合と、練習作品だけ渡す場合を区別する。
+        text: "配布する作品が使う拡張と、実行環境を一覧にしましょう。念のため、会話ガイドを見せる場合と、練習作品だけ渡す場合は区別してくださいね。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: 受け手が最初に開くリンクやファイルを一つに絞り、必要な環境と操作を案内するね。
+        text: "最初に開くリンクやファイルは、一つに絞る。メニューが多いと、ぼくも迷うし。必要な環境と操作も一緒に書いとくね。"
         waitFor: advance
     - goto: more
   more:
@@ -140,33 +140,33 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          この場面で試すなら、どちら？
+          この場面で試すなら、どちらでしょうか？
           A：相手の目的と環境から決める
           B：使っている環境を推測で決める
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: A。渡す前に、受け取った人が最初にする行動を決めよう。
+        text: "答えはAです。渡す前に、受け取った人が最初にする行動を決めておきましょう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: 標準ブロックの練習スプライトが動くことと、作品全体の互換性は別。含まれている拡張や素材も確認する。
+        text: "標準ブロックの練習スプライトが動くことと、作品全体の互換性は別です。含まれている拡張や素材も確認しましょう。互換性の話は版ごとに奥が深く……失礼、先へ進みますね。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: タッチ操作しか使えない相手には、Gキーだけの操作説明では不十分。実際に使える入力方法を用意して試す。
+        text: "タッチ操作しかできない人に「Gキーを押して」だけじゃダメだよね。ほんとに使える入力方法を用意して、試してみる。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          渡す前に、受け取った人が最初にする行動を決めよう。
+          ぼくも動かして確かめるね。
+          受け取った人が、最初に何をするか。渡す前に、それを決めとく！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

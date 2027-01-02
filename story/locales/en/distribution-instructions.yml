@@ -9,24 +9,24 @@ strings:
     en: Write instructions that lead someone new from where to put the input to their first success.
 lines:
   want:
-    ja: 「Gを押して」と書いたのに、相手はコードの検索欄へGを入力していた。ゲームを始める前に、検索の旅に出ちゃったんだね。
+    ja: 「Gを押して」って書いたのに、相手はコードの検索欄へGを入力してた。ゲームを始める前に、検索の旅に出ちゃったんだね。
     en: I wrote "Press G", and the other person typed G into the code search box. They set off on a search before the game even began.
   clarify:
-    ja: どこへ入力して、何が起きれば成功かまで説明したいのかな？
-    en: So you want to explain where to put the input, and what should happen if it works?
+    ja: ふふ、遠い旅になりましたね。どこへ入力して、何が起きれば成功かまで、説明したいということでしょうか？
+    en: Oh my, what a long journey. So you want to explain where to put the input, and what should happen if it works. Is that right?
   answer:
-    ja: そう。最初の一回を自分で再現できる手順にしたい。
-    en: Yes. I want steps that people can follow by themselves the first time.
+    ja: そう。ぼくが隣で教えなくても、最初の一回ができる手順にしたい。
+    en: Yeah. I want steps that get people through the first time without me sitting next to them.
   capability:
-    ja: 初めて開く人が、入力する場所と最初の成功までたどれる説明を書けます。
-    en: You can write instructions that lead someone new from where to put the input to their first success.
+    ja: ここでは、初めて開く人が、入力する場所と最初の成功までたどれる説明を書けるようになります。
+    en: Here you will learn to write instructions that lead someone new from where to put the input to their first success.
   feature-0:
-    ja: 長い説明を全部読んでから、星を見てほしい！
-    en: I want everyone to read my whole long explanation before they see the stars!
+    ja: でもさ、ぼくの長い説明を全部読んでから、星を見てほしいんだよね。がんばって書いたもん！
+    en: But I want everyone to read my whole long explanation before they see the stars. I worked hard on it!
   feature-1:
-    ja: まず一つ操作できるように、開き方・起動・最初の操作を書く。詳しい操作は、その次に書けるよ。
+    ja: お気持ちはよく分かります。でも、まず一つ操作できるように、開き方・起動・最初の操作を書きましょう。詳しい操作は、その次に書けますよ。
     en:
-      - "So that they can do one thing first, write "
+      - "I understand very well. But so that they can do one thing first, please write "
       - span:
           text: how to open it, how to start it and the first step
           style: keyword
@@ -39,23 +39,23 @@ lines:
         ja: 最初の操作を書く
         en: Write the first step
   feature-2:
-    ja: この教材の練習なら「作品を開く、実行画面を表示してクリックする、Gキーを押す」と書ける。星が五つ現れることまで説明しよう。
-    en: For the practice here, you could write "Open the project, show the Run view and click it, then press the G key." Explain up to five stars appearing.
+    ja: この教材の練習なら「作品を開く、実行画面を表示してクリックする、Gキーを押す」と書けます。念のため、星が五つ現れることまで説明しましょう。
+    en: For the practice here, you could write "Open the project, show the Run view and click it, then press the G key." To be safe, please explain up to five stars appearing.
   feature-3:
-    ja: 「緑の旗、G キー、星が出る」の順なら、受け取った人が図を見ながら最初の操作を試せるね。
-    en: If it goes "green flag, G key, stars appear", people can follow the diagram and try the first step.
+    ja: 「緑の旗、G キー、星が出る」の順なら、図を見ながらすぐ試せるね。ぼくだって、長い説明は読み飛ばすし……。
+    en: If it goes "green flag, G key, stars appear", people can look at the diagram and try it right away. Even I skip long explanations...
   how:
-    ja: 「最初の操作を書く」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Write the first step" for myself. What do I use, and what should I check?
+    ja: 「最初の操作を書く」、ぼくもやってみたい。どこを触って、何を見ればいいの？
+    en: I want to try "Write the first step", too. What do I touch, and what do I look at?
   practice-0:
-    ja: 説明を「指定のEditorで作品を開く→実行画面を表示してクリックする→Gキーを一回押す→星が五つ現れる」と書こう。
-    en: Write the instructions as "Open the project in the editor named here → show the Run view and click it → press the G key once → five stars appear".
+    ja: 説明を「指定のEditorで作品を開く→実行画面を表示してクリックする→Gキーを一回押す→星が五つ現れる」と書いてみましょう。
+    en: Please write the instructions as "Open the project in the editor named here → show the Run view and click it → press the G key once → five stars appear".
   practice-1:
-    ja: この教材の練習はGから始まるので、不要な緑の旗の手順を足さずに試すね。
-    en: The practice here starts from G, so I'll try it without adding a green flag step it doesn't need.
+    ja: この教材の練習はGから始まるんだよね。じゃあ、緑の旗の手順は足さないで試す。いらない手順は、ないほうが楽！
+    en: The practice here starts from G, right? Then I'll try it without adding a green flag step. Fewer steps, less work!
   practice-2:
-    ja: コードを調べる人には、講座用スプライトのGのかたまりをクリックする方法も説明しよう。ほかのG処理がある作品では、この方法で対象を限定できる。
-    en: For people who look into the code, also explain how to click the G script of the lesson sprite. In a project with other G scripts, this lets you run just the one you want.
+    ja: コードを調べる人には、講座用スプライトのGのかたまりをクリックする方法も説明しましょう。ほかのG処理がある作品では、この方法で対象を限定できます。
+    en: For people who look into the code, please also explain how to click the G script of the lesson sprite. In a project with other G scripts, this lets you run just the one you want.
     figure:
       alt:
         ja: 講座用スプライトの「gキーが押されたとき」の台本。この帽子が赤い枠で囲まれています。ここをクリックすると、この台本だけが動きます。
@@ -64,35 +64,35 @@ lines:
         ja: コード画面でクリックするGのかたまり（赤い枠）
         en: The G script to click in the code area (outlined in red)
   practice-3:
-    ja: 説明どおり別の人に操作してもらい、引っかかった言葉や場所を直すね。戻る方法や終了方法も短く添える。
-    en: I'll have someone else follow the instructions, and fix the words and places where they got stuck. I'll add briefly how to go back and how to finish.
+    ja: 説明どおりに、別の人にやってもらうね。引っかかった言葉や場所は直す。戻る方法と終了方法も、短く書いとく。
+    en: I'll have someone else follow the instructions, and fix the words and places where they got stuck. I'll jot down how to go back and how to finish, too.
   question:
     ja: |-
-      この場面で試すなら、どちら？
+      この場面で試すなら、どちらでしょうか？
       A：作者の意図を先にすべて説明する
       B：最初の成功までを3行で案内する
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       Which would you try here?
       A: Explain everything the author meant first
       B: Lead them to a first success in 3 lines
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: B。相手が始められる説明を短くし、補足は必要なところに置こう。
-    en: B. Keep the part that gets people started short, and put extra notes where they're needed.
+    ja: 答えはBです。相手が始められる説明を短くし、補足は必要なところに置きましょう。わたしも見習いたいところです。
+    en: The answer is B. Please keep the part that gets people started short, and put extra notes where they are needed. I should learn from that myself.
   caution-0:
-    ja: 操作の主語と対象を省かない。「そこを押す」ではなく「実行画面をクリックする」のように書く。
-    en: Don't leave out what to act on. Write "Click the Run view", not "Press there".
+    ja: 操作の主語と対象は省かないでくださいね。「そこを押す」ではなく「実行画面をクリックする」のように書きます。キー入力は選ばれている画面へ届くので、ここが実に……はい、次へ。
+    en: Please do not leave out what to act on. Write "Click the Run view", not "Press there". Key presses go to whichever part of the screen is selected, which is really quite... yes, next.
   caution-1:
-    ja: この例の星は約1.8秒で消える。結果が一瞬で分からない場合は、見せ方や説明を調整する。
-    en: The stars in this example disappear after about 1.8 seconds. If the result goes by too fast to see, I'll adjust how it's shown or explained.
+    ja: この例の星、約1.8秒で消えるんだ。まばたきしてたら見逃しちゃう。一瞬で分かんないときは、見せ方や説明を調整するね。
+    en: The stars in this example disappear after about 1.8 seconds. Blink and you miss them. If it goes by too fast to see, I'll adjust how it's shown or explained.
   takeaway:
     ja: |-
-      操作した場所と結果を自分で確かめるね。
-      相手が始められる説明を短くし、補足は必要なところに置こう。
+      ぼくも動かして確かめるね。
+      始め方は短く、補足はいるところにだけ。カップ麺の作り方くらいがちょうどいい！
     en: |-
-      I'll check for myself what I used and what happened.
-      I'll keep the part that gets people started short, and put extra notes where they're needed.
+      I'll run it and check for myself.
+      Keep the start short, and put notes only where they're needed. About as long as the steps on a cup of noodles!
 figures:
   figures/instructions.svg:
     - ja: 最初の操作を書く

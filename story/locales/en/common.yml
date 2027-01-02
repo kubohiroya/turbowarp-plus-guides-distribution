@@ -58,5 +58,5 @@ strings:
     en: "Feature guide: Run view"
 lines:
   prepare:
-    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の練習スプライトは標準ブロックで星を五つ並べる。会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認しよう。
-    en: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, check separately what those need to run.
+    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。別の作品で試すときは、その作品を先に保存してください。この教材の練習スプライトは、標準ブロックで星を五つ並べます。会話画面ととびだすガイドには、対応版のPlus Editorが必要です。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認してくださいね。
+    en: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, please check separately what those need to run.

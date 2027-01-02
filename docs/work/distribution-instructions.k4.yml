@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "「Gを押して」と書いたのに、相手はコードの検索欄へGを入力していた。ゲームを始める前に、検索の旅に出ちゃったんだね。"
+        text: "「Gを押して」って書いたのに、相手はコードの検索欄へGを入力してた。ゲームを始める前に、検索の旅に出ちゃったんだね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: どこへ入力して、何が起きれば成功かまで説明したいのかな？
+        text: "ふふ、遠い旅になりましたね。どこへ入力して、何が起きれば成功かまで、説明したいということでしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: そう。最初の一回を自分で再現できる手順にしたい。
+        text: "そう。ぼくが隣で教えなくても、最初の一回ができる手順にしたい。"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,20 +58,20 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 初めて開く人が、入力する場所と最初の成功までたどれる説明を書けます。
+        text: "ここでは、初めて開く人が、入力する場所と最初の成功までたどれる説明を書けるようになります。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: 長い説明を全部読んでから、星を見てほしい！
+        text: "でもさ、ぼくの長い説明を全部読んでから、星を見てほしいんだよね。がんばって書いたもん！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
-          - "まず一つ操作できるように、"
+          - "お気持ちはよく分かります。でも、まず一つ操作できるように、"
           - span: {text: "開き方・起動・最初の操作", style: keyword}
-          - "を書く。詳しい操作は、その次に書けるよ。"
+          - "を書きましょう。詳しい操作は、その次に書けますよ。"
         figure:
           asset: figure_distribution_instructions
           alt: "最初の操作を書く。起動直後に必要な説明：開始＝緑の旗を押す、最初の操作＝G を 1 回押す、見える結果＝星が並ぶ"
@@ -80,17 +80,17 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-2
-        text: この教材の練習なら「作品を開く、実行画面を表示してクリックする、Gキーを押す」と書ける。星が五つ現れることまで説明しよう。
+        text: "この教材の練習なら「作品を開く、実行画面を表示してクリックする、Gキーを押す」と書けます。念のため、星が五つ現れることまで説明しましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-3
-        text: 「緑の旗、G キー、星が出る」の順なら、受け取った人が図を見ながら最初の操作を試せるね。
+        text: "「緑の旗、G キー、星が出る」の順なら、図を見ながらすぐ試せるね。ぼくだって、長い説明は読み飛ばすし……。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「最初の操作を書く」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「最初の操作を書く」、ぼくもやってみたい。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -104,23 +104,23 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この教材の練習スプライトは標準ブロックで星を五つ並べる。会話画面ととびだすガイドには対応版のPlus Editorが必要だよ。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認しよう。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。別の作品で試すときは、その作品を先に保存してください。この教材の練習スプライトは、標準ブロックで星を五つ並べます。会話画面ととびだすガイドには、対応版のPlus Editorが必要です。配る作品に他の拡張や紙芝居が含まれる場合は、その動作環境も別に確認してくださいね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
-        text: 説明を「指定のEditorで作品を開く→実行画面を表示してクリックする→Gキーを一回押す→星が五つ現れる」と書こう。
+        text: "説明を「指定のEditorで作品を開く→実行画面を表示してクリックする→Gキーを一回押す→星が五つ現れる」と書いてみましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
-        text: この教材の練習はGから始まるので、不要な緑の旗の手順を足さずに試すね。
+        text: "この教材の練習はGから始まるんだよね。じゃあ、緑の旗の手順は足さないで試す。いらない手順は、ないほうが楽！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
         point: {block: key}
-        text: コードを調べる人には、講座用スプライトのGのかたまりをクリックする方法も説明しよう。ほかのG処理がある作品では、この方法で対象を限定できる。
+        text: "コードを調べる人には、講座用スプライトのGのかたまりをクリックする方法も説明しましょう。ほかのG処理がある作品では、この方法で対象を限定できます。"
         figure:
           asset: blocks_instructions_g_click
           alt: "講座用スプライトの「gキーが押されたとき」の台本。この帽子が赤い枠で囲まれています。ここをクリックすると、この台本だけが動きます。"
@@ -129,7 +129,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: 説明どおり別の人に操作してもらい、引っかかった言葉や場所を直すね。戻る方法や終了方法も短く添える。
+        text: "説明どおりに、別の人にやってもらうね。引っかかった言葉や場所は直す。戻る方法と終了方法も、短く書いとく。"
         waitFor: advance
     - goto: more
   more:
@@ -143,33 +143,33 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          この場面で試すなら、どちら？
+          この場面で試すなら、どちらでしょうか？
           A：作者の意図を先にすべて説明する
           B：最初の成功までを3行で案内する
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: B。相手が始められる説明を短くし、補足は必要なところに置こう。
+        text: "答えはBです。相手が始められる説明を短くし、補足は必要なところに置きましょう。わたしも見習いたいところです。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: 操作の主語と対象を省かない。「そこを押す」ではなく「実行画面をクリックする」のように書く。
+        text: "操作の主語と対象は省かないでくださいね。「そこを押す」ではなく「実行画面をクリックする」のように書きます。キー入力は選ばれている画面へ届くので、ここが実に……はい、次へ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: この例の星は約1.8秒で消える。結果が一瞬で分からない場合は、見せ方や説明を調整する。
+        text: "この例の星、約1.8秒で消えるんだ。まばたきしてたら見逃しちゃう。一瞬で分かんないときは、見せ方や説明を調整するね。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          相手が始められる説明を短くし、補足は必要なところに置こう。
+          ぼくも動かして確かめるね。
+          始め方は短く、補足はいるところにだけ。カップ麺の作り方くらいがちょうどいい！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

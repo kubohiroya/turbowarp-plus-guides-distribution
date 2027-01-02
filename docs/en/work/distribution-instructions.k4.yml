@@ -69,13 +69,13 @@ scenes:
         styles:
           - pura
         anchor: clarify
-        text: So you want to explain where to put the input, and what should happen if it works?
+        text: Oh my, what a long journey. So you want to explain where to put the input, and what should happen if it works. Is that right?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want steps that people can follow by themselves the first time.
+        text: Yeah. I want steps that get people through the first time without me sitting next to them.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,20 +110,20 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can write instructions that lead someone new from where to put the input to their first success.
+        text: Here you will learn to write instructions that lead someone new from where to put the input to their first success.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: I want everyone to read my whole long explanation before they see the stars!
+        text: But I want everyone to read my whole long explanation before they see the stars. I worked hard on it!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "So that they can do one thing first, write "
+          - "I understand very well. But so that they can do one thing first, please write "
           - span:
               text: how to open it, how to start it and the first step
               style: keyword
@@ -137,19 +137,19 @@ scenes:
         styles:
           - pura
         anchor: feature-2
-        text: For the practice here, you could write "Open the project, show the Run view and click it, then press the G key." Explain up to five stars appearing.
+        text: For the practice here, you could write "Open the project, show the Run view and click it, then press the G key." To be safe, please explain up to five stars appearing.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-3
-        text: If it goes "green flag, G key, stars appear", people can follow the diagram and try the first step.
+        text: If it goes "green flag, G key, stars appear", people can look at the diagram and try it right away. Even I skip long explanations...
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Write the first step" for myself. What do I use, and what should I check?
+        text: I want to try "Write the first step", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -185,19 +185,19 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, check separately what those need to run.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, please check separately what those need to run.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: Write the instructions as "Open the project in the editor named here → show the Run view and click it → press the G key once → five stars appear".
+        text: Please write the instructions as "Open the project in the editor named here → show the Run view and click it → press the G key once → five stars appear".
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-1
-        text: The practice here starts from G, so I'll try it without adding a green flag step it doesn't need.
+        text: The practice here starts from G, right? Then I'll try it without adding a green flag step. Fewer steps, less work!
         waitFor: advance
     - Pura.say:
         styles:
@@ -205,7 +205,7 @@ scenes:
         anchor: practice-2
         point:
           block: key
-        text: For people who look into the code, also explain how to click the G script of the lesson sprite. In a project with other G scripts, this lets you run just the one you want.
+        text: For people who look into the code, please also explain how to click the G script of the lesson sprite. In a project with other G scripts, this lets you run just the one you want.
         figure:
           asset: blocks_instructions_g_click
           alt: The "when g key pressed" script of the lesson sprite, with its hat outlined in red. Clicking here runs only this script.
@@ -215,7 +215,7 @@ scenes:
         styles:
           - moko
         anchor: practice-3
-        text: I'll have someone else follow the instructions, and fix the words and places where they got stuck. I'll add briefly how to go back and how to finish.
+        text: I'll have someone else follow the instructions, and fix the words and places where they got stuck. I'll jot down how to go back and how to finish, too.
         waitFor: advance
     - goto: more
   more:
@@ -254,25 +254,25 @@ scenes:
           Which would you try here?
           A: Explain everything the author meant first
           B: Lead them to a first success in 3 lines
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: B. Keep the part that gets people started short, and put extra notes where they're needed.
+        text: The answer is B. Please keep the part that gets people started short, and put extra notes where they are needed. I should learn from that myself.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: Don't leave out what to act on. Write "Click the Run view", not "Press there".
+        text: Please do not leave out what to act on. Write "Click the Run view", not "Press there". Key presses go to whichever part of the screen is selected, which is really quite... yes, next.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: The stars in this example disappear after about 1.8 seconds. If the result goes by too fast to see, I'll adjust how it's shown or explained.
+        text: The stars in this example disappear after about 1.8 seconds. Blink and you miss them. If it goes by too fast to see, I'll adjust how it's shown or explained.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -280,8 +280,8 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          I'll keep the part that gets people started short, and put extra notes where they're needed.
+          I'll run it and check for myself.
+          Keep the start short, and put notes only where they're needed. About as long as the steps on a cup of noodles!
         waitFor: advance
 bubbleStyles:
   pura:

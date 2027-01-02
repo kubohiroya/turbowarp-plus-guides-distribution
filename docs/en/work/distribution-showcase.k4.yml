@@ -69,13 +69,13 @@ scenes:
         styles:
           - pura
         anchor: clarify
-        text: So you want to show the purpose and run it once first, and explain your ideas after that?
+        text: That is a good way to put it. So you want to show the purpose and run it once first, and explain your ideas after that. Is that right?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I also want to note the questions and the next fixes separately.
+        text: Yeah. Give them a taste first. I also want to note the questions and the next fixes separately.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,20 +110,20 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can prepare the purpose, the steps and a checked version for your presentation, and sort out the next improvement from the questions.
+        text: Here I will show you how to prepare the purpose, the steps and a checked version for your presentation, and sort out the next improvement from the questions you get.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: After presenting, what's useful to ask?
+        text: What do I ask after presenting? Is "Wasn't it great?" no good?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - 'Ask about what they did: "'
+          - 'You might get a nice answer, but please ask about what they did: "'
           - span:
               text: Where did you start?
               style: keyword
@@ -141,13 +141,13 @@ scenes:
         styles:
           - pura
         anchor: feature-2
-        text: In case it won't start in some environment, have a short screenshot and instructions ready. If people can try it, let them use it themselves.
+        text: In case it does not start in some environment, please have a short screenshot and instructions ready. If people can try it, please let them use it themselves.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Present it and improve" for myself. What do I use, and what should I check?
+        text: I want to try "Present it and improve", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -183,19 +183,19 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, check separately what those need to run.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, please check separately what those need to run.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: Put what you want to show into one sentence, such as "This project can line up stars with the same definition when you change the count."
+        text: Please put what you want to show into one sentence, such as "This project can line up stars with the same definition when you change the count."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-1
-        text: I'll open the checked version, and show how five stars appear with the first step.
+        text: I open the checked version and show the first step. ...Look, five stars!
         figure:
           asset: result_showcase_practice_1
           alt: Five stars are lined up on the stage with equal spacing.
@@ -208,7 +208,7 @@ scenes:
         point:
           block: call
           input: count
-        text: If it's needed, show how the count input connects to the definition, and explain the ideas that serve the project's purpose. Check the credits for sources and helpers too.
+        text: If it is needed, please show how the count input connects to the definition, and explain the ideas that serve the project's purpose. Check the credits for sources and helpers, too.
         figure:
           asset: blocks_showcase_call_define
           alt: The "when g key pressed" script is at the top, with "line up stars 5 60" outlined in red. Below is the definition "line up stars count spacing", with its hat outlined in red. The first input, 5, goes into the definition as the count.
@@ -218,7 +218,7 @@ scenes:
         styles:
           - moko
         anchor: practice-3
-        text: I'll note the questions, the trouble I saw and the author's ideas separately. I'll decide on one next change, update the version and the instructions, and then try again.
+        text: I write the questions, the trouble I saw and my own ideas separately. Fixing it all at once is a pain, so just one next change. I update the version and the instructions, then try again.
         waitFor: advance
     - goto: more
   more:
@@ -257,25 +257,25 @@ scenes:
           Which would you try here?
           A: Ask only "Was it good?"
           B: Ask where they stopped and which version they used
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: B. Choose one change for the next version from comments that show what people really did.
+        text: The answer is B. Please choose one change for the next version from comments that show what people really did.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: Don't overwrite the version you share with an unchecked fix while you're presenting. If you change something, check it as a separate version.
+        text: Please do not overwrite the version you share with an unchecked fix while you are presenting. If you change something, check it as a separate version.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: I'll check the terms of the assets, personal information and connections to match who can see it. I won't put my working credentials in the project or the instructions.
+        text: I'll check the terms of the assets, personal information and connections to match who can see it. My working credentials don't go in the project or in the instructions.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -283,8 +283,8 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          I'll choose one change for the next version from comments that show what people really did.
+          I'll run it and check for myself.
+          I ask "Where did you stop?" and pick just one thing to change next. That'll do!
         waitFor: advance
 bubbleStyles:
   pura:

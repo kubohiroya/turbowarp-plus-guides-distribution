@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: I'd been choosing between SB3 and HTML just by the file name. I once chose a lunch box just by its name, and it was all vegetables.
+        text: I'd been choosing between SB3 and HTML just by the file name. And I once chose a lunch box just by its name, and it was all vegetables.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So you want to choose by whether they'll carry on editing or play right away?
+        text: That was unlucky. So you want to choose by whether they will carry on editing or play right away. Is that right?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I also want to check that the same extensions don't always work in both.
+        text: Yeah. And the same extensions don't always work in both, right? I want to check that, too.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,13 +110,13 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can tell files for editing from formats for running, and choose the one the receiver needs.
+        text: Yes. Here you will learn to tell files for editing from formats for running, and to choose the one the receiver needs.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: Does a project with extensions open anywhere if it's an SB3?
+        text: Even a project with extensions opens anywhere if it's an SB3, right? Then I don't have to think!
         waitFor: advance
     - Pura.say:
         styles:
@@ -127,7 +127,7 @@ scenes:
           - span:
               text: SB3
               style: keyword
-          - " can hold the blocks and assets together. Whether the extensions and editor features you used will work is something to "
+          - " can hold the blocks and assets together. But please remember: whether the extensions and editor features you used will work is something to "
           - span:
               text: check in the environment that opens it
               style: keyword
@@ -141,13 +141,13 @@ scenes:
         styles:
           - pura
         anchor: feature-2
-        text: The guides with Pura and Moko open in a Plus Editor that can show them. If you write which editor is needed, people can get going sooner.
+        text: Our guides open in a Plus Editor that can show them. If you write which editor is needed, people can get going without getting lost.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Choose a format to share" for myself. What do I use, and what should I check?
+        text: I'll try "Choose a format to share", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -183,20 +183,20 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, check separately what those need to run.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice sprite in this material lines up five stars using standard blocks. The chat view and the pop-out guide need a version of Plus Editor that supports them. If the project you share has other extensions or a kamishibai in it, please check separately what those need to run.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: "Sort out the uses: a project file if you want them to edit it, and a format that runs on their device if you want them to play it."
+        text: "Let us sort out the uses: a project file if you want them to edit it, and a format that runs on their device if you want them to play it."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-1
         point: editor.fileMenu
-        text: I'll look in the File menu to see how to export the project. If I make a version for running, I'll also read the packaging steps and the limits on extensions.
+        text: I'll look in the File menu to see how to export the project. If I make a version for running, I'll read the packaging steps and the limits on extensions, too. Even if they're long...
         figure:
           asset: result_format_practice_1
           alt: The File menu is open. "Save Project", and "Export…" inside "Export and Publish", are outlined in red.
@@ -206,13 +206,13 @@ scenes:
         styles:
           - pura
         anchor: practice-2
-        text: Export the format you chose to a separate practice location, and keep the original file for editing too.
+        text: "Please export the format you chose to a separate practice location. One more important thing: please keep the original file for editing, too."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-3
-        text: I'll open what I exported, and check the G key and the 5 stars. I won't settle for "it worked in the editor I made it in".
+        text: I opened what I exported and pressed G. 5 stars, all there! "It worked in the editor I made it in" isn't good enough, is it?
         figure:
           asset: result_format_practice_3
           alt: The stage after running G. Five stars are lined up, stars shown is 5 and last spacing is 60.
@@ -255,25 +255,25 @@ scenes:
           Which would you try here?
           A: Say it works anywhere, without checking extensions
           B: Write the environment it needs as well as the format
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: B. Check the file format separately from what the features inside it need to work.
+        text: The answer is B. Please check the file format separately from what the features inside it need to work.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: Exporting a version for running doesn't remove the terms of use of the assets or the limits on network access.
+        text: Exporting a version for running does not remove the terms of use of the assets or the limits on network access. Please check them before you export.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: If a project has features that only Plus has, I won't tell people that it runs in another environment without checking.
+        text: If a project has features that only Plus has, I won't tell people it runs in another environment without checking. That's a promise.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -281,8 +281,8 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          I'll check the file format separately from what the features inside it need to work.
+          I'll run it and check for myself.
+          The format is one thing, and what the features inside need to work is another. I check them separately, like a lunch box and what's in it!
         waitFor: advance
 bubbleStyles:
   pura:
