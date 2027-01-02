@@ -74,7 +74,7 @@ scenes:
           - "を書きましょう。詳しい操作は、その次に書けますよ。"
         figure:
           asset: figure_distribution_instructions
-          alt: "最初の操作を書く。起動直後に必要な説明：開始＝緑の旗を押す、最初の操作＝G を 1 回押す、見える結果＝星が並ぶ"
+          alt: "最初の操作を書く。起動直後に必要な説明：開始＝実行画面をクリックする、最初の操作＝G を 1 回押す、見える結果＝星が並ぶ"
           caption: "最初の操作を書く"
         waitFor: advance
     - Pura.say:
@@ -85,7 +85,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: feature-3
-        text: "「緑の旗、G キー、星が出る」の順なら、図を見ながらすぐ試せるね。ぼくだって、長い説明は読み飛ばすし……。"
+        text: "「実行画面をクリック、G キー、星が出る」の順なら、図を見ながらすぐ試せるね。ぼくだって、長い説明は読み飛ばすし……。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
