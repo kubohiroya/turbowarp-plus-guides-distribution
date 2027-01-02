@@ -33,8 +33,8 @@ lines:
       - . You can write the details after that.
     figure:
       alt:
-        ja: 最初の操作を書く。起動直後に必要な説明：開始＝緑の旗を押す、最初の操作＝G を 1 回押す、見える結果＝星が並ぶ
-        en: "Write the first step. What to explain right after it starts. Start: click the green flag. First step: press G once. What you see: stars line up."
+        ja: 最初の操作を書く。起動直後に必要な説明：開始＝実行画面をクリックする、最初の操作＝G を 1 回押す、見える結果＝星が並ぶ
+        en: "Write the first step. What to explain right after it starts. Start: click the Run view. First step: press G once. What you see: stars line up."
       caption:
         ja: 最初の操作を書く
         en: Write the first step
@@ -42,8 +42,8 @@ lines:
     ja: この教材の練習なら「作品を開く、実行画面を表示してクリックする、Gキーを押す」と書けます。念のため、星が五つ現れることまで説明しましょう。
     en: For the practice here, you could write "Open the project, show the Run view and click it, then press the G key." To be safe, please explain up to five stars appearing.
   feature-3:
-    ja: 「緑の旗、G キー、星が出る」の順なら、図を見ながらすぐ試せるね。ぼくだって、長い説明は読み飛ばすし……。
-    en: If it goes "green flag, G key, stars appear", people can look at the diagram and try it right away. Even I skip long explanations...
+    ja: 「実行画面をクリック、G キー、星が出る」の順なら、図を見ながらすぐ試せるね。ぼくだって、長い説明は読み飛ばすし……。
+    en: If it goes "click the Run view, G key, stars appear", people can look at the diagram and try it right away. Even I skip long explanations...
   how:
     ja: 「最初の操作を書く」、ぼくもやってみたい。どこを触って、何を見ればいいの？
     en: I want to try "Write the first step", too. What do I touch, and what do I look at?
@@ -101,8 +101,8 @@ figures:
       en: What to explain right after it starts
     - ja: 開始
       en: Start
-    - ja: 緑の旗を押す
-      en: Click the green flag
+    - ja: 実行画面をクリックする
+      en: Click the Run view
     - ja: 最初の操作
       en: First step
     - ja: G を 1 回押す

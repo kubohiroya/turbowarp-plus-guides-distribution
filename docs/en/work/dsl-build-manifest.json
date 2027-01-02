@@ -62,10 +62,10 @@
     },
     {
       "filename": "distribution-instructions-4.0.sb3",
-      "bytes": 89559,
-      "sha256": "2a49b5357949ee5baf1f04ef0caa9e4b99f6276e5427c2af1d957cfe332cbab2",
+      "bytes": 89627,
+      "sha256": "9a044155a2e6f287ec8b519edc8727acd33bde947f01dfa8495351f492c72fc4",
       "source": "docs/en/work/distribution-instructions.k4.yml",
-      "sourceSha256": "ca0b4ee158ee617c16e071bf97f13eaa171e9124b9ae80f19615ecab4c1bcc46",
+      "sourceSha256": "53df19f240baeb38feba7924febc5110b3a3d6729daee61d6f50161ecf0ab38d",
       "sections": 4,
       "speeches": 19,
       "targets": [
@@ -113,10 +113,10 @@
     },
     {
       "filename": "distribution-4.0.sb3",
-      "bytes": 155642,
-      "sha256": "1372024258fb84524db2ded10777523cc6b53e61aed7e2283397355ca7d1568a",
+      "bytes": 155632,
+      "sha256": "88da3cc0a8a0f327fd4386ab82eaf24610349ba52eb829ad039d289e9e736b4d",
       "source": "docs/en/work/distribution.k4.yml",
-      "sourceSha256": "fcfa6190ddee15311e8d98c5f41eab0dd84b49ca21a0db04b474a5b95463cad3",
+      "sourceSha256": "86dedb7988cc6f80309c18b88309293cd35a441840c50e06ddfc1b8c373cde77",
       "sections": 24,
       "speeches": 109,
       "targets": [

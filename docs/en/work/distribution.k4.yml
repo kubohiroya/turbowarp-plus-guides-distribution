@@ -801,7 +801,7 @@ scenes:
           - . You can write the details after that.
         figure:
           asset: figure_distribution_instructions
-          alt: "Write the first step. What to explain right after it starts. Start: click the green flag. First step: press G once. What you see: stars line up."
+          alt: "Write the first step. What to explain right after it starts. Start: click the Run view. First step: press G once. What you see: stars line up."
           caption: Write the first step
         waitFor: advance
     - Pura.say:
@@ -814,7 +814,7 @@ scenes:
         styles:
           - moko
         anchor: distribution-instructions__feature-3
-        text: If it goes "green flag, G key, stars appear", people can look at the diagram and try it right away. Even I skip long explanations...
+        text: If it goes "click the Run view, G key, stars appear", people can look at the diagram and try it right away. Even I skip long explanations...
         waitFor: advance
     - Moko.say:
         styles:
